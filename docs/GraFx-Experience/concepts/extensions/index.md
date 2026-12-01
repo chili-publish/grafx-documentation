@@ -1,6 +1,6 @@
 # Extensions
 
-Extensions add capabilities to GraFx Experience. They are built on the **GraFx Extension Framework**, and they add to the core of CHILI GraFx without ever changing it, whoever builds them.
+Extensions add capabilities to GraFx Experience. They are built on the [GraFx Extension Framework](/GraFx-Developers/grafx-experience/overview/), and they add to the core of CHILI GraFx without ever changing it, whoever builds them.
 
 ## The core, and what extensions add
 
@@ -47,6 +47,8 @@ Plainly is an example of a native extension. CHILI publish supports the platform
 - **Secure access.** An extension only gets the access granted to it, never full access. Its API permissions are separate from the [roles and group permissions](/GraFx-Experience/overview/roles-permissions/) of users.
 - **A place in the product.** An extension can add pages to the portal and to the **Admin Console**, or handle production output with its own service.
 - **A developer kit.** Building an extension is close to building a web app.
+
+See the [Extension Framework](/GraFx-Developers/grafx-experience/overview/) in the Developer Center.
 
 ## How extensions appear in the portal
 

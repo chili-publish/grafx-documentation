@@ -1,6 +1,6 @@
 # Extend GraFx Experience
 
-With the **GraFx Extension Framework**, you can add your own functionality to GraFx Experience. This section is for developers who build extensions: web apps that run inside the portal or the **Admin Console** and work with platform data.
+With the [GraFx Extension Framework](/GraFx-Experience/concepts/extensions/), you can add your own functionality to GraFx Experience. This section is for developers who build extensions: web apps that run inside the portal or the **Admin Console** and work with platform data.
 
 See also: [The concept of extensions](/GraFx-Experience/concepts/extensions/)
 
