@@ -613,6 +613,12 @@ nav:
             - 'for Adobe® InDesign®':             'GraFx-Publisher/convert/Adobe-InDesign/index.md'
             - 'for Adobe® Illustrator®':          'GraFx-Publisher/convert/Adobe-Illustrator/index.md'
             - 'Plugin downloads':               'GraFx-Publisher/convert/downloads/index.md'
+        - 'Layouts in GraFx Experience':
+            - 'Overview':                       'GraFx-Publisher/layouts/index.md'
+            - 'Templates':                      'GraFx-Publisher/layouts/templates/index.md'
+            - 'Documents':                      'GraFx-Publisher/layouts/documents/index.md'
+            - 'Exports & export settings':      'GraFx-Publisher/layouts/exports/index.md'
+            - 'Print partners':                 'GraFx-Publisher/layouts/print-partners/index.md'
             
 
     - 'GraFx Media':
