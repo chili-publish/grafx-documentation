@@ -61,6 +61,8 @@ A user with no group membership cannot perform any actions.
 - At every login, all mapped claims are evaluated. The user receives every matching user group, together with the default SSO groups.
 - This method centralizes identity and simplifies user provisioning.
 
+To set up SSO and map claims, see [Single Sign-On (SSO)](/GraFx-Experience/admin/single-sign-on/).
+
 ## Assigning roles & groups
 
 - Only Admins and Account Owners can assign roles and groups.

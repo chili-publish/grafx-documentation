@@ -14,6 +14,17 @@ Every organization needs a slightly different portal. GraFx Experience keeps the
 
 For example, the [CHILI GraFx extension](/GraFx-Experience/concepts/chili-grafx-extension/) brings Design Systems from GraFx Studio into the portal.
 
+## Available extensions
+
+These shared extensions are documented here:
+
+| Extension | What it adds |
+|---|---|
+| [CHILI GraFx extension](/GraFx-Experience/concepts/chili-grafx-extension/) | Design Systems from GraFx Studio, projects, and output in the portal |
+| [Translations](/GraFx-Experience/admin/translations/) | The portal and its pages in several languages |
+| [Single Sign-On (SSO)](/GraFx-Experience/admin/single-sign-on/) | Sign-in with your identity provider, with user groups mapped from it |
+| [Plainly](/GraFx-Experience/concepts/plainly-extension/) | Personalized video from Adobe After Effects templates |
+
 ## Shared and local extensions
 
 **Shared extensions** are built once and used by many installations. They are enabled on your installation through your license. The CHILI GraFx extension is a shared extension.
@@ -55,21 +66,32 @@ Extension settings are stored per page, so two pages of the same type can use di
 
 ## Where extensions are managed
 
-Admins manage extensions in the **Admin Console** under **Extensions** > **Installed**. Every extension opens on a detail page with the same layout:
+Admins manage extensions in the **Admin Console** under **Extensions** > **Installed**. Click an extension's name or icon to open it. Some extensions also offer quick actions in the row menu of the list.
+
+Every extension opens on a detail page with the same layout:
 
 | Area | What you find |
 |---|---|
 | **Header** | Extension name and short description |
 | **Side navigation** | Sections such as **Authentication** and **Settings** |
 | **Main panel** | Forms and tables for the selected section |
-| **Save bar** | Appears when you have unsaved changes |
+| **Save bar** | Appears when you have unsaved changes. Click **Save changes** before you leave the page |
+
+An extension that works per space may ask you to select a space before its settings apply.
 
 Extensions that connect to an external service usually have:
 
 - **Authentication**: client IDs, secrets, endpoints, and redirect URIs
 - **Settings**: how the extension behaves once connected
 
-If an extension signs in to an external platform with OAuth, register its **redirect URIs** on that platform exactly as GraFx Experience shows them, including `https`, trailing slashes, and paths. You can add up to three redirect URIs per extension.
+When an extension needs both, save **Authentication** first, then configure **Settings**. Get the values from your CHILI publish contact or your IT team.
+
+If an extension signs in to an external platform with OAuth, your IT team registers its **redirect URIs** in the app registration on that platform, such as Microsoft Entra ID or CHILI GraFx. You can add up to three redirect URIs per extension.
+
+!!! warning "Redirect URIs must match exactly"
+    Copy each redirect URI exactly as GraFx Experience shows it, including `https`, trailing slashes, and paths. A mismatch makes sign-in or setup fail.
+
+Extensions that connect from a server keep their connection with rolling refresh tokens. See [OAuth refresh tokens](/GraFx-Developers/grafx-experience/authentication/#oauth-refresh-tokens).
 
 If a shared extension is missing under **Installed**, contact CHILI publish.
 

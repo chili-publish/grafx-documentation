@@ -391,6 +391,7 @@ nav:
             - 'GraFx Experience':                   'GraFx-Experience/concepts/grafx-experience/index.md'
             - 'Extensions':                         'GraFx-Experience/concepts/extensions/index.md'
             - 'CHILI GraFx extension':              'GraFx-Experience/concepts/chili-grafx-extension/index.md'
+            - 'Plainly extension':                  'GraFx-Experience/concepts/plainly-extension/index.md'
             - 'Fields':                             'GraFx-Experience/concepts/fields/index.md'
             - 'Template versioning':                'GraFx-Experience/concepts/template-versioning/index.md'
             - 'Production channels':                'GraFx-Experience/concepts/production-channels/index.md'
@@ -408,6 +409,7 @@ nav:
             - 'Navigation':                         'GraFx-Experience/admin/navigation/index.md'
             - 'Visibility & access':                'GraFx-Experience/admin/page-visibility/index.md'
             - 'Translations':                       'GraFx-Experience/admin/translations/index.md'
+            - 'Single Sign-On':                     'GraFx-Experience/admin/single-sign-on/index.md'
             - 'Design Systems':                     'GraFx-Experience/admin/design-systems/index.md'
             - 'Branding & login':                   'GraFx-Experience/admin/branding/index.md'
         - 'End user':
