@@ -61,7 +61,7 @@ What admins see in the list of installed extensions.
 
 Extensions use the platform API to read and change data in GraFx Experience, such as users, projects, and assets. The **Permissions** field decides which parts of the API the extension can use.
 
-Each permission combines a resource and an action:
+Each permission combines a resource and an action, for example:
 
 | Permission | Allows |
 |---|---|
@@ -76,8 +76,8 @@ Keep in mind:
 - **Access is always limited.** The extension can only do what its permissions allow.
 - **They apply to the extension, not the user.** A user's own [roles and group permissions](/GraFx-Experience/overview/roles-permissions/) are set separately.
 
-!!! info "More permissions are coming"
-    The Extension Framework is growing, so the list of permissions will too. Search the **Permissions** field to see what's available.
+!!! tip "See every permission"
+    Search the **Permissions** field to see all the permissions you can select.
 
 ## Capabilities
 

@@ -68,7 +68,7 @@ Calls are limited to the [API permissions](/GraFx-Developers/grafx-experience/cr
 
 ## Step 4: Host and embed
 
-You host the app yourself, or your customer or a third party hosts it. For now, CHILI GraFx does not host extension apps.
+You host the app yourself, or your customer or a third party hosts it. CHILI GraFx does not host extension apps.
 
 1. Deploy the app over HTTPS.
 2. In the **Admin Console**, go to **Extensions** > **Installed** and open your extension.
