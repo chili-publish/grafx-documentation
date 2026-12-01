@@ -403,8 +403,11 @@ nav:
         - 'Admin':
             - 'Admin overview':                     'GraFx-Experience/admin/overview/index.md'
             - 'Pages':                              'GraFx-Experience/admin/pages/index.md'
+            - 'Page components':                    'GraFx-Experience/admin/page-components/index.md'
+            - 'Brand templates':                    'GraFx-Experience/admin/brand-templates/index.md'
             - 'Navigation':                         'GraFx-Experience/admin/navigation/index.md'
             - 'Visibility & access':                'GraFx-Experience/admin/page-visibility/index.md'
+            - 'Translations':                       'GraFx-Experience/admin/translations/index.md'
             - 'Design Systems':                     'GraFx-Experience/admin/design-systems/index.md'
             - 'Branding & login':                   'GraFx-Experience/admin/branding/index.md'
         - 'End user':

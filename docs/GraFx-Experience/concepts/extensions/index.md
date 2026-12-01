@@ -39,7 +39,7 @@ An extension also has **API permissions**. They define which parts of the platfo
 
 ## How extensions appear in the portal
 
-An extension with experience pages adds its own page type to the page editor, named **{Extension name} page**. Which page types you see depends on the extensions installed and active on your installation.
+An extension with experience pages adds its own page type to the page editor, named **{Extension name} page**. Which page types you see depends on the extensions installed and active on your installation. You configure an extension page rather than build it from page components. See [Extension pages](/GraFx-Experience/admin/pages/#extension-pages).
 
 Each extension page has two sets of settings:
 
