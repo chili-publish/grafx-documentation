@@ -9,6 +9,12 @@ It exposes Design Systems in a guided way, so users can personalize content with
 
 Users do not design. They execute.
 
+### Inside a portal
+
+A portal is organized in **spaces**, for example one per brand, department, or region. Each space has its own pages, built with **GraFx Portal Builder**, and its own access. Pages can hold brand guidelines and other information, or the GraFx components where users find campaigns, edit projects, and produce output. [Extensions](/GraFx-Experience/concepts/extensions/) add more capabilities.
+
+Users have one of three roles, **User**, **Admin**, or **Account Owner**, and get their access through user groups. See [Roles & permissions](/GraFx-Experience/overview/roles-permissions/).
+
 ### Connection to GraFx Studio
 
 **GraFx Studio** is where Design Systems are authored.
