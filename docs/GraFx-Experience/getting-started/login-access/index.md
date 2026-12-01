@@ -45,6 +45,10 @@ Open the URL of your portal, which your admin gives you, and log in with your em
 
 The portal, the **Admin Console**, and the page editor are built for desktop browsers. See [Browser Support](/CHILI-GraFx/browser-support/).
 
+### Forgot your password
+
+Click **Forgot password** on the login page. You receive an email with instructions to set a new password. If you sign in with SSO, your password is managed by your organization's identity provider.
+
 ### Checking which version you are on
 
 Once logged in, open the user menu (your avatar in the navigation). Below **Log out**, it lists the deployed frontend and backend versions with the time of their last deployment. Clicking a version copies its full identifier — useful to include when you contact support.

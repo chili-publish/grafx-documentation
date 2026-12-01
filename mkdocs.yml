@@ -424,6 +424,8 @@ nav:
             - 'Edit a project':                     'GraFx-Experience/end-user/edit-project/index.md'
             - 'Manage your projects':               'GraFx-Experience/end-user/manage-projects/index.md'
             - 'Download and order output':          'GraFx-Experience/end-user/output-and-download/index.md'
+        - 'Reference':
+            - 'Glossary':                           'GraFx-Experience/reference/glossary/index.md'
         - 'Build an extension ...':                 'GraFx-Developers/grafx-experience/overview/index.md'
 
     - 'GraFx Genie':
