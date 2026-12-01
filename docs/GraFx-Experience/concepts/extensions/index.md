@@ -43,8 +43,8 @@ Plainly is an example of a native extension. CHILI publish supports the platform
 
 See the [Extension Framework](/GraFx-Developers/grafx-experience/overview/) in the Developer Center.
 
-## How extensions work
+## What an extension is, technically
 
-Technically, an extension is a web app that GraFx Experience loads on the pages it adds, with access to only what it is given. See [How extensions work](/GraFx-Experience/extensions/).
+Technically, an extension is a web app that GraFx Experience loads on the pages it adds, with access to only what it is given. See [What extensions are](/GraFx-Experience/extensions/).
 
 To manage the extensions installed on your portal, see [Manage extensions](/GraFx-Experience/admin/extensions/).
