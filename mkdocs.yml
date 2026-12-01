@@ -398,6 +398,7 @@ nav:
             - 'Production channels':                'GraFx-Experience/concepts/production-channels/index.md'
         - 'How to':
             - 'Connect to CHILI GraFx':             'GraFx-Experience/guides/connect-to-chili-grafx/index.md'
+            - 'Connect a DAM':                      'GraFx-Experience/guides/connect-a-dam/index.md'
             - 'Configure a Design System':          'GraFx-Experience/guides/configure-design-system/index.md'
             - 'Manage fields':                      'GraFx-Experience/guides/manage-fields/index.md'
             - 'Configure the campaigns page':       'GraFx-Experience/guides/configure-campaigns-page/index.md'

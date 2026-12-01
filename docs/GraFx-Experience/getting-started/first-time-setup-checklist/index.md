@@ -42,7 +42,7 @@ Then check the items below.
 
 ## Integration & connectors
 
-- [ ] External DAM (if used) is connected via the **Connector Framework**.  
+- [ ] External DAM (if used) is connected via the **Connector Framework**. See [Connect a DAM](/GraFx-Experience/guides/connect-a-dam/).
 - [ ] Any required data sources (PIM, CRM, CDP) are connected and passing data correctly.  
 - [ ] SSO integration (if used) is active and group attributes map correctly at login.
 

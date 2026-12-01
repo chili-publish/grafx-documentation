@@ -79,6 +79,8 @@ Set the line color and size in **Edit components**.
 
 ### Image
 
+You pick images with the image picker. Where it looks for images, and how images are resized for the page, is explained in [Images in CMS pages](/GraFx-Experience/admin/branding/#images-in-cms-pages).
+
 In **Edit components**, set the default corner radius and caption style. Per image, use the settings bar to turn on zoom on click, add a link, and show or hide the caption and its spacing.
 
 ### Card

@@ -31,7 +31,7 @@ GraFx Experience consumes these Design Systems and enforces the rules defined in
 
 **GraFx Media** is the built-in asset library — a natural starting point for teams that want to get up and running quickly. Images, videos, and other media stored in GraFx Media are immediately available in GraFx Experience, giving users access to approved assets without any additional setup.
 
-That said, CHILI GraFx is DAM-agnostic. Through the **Connector Framework** in GraFx Studio, you can connect any external DAM or content system to the platform. This means GraFx Experience can work within your existing asset ecosystem — whether you use GraFx Media, an enterprise DAM, or any other content source.
+That said, CHILI GraFx is DAM-agnostic. Through the **Connector Framework** in GraFx Studio, you can connect any external DAM or content system to the platform. See [Connect a DAM](/GraFx-Experience/guides/connect-a-dam/). This means GraFx Experience can work within your existing asset ecosystem — whether you use GraFx Media, an enterprise DAM, or any other content source.
 
 ### Connection to GraFx Brand Kits
 

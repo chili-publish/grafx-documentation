@@ -43,7 +43,7 @@ The Customize panel shows all the variables available in the template. Depending
 - **Dropdown (select)** — choose from a predefined list of options (e.g. Region, Language, Product Flavor, Tagline)
 - **Text** — enter free text (e.g. a headline or product name)
 - **Number** — enter a numeric value (e.g. price)
-- **Image** — replace an image by uploading a file or selecting from the media library
+- **Image** — replace an image by uploading a file or picking one from the media the template is connected to, such as GraFx Media or your DAM
 
 When you change a variable, all affected layouts are highlighted in the layout tabs so you can see exactly what will change.
 
