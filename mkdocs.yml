@@ -390,8 +390,6 @@ nav:
         - 'Concepts':
             - 'GraFx Experience':                   'GraFx-Experience/concepts/grafx-experience/index.md'
             - 'Extensions':                         'GraFx-Experience/concepts/extensions/index.md'
-            - 'CHILI GraFx extension':              'GraFx-Experience/concepts/chili-grafx-extension/index.md'
-            - 'Plainly extension':                  'GraFx-Experience/concepts/plainly-extension/index.md'
             - 'Fields':                             'GraFx-Experience/concepts/fields/index.md'
             - 'Template versioning':                'GraFx-Experience/concepts/template-versioning/index.md'
             - 'Template status':                    'GraFx-Experience/concepts/template-status/index.md'
@@ -413,8 +411,6 @@ nav:
             - 'Brand templates':                    'GraFx-Experience/admin/brand-templates/index.md'
             - 'Navigation':                         'GraFx-Experience/admin/navigation/index.md'
             - 'Visibility & access':                'GraFx-Experience/admin/page-visibility/index.md'
-            - 'Translations':                       'GraFx-Experience/admin/translations/index.md'
-            - 'Single Sign-On':                     'GraFx-Experience/admin/single-sign-on/index.md'
             - 'Design Systems':                     'GraFx-Experience/admin/design-systems/index.md'
             - 'Outputs':                            'GraFx-Experience/admin/outputs/index.md'
             - 'Branding & login':                   'GraFx-Experience/admin/branding/index.md'
@@ -424,6 +420,11 @@ nav:
             - 'Edit a project':                     'GraFx-Experience/end-user/edit-project/index.md'
             - 'Manage your projects':               'GraFx-Experience/end-user/manage-projects/index.md'
             - 'Download and order output':          'GraFx-Experience/end-user/output-and-download/index.md'
+        - 'Extensions':
+            - 'CHILI GraFx':                        'GraFx-Experience/concepts/chili-grafx-extension/index.md'
+            - 'Plainly':                            'GraFx-Experience/extensions/plainly/index.md'
+            - 'Single Sign-On':                     'GraFx-Experience/extensions/single-sign-on/index.md'
+            - 'Translations':                       'GraFx-Experience/extensions/translations/index.md'
         - 'Reference':
             - 'Glossary':                           'GraFx-Experience/reference/glossary/index.md'
         - 'Build an extension ...':                 'GraFx-Developers/grafx-experience/overview/index.md'

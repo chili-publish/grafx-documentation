@@ -69,7 +69,7 @@ The login page settings set what users see before they sign in.
 | **Login button** | The label of the main login button, for example **Login with email** |
 | **Images** | The images next to the login form. A random one shows on each visit. Accepts `.png`, `.jpg`, `.jpeg`, `.svg`, and `.gif` files up to 5 MB |
 
-The title and additional message can be translated. See [Translations](/GraFx-Experience/admin/translations/#translate-labels).
+The title and additional message can be translated. See [Translations](/GraFx-Experience/extensions/translations/#translate-labels).
 
 ### Login options
 
@@ -77,7 +77,7 @@ Choose which ways to sign in appear on the login page:
 
 | Option | What it shows |
 |---|---|
-| **Show available SSO Login options** | The Single Sign-On providers set up for your portal. See [Single Sign-On](/GraFx-Experience/admin/single-sign-on/) |
+| **Show available SSO Login options** | The Single Sign-On providers set up for your portal. See [Single Sign-On](/GraFx-Experience/extensions/single-sign-on/) |
 | Email login option | Sign-in with email address and password |
 | **Show Google Login option** | Sign-in with Google |
 

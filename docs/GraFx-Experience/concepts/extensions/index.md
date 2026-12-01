@@ -16,14 +16,14 @@ For example, the [CHILI GraFx extension](/GraFx-Experience/concepts/chili-grafx-
 
 ## Available extensions
 
-These shared extensions are documented here:
+Each extension has its own page in the **Extensions** section:
 
 | Extension | What it adds |
 |---|---|
-| [CHILI GraFx extension](/GraFx-Experience/concepts/chili-grafx-extension/) | Design Systems from GraFx Studio, projects, and output in the portal |
-| [Translations](/GraFx-Experience/admin/translations/) | The portal and its pages in several languages |
-| [Single Sign-On (SSO)](/GraFx-Experience/admin/single-sign-on/) | Sign-in with your identity provider, with user groups mapped from it |
-| [Plainly](/GraFx-Experience/concepts/plainly-extension/) | Personalized video from Adobe After Effects templates |
+| [CHILI GraFx](/GraFx-Experience/concepts/chili-grafx-extension/) | Design Systems from GraFx Studio, projects, and output in the portal |
+| [Plainly](/GraFx-Experience/extensions/plainly/) | Personalized video from Adobe After Effects templates |
+| [Single Sign-On (SSO)](/GraFx-Experience/extensions/single-sign-on/) | Sign-in with your identity provider, with user groups mapped from it |
+| [Translations](/GraFx-Experience/extensions/translations/) | The portal and its pages in several languages |
 
 ## Shared and local extensions
 
