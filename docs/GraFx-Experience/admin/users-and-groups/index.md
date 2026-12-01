@@ -6,13 +6,14 @@ You manage both under **Admin Console** > **Users and groups**.
 
 ## Plan your user groups
 
-Permissions are always set on user groups, never on individual users, so plan your groups before you invite people. Start simple and refine as usage grows:
+Permissions are always set on user groups, never on individual users, so plan your groups before you invite people. A user group does one of two jobs:
 
-| Approach | Example groups |
-|---|---|
-| **By role** | Marketing, Sales, Design, External partners |
-| **By capability** | Upload, Download, Approve |
-| **Combined** | Marketing-upload, Sales-download-only |
+| Job | What the group decides | Example groups |
+|---|---|---|
+| **Function group** | What its members may do, through a [permission group](/GraFx-Experience/admin/permission-groups/) | Internal marketing, Creative hub, Resellers |
+| **Scope group** | Which items its members work on, through a user group field on templates and projects | EMEA, Americas, Business unit 1 |
+
+Give each user one function group, plus the scope groups they work in. Start simple, and add groups as usage grows. Use a [user group type](#user-group-types) per job, so the two kinds stay apart when you invite users. For a worked example, see [Permission groups](/GraFx-Experience/admin/permission-groups/#example-setup).
 
 Every user is always a member of **All users**. This group can't be removed.
 

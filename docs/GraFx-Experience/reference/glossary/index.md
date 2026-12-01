@@ -16,6 +16,7 @@ Terms used in the GraFx Experience documentation.
 | **Extension page** | A page type added by an extension, set up with **Configure**. See [Extension pages](/GraFx-Experience/admin/pages/#extension-pages) |
 | **External link** | A navigation item that opens an outside URL in a new tab |
 | **Field** | Reusable metadata for templates, projects, production channels, and production outputs. See [Fields](/GraFx-Experience/concepts/fields/) |
+| **Function group** | A user group whose permission group decides what its members may do. See [Permission groups](/GraFx-Experience/admin/permission-groups/#how-it-works) |
 | **Folder** | A page tree item that groups pages into a sub-menu. See [Folders](/GraFx-Experience/admin/navigation/#folders) |
 | **GraFx admin** | Where admins manage templates, fields, production channels, projects, and outputs: **Admin Console** > **Extensions** > **Installed** > **GraFx**. See [CHILI GraFx in GraFx Experience](/GraFx-Experience/concepts/chili-grafx/) |
 | **GraFx components** | The page components that show templates, projects, and production output on a page. See [GraFx components](/GraFx-Experience/admin/page-components/#grafx-components) |
@@ -30,6 +31,7 @@ Terms used in the GraFx Experience documentation.
 | **Production output** | The record of a project sent to a production channel |
 | **Project** | A user's saved copy of a template, with their chosen layouts and values |
 | **Role** | **User**, **Admin**, or **Account Owner**: what a user can manage in the portal |
+| **Scope group** | A user group set as the value of a user group field on items, which limits a rule to those items. See [Permission groups](/GraFx-Experience/admin/permission-groups/#field-based-visibility) |
 | **Space** | A separate area of the portal with its own pages, navigation, styling, and access. See [Spaces](/GraFx-Experience/admin/spaces/) |
 | **Template** | A record in the GraFx admin that points to a Design System. See [Template status](/GraFx-Experience/concepts/template-status/) |
 | **User** | The role for people who use the portal without managing it |

@@ -42,7 +42,9 @@ Permissions work in layers:
 |---|---|---|
 | **Space access** | Which spaces a group can open | [Spaces](/GraFx-Experience/admin/spaces/) |
 | **Page and folder access** | Which pages a group sees. Pages inside a folder inherit its access, and a page in a folder the user can't see is never shown | [Visibility & access](/GraFx-Experience/admin/page-visibility/) |
-| **Permission groups** | What a group can do with templates, projects, production channels, and production outputs | [Permission groups](/GraFx-Experience/admin/permission-groups/) |
+| **Permission groups** | What a group can do with templates, projects, production channels, and production outputs, and on which items | [Permission groups](/GraFx-Experience/admin/permission-groups/) |
+
+Within permission groups, a user group does one of two jobs. A **function group** decides what its members may do. A **scope group** decides which items that applies to, through a user group field on templates and projects. Access is function × scope. See [How permission groups work](/GraFx-Experience/admin/permission-groups/#how-it-works).
 
 Because extensions appear on pages, page access also decides whether users see an extension. Keep page access and permission groups aligned.
 
