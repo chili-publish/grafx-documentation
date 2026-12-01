@@ -43,17 +43,8 @@ Plainly is an example of a native extension. CHILI publish supports the platform
 
 See the [Extension Framework](/GraFx-Developers/grafx-experience/overview/) in the Developer Center.
 
-## How extensions appear in the portal
+## How extensions work
 
-An extension with experience pages adds its own page type to the page editor, named **{Extension name} page**. You configure an extension page rather than build it from page components. See [Extension pages](/GraFx-Experience/admin/pages/#extension-pages).
+Technically, an extension is a web app that GraFx Experience loads on the pages it adds, with access to only what it is given. See [How extensions work](/GraFx-Experience/extensions/).
 
 To manage the extensions installed on your portal, see [Manage extensions](/GraFx-Experience/admin/extensions/).
-
-## Build your own extension
-
-An extension is a web app that GraFx Experience embeds in the portal or the **Admin Console**. The Extension SDK takes care of the connection and authenticated API calls.
-
-!!! info "You choose where your extension runs"
-    You host the extension app yourself, or your customer or a third party hosts it. For now, CHILI GraFx does not host extension apps. See [Hosting your extension](/GraFx-Developers/grafx-experience/overview/#hosting-your-extension).
-
-Get started in the Developer Center: [Extend GraFx Experience](/GraFx-Developers/grafx-experience/overview/).

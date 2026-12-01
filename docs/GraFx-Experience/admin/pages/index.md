@@ -81,7 +81,7 @@ To configure an extension page:
 3. To change the title, access, or visibility, open the [page settings](#page-settings).
 4. Click **Save & Publish**.
 
-An extension page type only appears in the **Add** menu when its extension is installed, enabled, and has experience pages turned on. If one is missing, check **Admin Console** > **Extensions** > **Installed**. For how extension settings and page settings work together, see [Extensions](/GraFx-Experience/concepts/extensions/#how-extensions-appear-in-the-portal).
+An extension page type only appears in the **Add** menu when its extension is installed, enabled, and has experience pages turned on. If one is missing, check **Admin Console** > **Extensions** > **Installed**. For how extension settings and page settings work together, see [Manage extensions](/GraFx-Experience/admin/extensions/#extension-pages).
 
 ### External links
 
