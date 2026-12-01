@@ -404,9 +404,9 @@ nav:
             - 'Configure the campaigns page':       'GraFx-Experience/guides/configure-campaigns-page/index.md'
             - 'Set up a production channel':        'GraFx-Experience/guides/set-up-production-channel/index.md'
         - 'Tutorials':
-            - '1. One team, one brand':             'GraFx-Experience/tutorials/one-team/index.md'
-            - '2. Teams per region':                'GraFx-Experience/tutorials/teams-per-region/index.md'
-            - '3. Brands and partners':             'GraFx-Experience/tutorials/brands-and-partners/index.md'
+            - 'Permissions: One team, one brand':   'GraFx-Experience/tutorials/one-team/index.md'
+            - 'Permissions: Teams per region':      'GraFx-Experience/tutorials/teams-per-region/index.md'
+            - 'Permissions: Brands and partners':   'GraFx-Experience/tutorials/brands-and-partners/index.md'
         - 'Admin':
             - 'Admin overview':                     'GraFx-Experience/admin/overview/index.md'
             - 'Spaces':                             'GraFx-Experience/admin/spaces/index.md'

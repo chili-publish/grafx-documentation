@@ -1,12 +1,12 @@
-# Tutorial 3: Brands and partners
+# Permissions: Brands and partners
 
-This is the last of three tutorials about setting up users and access. Your organization has two brands, each with its own space. Staff sign in with their work account through Single Sign-On (SSO), external agencies create content for one brand, and a print partner handles the print orders.
+This is the most advanced of the permissions tutorials. Your organization has two brands, each with its own space. Staff sign in with their work account through Single Sign-On (SSO), external agencies create content for one brand, and a print partner handles the print orders.
 
-| Level | Tutorial |
-|---|---|
-| 1 | [One team, one brand](/GraFx-Experience/tutorials/one-team/) |
-| 2 | [Teams per region](/GraFx-Experience/tutorials/teams-per-region/) |
-| **3** | **Brands and partners** (this tutorial) |
+The permissions tutorials go from simple to advanced:
+
+- [One team, one brand](/GraFx-Experience/tutorials/one-team/)
+- [Teams per region](/GraFx-Experience/tutorials/teams-per-region/)
+- **Brands and partners** (this tutorial)
 
 ## The scenario
 
@@ -28,7 +28,7 @@ This is the last of three tutorials about setting up users and access. Your orga
 
 ## Before you start
 
-- You finished [tutorial 2](/GraFx-Experience/tutorials/teams-per-region/), or know how function groups, scope groups, and field filters work.
+- You finished [Teams per region](/GraFx-Experience/tutorials/teams-per-region/), or know how function groups, scope groups, and field filters work.
 - You have the **Admin** or **Account Owner** role.
 - SSO is part of your license, and CHILI publish has connected your identity provider (IdP). See [Set up SSO](/GraFx-Experience/admin/single-sign-on/#set-up-sso).
 - Your license allows at least two spaces.
@@ -52,7 +52,7 @@ The claim values are examples. Use the exact values your IdP sends.
 ## Step 2: Add the user group types
 
 1. Go to **Admin Console** > **Settings** > **Advanced**.
-2. Under **Types**, add the rows **Function**, **Partner**, and **Brand**. Skip the ones you already have from tutorial 2.
+2. Under **Types**, add the rows **Function**, **Partner**, and **Brand**. Skip the ones you already have from Teams per region.
 3. Click **Save changes**.
 
 ## Step 3: Create the user groups
@@ -153,7 +153,7 @@ Users only see the pages they have access to, so each group gets its own navigat
 
 ## Step 9: Label the templates with the brand
 
-1. Create a field named **Brand**, of type **User Group**, used on **Template** and **Project**. See [step 5 of tutorial 2](/GraFx-Experience/tutorials/teams-per-region/#step-5-create-the-region-field).
+1. Create a field named **Brand**, of type **User Group**, used on **Template** and **Project**. See [step 5 of Teams per region](/GraFx-Experience/tutorials/teams-per-region/#step-5-create-the-region-field).
 2. In the GraFx admin, open each template and set **Brand** in **Field values**:
     - A template of one brand gets that brand, for example **Brand A**.
     - A template shared by both brands gets **Brand A** and **Brand B**.

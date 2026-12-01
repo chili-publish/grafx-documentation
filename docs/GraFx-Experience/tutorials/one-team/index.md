@@ -1,12 +1,12 @@
-# Tutorial 1: One team, one brand
+# Permissions: One team, one brand
 
-This is the first of three tutorials about setting up users and access. You set up the simplest portal: one brand, one internal team, and one space. Everyone sees every template and can create projects.
+This is the simplest of the permissions tutorials. You set up the simplest portal: one brand, one internal team, and one space. Everyone sees every template and can create projects.
 
-| Level | Tutorial |
-|---|---|
-| **1** | **One team, one brand** (this tutorial) |
-| 2 | [Teams per region](/GraFx-Experience/tutorials/teams-per-region/) |
-| 3 | [Brands and partners](/GraFx-Experience/tutorials/brands-and-partners/) |
+The permissions tutorials go from simple to advanced:
+
+- **One team, one brand** (this tutorial)
+- [Teams per region](/GraFx-Experience/tutorials/teams-per-region/)
+- [Brands and partners](/GraFx-Experience/tutorials/brands-and-partners/)
 
 ## The scenario
 
@@ -44,7 +44,7 @@ Every user is a member of **All users**, so everyone can open this space. With o
 
 ## Step 2: Create the Marketing user group
 
-Permissions always go to user groups, never to individual users. Even with one team, a named group helps: it sends members to the right page after they sign in, and it is the starting point when your setup grows in [tutorial 2](/GraFx-Experience/tutorials/teams-per-region/).
+Permissions always go to user groups, never to individual users. Even with one team, a named group helps: it sends members to the right page after they sign in, and it is the starting point when your setup grows in [Teams per region](/GraFx-Experience/tutorials/teams-per-region/).
 
 **Marketing** is a function group: it says what its members do. You don't need scope groups yet, because everyone works on the same templates. See [Plan your user groups](/GraFx-Experience/admin/users-and-groups/#plan-your-user-groups).
 
@@ -109,7 +109,7 @@ As long as you haven't created any permission groups, everyone can do everything
     The empty list of permission groups.
 
 !!! warning "The first permission group starts restricting"
-    As soon as you create a permission group, permission groups start restricting access. Create them only when you need different access for different groups, as in [tutorial 2](/GraFx-Experience/tutorials/teams-per-region/).
+    As soon as you create a permission group, permission groups start restricting access. Create them only when you need different access for different groups, as in [Teams per region](/GraFx-Experience/tutorials/teams-per-region/).
 
 ## Step 6: Check the result
 
@@ -133,4 +133,4 @@ Back in the **Admin Console**, open the test user in **All users**. Check that t
 
 ## Next
 
-Your brand grows into several regions, and each region should only work on its own templates and projects. Continue with [Tutorial 2: Teams per region](/GraFx-Experience/tutorials/teams-per-region/).
+Your brand grows into several regions, and each region should only work on its own templates and projects. Continue with [Permissions: Teams per region](/GraFx-Experience/tutorials/teams-per-region/).

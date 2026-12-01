@@ -1,12 +1,12 @@
-# Tutorial 2: Teams per region
+# Permissions: Teams per region
 
-This is the second of three tutorials about setting up users and access. Your brand now has a central brand team and marketing teams in three regions. Each region works on its own templates and projects, and the brand team works on everything.
+This permissions tutorial builds on [One team, one brand](/GraFx-Experience/tutorials/one-team/). Your brand now has a central brand team and marketing teams in three regions. Each region works on its own templates and projects, and the brand team works on everything.
 
-| Level | Tutorial |
-|---|---|
-| 1 | [One team, one brand](/GraFx-Experience/tutorials/one-team/) |
-| **2** | **Teams per region** (this tutorial) |
-| 3 | [Brands and partners](/GraFx-Experience/tutorials/brands-and-partners/) |
+The permissions tutorials go from simple to advanced:
+
+- [One team, one brand](/GraFx-Experience/tutorials/one-team/)
+- **Teams per region** (this tutorial)
+- [Brands and partners](/GraFx-Experience/tutorials/brands-and-partners/)
 
 ## The scenario
 
@@ -27,7 +27,7 @@ Access is function × scope: a regional marketer in **Regional marketing** and *
 
 ## Before you start
 
-- You finished [tutorial 1](/GraFx-Experience/tutorials/one-team/), or have a similar setup.
+- You finished [One team, one brand](/GraFx-Experience/tutorials/one-team/), or have a similar setup.
 - You have the **Admin** or **Account Owner** role.
 - Several templates are active, some for one region and some shared by all regions.
 - You have a test user who isn't an admin.
@@ -81,7 +81,7 @@ For new people, send one invitation per region, because everyone in one invitati
 4. Select **Regional marketing** and **EMEA**, then click **Send invite**.
 5. Repeat for the Americas and APAC.
 
-For people who already have an account, such as the **Marketing** group from tutorial 1:
+For people who already have an account, such as the **Marketing** group from One team, one brand:
 
 1. Open the **EMEA** group in **User groups**.
 2. Click **Add users** and select the EMEA marketers.
@@ -198,4 +198,4 @@ The project you created in step 3 stays visible to the test user. Users always k
 
 ## Next
 
-Your organization now has two brands, staff who sign in with their work account, external agencies, and a print partner. Continue with [Tutorial 3: Brands and partners](/GraFx-Experience/tutorials/brands-and-partners/).
+Your organization now has two brands, staff who sign in with their work account, external agencies, and a print partner. Continue with [Permissions: Brands and partners](/GraFx-Experience/tutorials/brands-and-partners/).
