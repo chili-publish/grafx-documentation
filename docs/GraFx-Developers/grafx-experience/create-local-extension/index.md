@@ -92,7 +92,7 @@ If you turn on **Experience pages** or **Admin Console pages**:
 - Set **Base URL** to the HTTPS address where your app is hosted. See [Hosting your extension](/GraFx-Developers/grafx-experience/overview/#hosting-your-extension).
 - Add at least one page, with a title and a path your app serves.
 
-Experience pages then show up as a page type in the page editor, named after your extension. See [Where an extension plugs in](/GraFx-Experience/extensions/#where-an-extension-plugs-in).
+Experience pages then show up as a page type in the page editor, named after your extension. See [Where an extension plugs in](/GraFx-Experience/concepts/extensions/#where-an-extension-plugs-in).
 
 ## Next step
 
