@@ -21,21 +21,21 @@ During onboarding of a new tenant, the logo entered in the branding step is appl
 
 All branding images are selected from your local device. Where they are stored depends on how your tenant was set up:
 
-- **Tenants with the Assets extension** keep working as before: space images, Layouts page images and file settings are stored in the Assets extension; tenant logo, favicon and login images are stored in GraFx Experience.
-- **New GraFx tenants without the Assets extension** upload every branding image to **GraFx Media** in the connected CHILI GraFx environment, through the environment's default media connector. GraFx Experience keeps a copy for display, so the portal does not depend on the connector at render time.
+- **Tenants with the legacy Assets module** keep working as before: space images, Layouts page images and file settings are stored in Assets; tenant logo, favicon and login images are stored in GraFx Experience.
+- **New GraFx tenants without Assets** upload every branding image to **GraFx Media** in the connected CHILI GraFx environment, through the environment's default media connector. GraFx Experience keeps a copy for display, so the portal does not depend on the connector at render time.
 
-For images uploaded to GraFx Media, replacing or removing a branding image only clears the reference in GraFx Experience. The file in GraFx Media is never deleted, so it stays available to other pages or templates that use it. Images stored in the Assets extension or in GraFx Experience keep the behavior they had before this release when they are replaced or removed.
+For images uploaded to GraFx Media, replacing or removing a branding image only clears the reference in GraFx Experience. The file in GraFx Media is never deleted, so it stays available to other pages or templates that use it. Images stored in Assets or in GraFx Experience keep their existing behavior when they are replaced or removed.
 
 ## Image requirements
 
 - Images only. Videos and other file types are not accepted for branding.
 - Favicons uploaded to GraFx Media must be **PNG** and no larger than **250 KB**. A file that does not meet these rules is rejected before upload, and the previous favicon stays in place.
-- Favicons stored in the Assets extension accept `.ico`, `.svg` and `.png`, with the same 250 KB limit.
+- Favicons stored in Assets accept `.ico`, `.svg` and `.png`, with the same 250 KB limit.
 - Logos, favicons and login images are displayed at their stored resolution. Upload them at the size you want them shown.
 
 ## Images in CMS pages
 
-Images placed in pages — inline images, card images, banner and slider backgrounds — are picked through the CMS image picker. On tenants without the Assets extension, the picker browses the default media connector of your CHILI GraFx environment and can upload new images to GraFx Media. Images on pages are automatically resized for the container they appear in and delivered as WebP, so pages stay fast; SVG and GIF files are served as-is.
+Images placed in pages — inline images, card images, banner and slider backgrounds — are picked through the CMS image picker. On tenants without Assets, the picker browses the default media connector of your CHILI GraFx environment and can upload new images to GraFx Media. Images on pages are automatically resized for the container they appear in and delivered as WebP, so pages stay fast; SVG and GIF files are served as-is.
 
 The resized copies are only used for pages. GraFx Studio and output generation always use the original, high-resolution asset.
 

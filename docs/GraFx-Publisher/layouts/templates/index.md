@@ -92,7 +92,7 @@ After you change a variable-driven template in GraFx Publisher, publish a new te
 
 ### Metadata source
 
-On portals with the Assets extension, map template frames to **metadata attributes** of assets. When a user places an image, its metadata, such as product information, price, or availability, is filled into the document.
+On portals with the legacy **Assets** module, map template frames to **metadata attributes** of assets. When a user places an image, its metadata, such as product information, price, or availability, is filled into the document.
 
 1. Click **Import CHILI fields** to load the frames that have metadata attributes.
 2. Click **Import metadata fields** to load the metadata attributes.
@@ -109,4 +109,4 @@ Then import the template fields and the CSV fields, and map each template field 
 
 ### DAM URL
 
-On portals with the Assets extension, the **DAM URL** sets which entry point users pick images from in this template. The default is often all assets, but you can limit it to specific categories, for example only employee photos on a certificate template. Users can then pick images without upload rights.
+On portals with Assets, the **DAM URL** sets which entry point users pick images from in this template. The default is often all assets, but you can limit it to specific categories, for example only employee photos on a certificate template. Users can then pick images without upload rights.
