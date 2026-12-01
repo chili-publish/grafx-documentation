@@ -1,10 +1,10 @@
 # Outputs
 
-The **Outputs** page of the CHILI GraFx extension lists every file GraFx Experience generates: the previews made when you add a template or create a version, and the files produced from users' projects. Use it to follow generation and to find out why something failed.
+The **Outputs** page of the GraFx admin lists every file GraFx Experience generates: the previews made when you add a template or create a version, and the files produced from users' projects. Use it to follow generation and to find out why something failed.
 
 ## The outputs list
 
-In the CHILI GraFx extension admin console, go to **Outputs**.
+In the GraFx admin (**Admin Console** > **Extensions** > **Installed** > **GraFx**), go to **Outputs**.
 
 | Column | What it shows |
 |---|---|
@@ -41,6 +41,6 @@ Each person sees the reason for the failures that concern them:
 
 | Who | Where they see the reason |
 |---|---|
-| **Admins** | Template preview, project preview, and production output failures, in the CHILI GraFx extension |
+| **Admins** | Template preview, project preview, and production output failures, in the GraFx admin |
 | **End users** | Their own project preview and download failures, in the editor and the projects list |
 | **Order creators and print partners** | Production output failures, in the production output views |

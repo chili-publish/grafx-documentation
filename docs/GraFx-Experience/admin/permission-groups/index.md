@@ -1,6 +1,6 @@
 # Permission groups
 
-Permission groups control who can see and do what with the resources of the CHILI GraFx extension: templates, projects, production channels, and production outputs. You assign each permission group to a user group, so every member of that user group gets its rules.
+Permission groups control who can see and do what with the CHILI GraFx resources in GraFx Experience: templates, projects, production channels, and production outputs. You assign each permission group to a user group, so every member of that user group gets its rules.
 
 Permission groups work on top of page access. A user first needs access to the page where a resource appears. See [Roles & permissions](/GraFx-Experience/overview/roles-permissions/) and [Visibility & access](/GraFx-Experience/admin/page-visibility/).
 
@@ -62,9 +62,9 @@ Actions are checked in two places:
 | Where | What it controls |
 |---|---|
 | **Portal pages** | What users see and can do on pages with GraFx components: browse templates, create and edit projects, download or send output |
-| **Admin Console** | What users can do in the CHILI GraFx extension: add templates, publish versions, manage production channels |
+| **Admin Console** | What users can do in the GraFx admin: add templates, publish versions, manage production channels |
 
-The same action name can control different things in each place. **View** on a template shows it in the **GraFx Content Exploration** component on a page. **Create** on a template allows **New template** in the extension under **Admin Console** > **Extensions** > **Installed**.
+The same action name can control different things in each place. **View** on a template shows it in the **GraFx Content Exploration** component on a page. **Create** on a template allows **New template** in the GraFx admin, under **Admin Console** > **Extensions** > **Installed** > **GraFx**.
 
 When a user lacks an action, its control stays visible but disabled. Users see the feature exists, but can't use it.
 

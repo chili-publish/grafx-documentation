@@ -63,13 +63,7 @@ This determines how users personalize content in a governed way.
 
 ## Extensions
 
-Extensions add functionality to your portal:
-
-- Activate the **GraFx Experience layer** extension
-- Enable other extensions (media, translations)
-- Configure how extensions are presented
-
-Extensions extend the portal’s capabilities beyond the core. See [Extensions](/GraFx-Experience/concepts/extensions/).
+Extensions add functionality beyond the core of the portal, such as personalized video with [Plainly](/GraFx-Experience/extensions/plainly/). Admins enable them and configure how they are presented. See [Extensions](/GraFx-Experience/concepts/extensions/) and [Manage extensions](/GraFx-Experience/admin/extensions/).
 
 ## Branding & login
 
@@ -96,7 +90,7 @@ The **Platform** section summarizes your portal:
 | **Admins** | The number of users with the Admin role |
 | **Spaces** | The spaces you created, against your license limit |
 
-The **Extensions** section only shows blocks for the extensions on your license. When the CHILI GraFx extension is enabled, it shows:
+The **Extensions** section only shows blocks for what is on your license. The **GraFx** block shows:
 
 | Stat | What it shows |
 |---|---|
@@ -108,6 +102,6 @@ The **Extensions** section only shows blocks for the extensions on your license.
 | **Downloads** | Downloads generated |
 | **Production outputs** | Production outputs rendered |
 
-When you reach your template limit, set unused templates to inactive before you add new ones. **Total templates** matches the number of templates in the extension's **Templates** list without filters.
+When you reach your template limit, set unused templates to inactive before you add new ones. **Total templates** matches the number of templates in the **Templates** list of the GraFx admin without filters.
 
 At the bottom, **More resources** links to the documentation, to support, and to sales for licensing questions.

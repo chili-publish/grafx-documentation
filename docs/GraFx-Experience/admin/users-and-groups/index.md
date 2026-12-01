@@ -22,7 +22,7 @@ Every user is always a member of **All users**. This group can't be removed.
 
 | Column | What it shows |
 |---|---|
-| **Email** | Initials, display name, and email address, with an **SSO** badge for users who sign in through [Single Sign-On](/GraFx-Experience/extensions/single-sign-on/) |
+| **Email** | Initials, display name, and email address, with an **SSO** badge for users who sign in through [Single Sign-On](/GraFx-Experience/admin/single-sign-on/) |
 | **Role** | **User**, **Admin**, or **Account Owner** |
 | **Status** | Active or suspended |
 | **Last seen** | When the user last used the portal |
@@ -81,7 +81,7 @@ Click **Create** and fill in:
 
 | Field | Description |
 |---|---|
-| **Group name** | Only admins and the Account Owner see it. Translate it for other places with [Translations](/GraFx-Experience/extensions/translations/#translate-labels) |
+| **Group name** | Only admins and the Account Owner see it. Translate it for other places with [Translations](/GraFx-Experience/admin/translations/#translate-labels) |
 | **Description** | Optional, to remember what the group is for |
 | **User group type** | A category for related groups. See [User group types](#user-group-types) |
 | **Redirect on login** | The page members land on after signing in |
@@ -110,7 +110,7 @@ Define the types in **Admin Console** > **Settings** > **Advanced**, under **Typ
 
 Email domain mapping adds users to groups based on their email domain, every time they sign in. Use it when your identity provider has only a few groups, but you need finer groups in GraFx Experience.
 
-Set the rules in **Admin Console** > **Users and groups** > **E-mail domain mapping**. Users keep the groups they get through [Single Sign-On](/GraFx-Experience/extensions/single-sign-on/) and also get every group that matches their domain.
+Set the rules in **Admin Console** > **Users and groups** > **E-mail domain mapping**. Users keep the groups they get through [Single Sign-On](/GraFx-Experience/admin/single-sign-on/) and also get every group that matches their domain.
 
 !!! example "One partner group in the IdP, one group per partner in GraFx Experience"
     All partner users are in one group in your directory, `portal_partner`. SSO maps it to the **Partner** user group. You also create **Partner A** and **Partner B**, and map the domains `partnera.com` and `partnerb.com` to them.

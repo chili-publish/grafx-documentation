@@ -13,7 +13,7 @@ This guide explains how a DAM reaches the portal, and how to set it up.
 
 ## Before you start
 
-- The CHILI GraFx extension is connected to your CHILI GraFx environment. See [Connect to CHILI GraFx](/GraFx-Experience/guides/connect-to-chili-grafx/).
+- GraFx Experience is connected to your CHILI GraFx environment. See [Connect to CHILI GraFx](/GraFx-Experience/guides/connect-to-chili-grafx/).
 - A media connector exists for your DAM. See [Media connectors](/GraFx-Studio/concepts/connectors-media/).
 
 ## Step 1: Install the connector

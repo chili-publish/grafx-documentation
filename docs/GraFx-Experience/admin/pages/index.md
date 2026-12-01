@@ -25,7 +25,7 @@ The top bar holds the page-level actions:
 
 | Control | What it does |
 |---|---|
-| **Translations** | Switches the language you edit. See [Translations](/GraFx-Experience/extensions/translations/#translate-page-content) |
+| **Translations** | Switches the language you edit. See [Translations](/GraFx-Experience/admin/translations/#translate-page-content) |
 | **Import / export** | Downloads the page as JSON, or fills it from a JSON file. See [Reuse a page in another space](#reuse-a-page-in-another-space) |
 | **Save** | Stores your changes as a draft. Users don't see them yet |
 | **Save & Publish** | Publishes your changes. See [Publish changes](#publish-changes) |

@@ -3,7 +3,7 @@
 A Layouts template links a GraFx Publisher template to GraFx Experience, so users can create documents from it in the browser. For each template, you set who can use it, how the editor looks, how documents move between users, and how they can be exported.
 
 !!! warning "Existing templates only"
-    Layouts is a legacy extension. Build new templates in GraFx Studio and add them with the [CHILI GraFx extension](/GraFx-Experience/concepts/chili-grafx-extension/).
+    Layouts is legacy. Build new templates in GraFx Studio and add them to GraFx Experience as [templates](/GraFx-Experience/concepts/chili-grafx/).
 
 ## Who builds the templates
 

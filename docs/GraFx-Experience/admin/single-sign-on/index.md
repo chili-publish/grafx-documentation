@@ -31,7 +31,7 @@ This happens at every login, so group membership stays in line with your directo
 
 ## Set up SSO
 
-SSO is part of your license, and CHILI publish enables the **Single Sign-On** extension on your portal. Setup is a joint project between CHILI publish, your IT team, and your GraFx Experience admins.
+SSO is part of your license, and CHILI publish enables Single Sign-On on your portal. Setup is a joint project between CHILI publish, your IT team, and your GraFx Experience admins.
 
 ### 1. Prepare
 
@@ -85,7 +85,7 @@ CHILI publish then completes the connection. To test it, sign in with a corporat
 
 ### 4. Map claims to user groups
 
-Admins map the claim values to user groups in the extension settings. See [Map claims to user groups](#map-claims-to-user-groups).
+Admins map the claim values to user groups in the Single Sign-On settings. See [Map claims to user groups](#map-claims-to-user-groups).
 
 ### 5. Test and go live
 

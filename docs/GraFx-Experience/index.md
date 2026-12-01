@@ -20,12 +20,12 @@ A designer built the campaign in GraFx Studio — locking in brand colors, appro
 
 To make that campaign available to store owners like her, HQ sets up a branded portal — their own corner of the web, with access controls and output settings already in place. That portal is **GraFx Experience**.
 
-The bridge between the Design Systems in GraFx Studio and the portal is the **CHILI GraFx extension** — where HQ defines which Design Systems are available, who can access them, and how output is produced.
+GraFx Experience works directly with CHILI GraFx: in the **GraFx admin**, HQ defines which Design Systems are available, who can access them, and how output is produced.
 
 Designers create. HQ publishes. Local teams activate.
 
 ## In this section
 
-- [GraFx Experience](concepts/grafx-experience/) — What the portal is and how it works
-- [CHILI GraFx extension](concepts/chili-grafx-extension/) — How Design Systems are made available in the portal
-- [Configure a Design System](guides/configure-design-system/) — How to link and configure a GraFx Studio Design System for use in GraFx Experience
+- [GraFx Experience](/GraFx-Experience/concepts/grafx-experience/) — What the portal is and how it works
+- [CHILI GraFx in GraFx Experience](/GraFx-Experience/concepts/chili-grafx/) — How Design Systems are made available in the portal
+- [Configure a Design System](/GraFx-Experience/guides/configure-design-system/) — How to link and configure a GraFx Studio Design System for use in GraFx Experience

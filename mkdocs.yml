@@ -75,6 +75,7 @@ plugins:
         'GraFx-Studio/releasenotes.md': 'release-notes/index.md'
         'releasenotes/index.md': 'release-notes/index.md'
         'release-notes/experimental/index.md': 'release-notes/feature-maturity/index.md'
+        'GraFx-Experience/concepts/chili-grafx-extension/index.md': 'GraFx-Experience/concepts/chili-grafx/index.md'
         # 'release-notes/index.md': 'platform-updates/index.md'
   - search
   # Click a screenshot to open it full screen. Every image is wrapped unless it
@@ -389,6 +390,7 @@ nav:
             - 'First-time setup checklist':         'GraFx-Experience/getting-started/first-time-setup-checklist/index.md'
         - 'Concepts':
             - 'GraFx Experience':                   'GraFx-Experience/concepts/grafx-experience/index.md'
+            - 'CHILI GraFx in GraFx Experience':    'GraFx-Experience/concepts/chili-grafx/index.md'
             - 'Extensions':                         'GraFx-Experience/concepts/extensions/index.md'
             - 'Fields':                             'GraFx-Experience/concepts/fields/index.md'
             - 'Template versioning':                'GraFx-Experience/concepts/template-versioning/index.md'
@@ -406,11 +408,13 @@ nav:
             - 'Spaces':                             'GraFx-Experience/admin/spaces/index.md'
             - 'Users & groups':                     'GraFx-Experience/admin/users-and-groups/index.md'
             - 'Permission groups':                  'GraFx-Experience/admin/permission-groups/index.md'
+            - 'Single Sign-On':                     'GraFx-Experience/admin/single-sign-on/index.md'
             - 'Pages':                              'GraFx-Experience/admin/pages/index.md'
             - 'Page components':                    'GraFx-Experience/admin/page-components/index.md'
             - 'Brand templates':                    'GraFx-Experience/admin/brand-templates/index.md'
             - 'Navigation':                         'GraFx-Experience/admin/navigation/index.md'
             - 'Visibility & access':                'GraFx-Experience/admin/page-visibility/index.md'
+            - 'Translations':                       'GraFx-Experience/admin/translations/index.md'
             - 'Design Systems':                     'GraFx-Experience/admin/design-systems/index.md'
             - 'Outputs':                            'GraFx-Experience/admin/outputs/index.md'
             - 'Branding & login':                   'GraFx-Experience/admin/branding/index.md'
@@ -423,10 +427,7 @@ nav:
             - 'Download and order output':          'GraFx-Experience/end-user/output-and-download/index.md'
         - 'Extensions':
             - 'Overview':                           'GraFx-Experience/extensions/index.md'
-            - 'CHILI GraFx':                        'GraFx-Experience/concepts/chili-grafx-extension/index.md'
             - 'Plainly':                            'GraFx-Experience/extensions/plainly/index.md'
-            - 'Single Sign-On':                     'GraFx-Experience/extensions/single-sign-on/index.md'
-            - 'Translations':                       'GraFx-Experience/extensions/translations/index.md'
         - 'Reference':
             - 'Glossary':                           'GraFx-Experience/reference/glossary/index.md'
         - 'Build an extension ...':                 'GraFx-Developers/grafx-experience/overview/index.md'

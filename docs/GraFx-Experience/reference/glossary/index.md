@@ -10,7 +10,6 @@ Terms used in the GraFx Experience documentation.
 | **All users** | The user group every user belongs to. It can't be removed |
 | **Brand template** | A ready-made page layout to start a new page from. See [Brand templates](/GraFx-Experience/admin/brand-templates/) |
 | **Campaign** | How a template appears to users in the portal |
-| **CHILI GraFx extension** | The extension that brings Design Systems from GraFx Studio into the portal. See [CHILI GraFx extension](/GraFx-Experience/concepts/chili-grafx-extension/) |
 | **Design System** | A template built in GraFx Studio, with its layouts, variables, and brand rules |
 | **Email domain mapping** | Rules that add users to user groups based on their email domain. See [Email domain mapping](/GraFx-Experience/admin/users-and-groups/#email-domain-mapping) |
 | **Extension** | An application that adds a capability to the portal. See [Extensions](/GraFx-Experience/concepts/extensions/) |
@@ -18,6 +17,7 @@ Terms used in the GraFx Experience documentation.
 | **External link** | A navigation item that opens an outside URL in a new tab |
 | **Field** | Reusable metadata for templates, projects, production channels, and production outputs. See [Fields](/GraFx-Experience/concepts/fields/) |
 | **Folder** | A page tree item that groups pages into a sub-menu. See [Folders](/GraFx-Experience/admin/navigation/#folders) |
+| **GraFx admin** | Where admins manage templates, fields, production channels, projects, and outputs: **Admin Console** > **Extensions** > **Installed** > **GraFx**. See [CHILI GraFx in GraFx Experience](/GraFx-Experience/concepts/chili-grafx/) |
 | **GraFx components** | The page components that show templates, projects, and production output on a page. See [GraFx components](/GraFx-Experience/admin/page-components/#grafx-components) |
 | **GraFx Portal Builder** | The part of GraFx Experience where admins build pages: the page editor, page tree, page components, brand templates, and translations |
 | **Launchpad** | The page with a tile for every space a user can open. See [The launchpad](/GraFx-Experience/admin/spaces/#the-launchpad) |
@@ -31,7 +31,7 @@ Terms used in the GraFx Experience documentation.
 | **Project** | A user's saved copy of a template, with their chosen layouts and values |
 | **Role** | **User**, **Admin**, or **Account Owner**: what a user can manage in the portal |
 | **Space** | A separate area of the portal with its own pages, navigation, styling, and access. See [Spaces](/GraFx-Experience/admin/spaces/) |
-| **Template** | A record in the CHILI GraFx extension that points to a Design System. See [Template status](/GraFx-Experience/concepts/template-status/) |
+| **Template** | A record in the GraFx admin that points to a Design System. See [Template status](/GraFx-Experience/concepts/template-status/) |
 | **User** | The role for people who use the portal without managing it |
 | **User group** | A set of users that share the same access. See [Users & groups](/GraFx-Experience/admin/users-and-groups/) |
 | **User group type** | A category for user groups, such as Internal or Partners |

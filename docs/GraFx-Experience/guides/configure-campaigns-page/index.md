@@ -9,7 +9,7 @@ The campaigns page is built using the **GraFx Content Exploration widget**, whic
 
 ## Before you start
 
-- Templates must exist in the extension and be set to **Active** status.
+- Templates must exist in the GraFx admin and be set to **Active** status.
 - Relevant fields must be created and marked as **Used on template**.
 - User groups must be set up and users assigned to the correct groups.
 - (Optional) Templates have a main visual uploaded for display in the grid.

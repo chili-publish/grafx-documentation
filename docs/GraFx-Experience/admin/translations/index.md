@@ -7,13 +7,13 @@ You translate two kinds of content, in two places:
 | What | Where you translate it |
 |---|---|
 | Page content | In the page editor of **GraFx Portal Builder**, with the **Translations** menu |
-| Labels: field names and values, space names, user group names, the login page, and template names | In the **Translations** extension in the **Admin Console** |
+| Labels: field names and values, space names, user group names, the login page, and template names | In **Translations** in the **Admin Console** |
 
 A label without a translation shows in the default language. A page without a translation is hidden for users in that language.
 
 ## Before you start
 
-Translations need the **Translations** extension. If it is missing under **Admin Console** > **Extensions** > **Installed**, contact CHILI publish.
+Translations must be enabled on your portal. If **Translations** is missing under **Admin Console** > **Extensions** > **Installed**, contact CHILI publish.
 
 Then set the languages you want to work with. See [Set the available languages](#set-the-available-languages).
 
@@ -25,13 +25,13 @@ Then set the languages you want to work with. See [Set the available languages](
     - To add a language, open the dropdown on the right and search for it.
     - To remove a language, click the **×** on its tag.
 
-Only the languages listed here are available, both in the page editor and in the Translations extension.
+Only the languages listed here are available, both in the page editor and in the Translations settings.
 
 The default language of your portal is set separately. Every missing label translation falls back to it.
 
 ## Translate page content
 
-Page content is translated in the page editor, not in the Translations extension.
+Page content is translated in the page editor, not in the Translations settings.
 
 1. Open the page in the [page editor](/GraFx-Experience/admin/pages/#page-editor).
 2. In the top bar, open the **Translations** menu and pick a language that has no translation yet.

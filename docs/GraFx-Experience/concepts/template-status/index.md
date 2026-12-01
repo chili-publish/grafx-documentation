@@ -1,6 +1,6 @@
 # Template status
 
-Every template in the CHILI GraFx extension has a status. The status decides whether end users can see the template and work with it. It works together with [template versioning](/GraFx-Experience/concepts/template-versioning/): a template must be **Active** and have a published version before users can start projects from it.
+Every template in GraFx Experience has a status. The status decides whether end users can see the template and work with it. It works together with [template versioning](/GraFx-Experience/concepts/template-versioning/): a template must be **Active** and have a published version before users can start projects from it.
 
 ## The three statuses
 
@@ -26,4 +26,4 @@ When you reach the limit, set templates you no longer use to **Inactive** before
 
 ## Find templates by status
 
-In the extension's templates list, filter on **Status** to see only **Active**, **Inactive**, or **Expired** templates. Combine the filter with search, which looks at the name, the reference, and the GraFx Studio ID.
+In the templates list of the GraFx admin, filter on **Status** to see only **Active**, **Inactive**, or **Expired** templates. Combine the filter with search, which looks at the name, the reference, and the GraFx Studio ID.

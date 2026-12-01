@@ -1,9 +1,9 @@
 # Layouts in GraFx Experience
 
-**Layouts** is the legacy creative automation extension of GraFx Experience. It brings GraFx Publisher templates into a portal, so users can create **documents** in the browser, export production-ready files, and order print from a print partner.
+**Layouts** is the legacy creative automation module of GraFx Experience. It brings GraFx Publisher templates into a portal, so users can create **documents** in the browser, export production-ready files, and order print from a print partner.
 
 !!! warning "New GraFx Publisher templates can no longer be added"
-    Layouts only supports existing GraFx Publisher templates and the documents made from them. Build new templates in GraFx Studio and add them to the portal with the [CHILI GraFx extension](/GraFx-Experience/concepts/chili-grafx-extension/).
+    Layouts only supports existing GraFx Publisher templates and the documents made from them. Build new templates in GraFx Studio and add them to the portal as [templates in GraFx Experience](/GraFx-Experience/concepts/chili-grafx/).
 
 ## What Layouts does
 

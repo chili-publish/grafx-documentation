@@ -147,7 +147,7 @@ Use an iframe to embed a third-party tool, a dashboard, or a partner portal by i
 
 ## GraFx components
 
-When the [CHILI GraFx extension](/GraFx-Experience/concepts/chili-grafx-extension/) is enabled, three more page components bring design systems onto a page:
+Three more page components bring Design Systems from [CHILI GraFx](/GraFx-Experience/concepts/chili-grafx/) onto a page:
 
 | Component | What users do with it |
 |---|---|

@@ -15,14 +15,7 @@ Extensions reach beyond the core, to the work around it:
 | **Channels** | More places to send content, such as advertising platforms, print, and in-store |
 | **Measure** | A connection to analytics tools |
 
-Each extension has its own page in the **Extensions** section:
-
-| Extension | What it adds |
-|---|---|
-| [CHILI GraFx](/GraFx-Experience/concepts/chili-grafx-extension/) | Design Systems from GraFx Studio, projects, and output in the portal |
-| [Plainly](/GraFx-Experience/extensions/plainly/) | Personalized video from Adobe After Effects templates |
-| [Single Sign-On (SSO)](/GraFx-Experience/extensions/single-sign-on/) | Sign-in with your identity provider, with user groups mapped from it |
-| [Translations](/GraFx-Experience/extensions/translations/) | The portal and its pages in several languages |
+Each extension has its own page in the **Extensions** section. Today that is [Plainly](/GraFx-Experience/extensions/plainly/), for personalized video from Adobe After Effects templates.
 
 ## Native and custom extensions
 
