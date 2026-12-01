@@ -403,6 +403,9 @@ nav:
             - 'Set up a production channel':        'GraFx-Experience/guides/set-up-production-channel/index.md'
         - 'Admin':
             - 'Admin overview':                     'GraFx-Experience/admin/overview/index.md'
+            - 'Spaces':                             'GraFx-Experience/admin/spaces/index.md'
+            - 'Users & groups':                     'GraFx-Experience/admin/users-and-groups/index.md'
+            - 'Permission groups':                  'GraFx-Experience/admin/permission-groups/index.md'
             - 'Pages':                              'GraFx-Experience/admin/pages/index.md'
             - 'Page components':                    'GraFx-Experience/admin/page-components/index.md'
             - 'Brand templates':                    'GraFx-Experience/admin/brand-templates/index.md'
