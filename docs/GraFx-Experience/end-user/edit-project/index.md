@@ -12,6 +12,8 @@ When you open a project, the editing experience shows:
 
 ![The editing experience showing the All layouts tab selected, the Customize panel on the left with variable fields, and the canvas preview on the right](ge2.png){.screenshot-full}
 
+The panels and options you see are set for your user group in the template's workflow settings. A colleague in another group may see a different editor for the same template.
+
 ## Editing all layouts at once
 
 The **All layouts** tab is selected by default. Changes made here apply to every layout in your project simultaneously.
@@ -24,6 +26,16 @@ Click an individual layout tab to switch to that layout. Changes made in this vi
 
 This is useful when you need to make an exception — for example, a different price point on a specific print format, or a different crop on a social media layout.
 
+## Linked and unlinked layouts
+
+Most variables are linked across layouts. When you change one on the **All layouts** tab, every layout that uses it updates together.
+
+To edit a layout completely on its own, select **Unlink** in the **...** menu of its tab. The layout is then detached from the shared variables on the **All layouts** tab.
+
+## Cropping images per layout
+
+For image variables, you can crop how the image appears in each layout, including unlinked and duplicated layouts. The crop applies to the layout you are editing. Click **Save** before you switch tabs, so the crop is stored on that layout.
+
 ## Types of variables
 
 The Customize panel shows all the variables available in the template. Depending on how the template was built in GraFx Studio, these can include:
@@ -34,6 +46,22 @@ The Customize panel shows all the variables available in the template. Depending
 - **Image** — replace an image by uploading a file or selecting from the media library
 
 When you change a variable, all affected layouts are highlighted in the layout tabs so you can see exactly what will change.
+
+### Always visible variables
+
+Some variables are set as **always visible** in the template. They stay in the Customize panel whichever layout tab you select. When you change one, the previews of all layouts in your project update at once.
+
+### Preflight errors on save
+
+A template can check that your values meet brand or production rules before the project is saved. When you click **Save** and a value breaks a rule, a notification lists the errors. Fix the highlighted variables in the Customize panel, then save again.
+
+| Situation | What to do |
+|---|---|
+| The text is too long for its area | Shorten the headline or body text |
+| A required image is missing | Add an image |
+| The combination of values isn't allowed | Change the dropdown or number fields to an allowed combination |
+
+The rules come from the template's design. If you're not sure what a rule means, ask your admin or the template owner.
 
 ## Adding layouts
 
