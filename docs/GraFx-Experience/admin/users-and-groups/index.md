@@ -111,7 +111,7 @@ Define the types in **Admin Console** > **Settings** > **Advanced**, under **Typ
 
 Email domain mapping adds users to groups based on their email domain, every time they sign in. Use it when your identity provider has only a few groups, but you need finer groups in GraFx Experience.
 
-Set the rules in **Admin Console** > **Users and groups** > **E-mail domain mapping**. Users keep the groups they get through [Single Sign-On](/GraFx-Experience/admin/single-sign-on/) and also get every group that matches their domain.
+Set the rules in **Admin Console** > **Users and groups** > **Email domain mapping**. Users keep the groups they get through [Single Sign-On](/GraFx-Experience/admin/single-sign-on/) and also get every group that matches their domain.
 
 !!! example "One partner group in the IdP, one group per partner in GraFx Experience"
     All partner users are in one group in your directory, `portal_partner`. SSO maps it to the **Partner** user group. You also create **Partner A** and **Partner B**, and map the domains `partnera.com` and `partnerb.com` to them.

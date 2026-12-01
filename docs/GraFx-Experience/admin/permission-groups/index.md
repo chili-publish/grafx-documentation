@@ -40,7 +40,7 @@ Two rules always hold:
 ## Create a permission group
 
 1. Go to **Admin Console** > **Settings** > **Permissions**.
-2. Click **Create permission group**.
+2. Click **Create**.
 3. Select the **User group** this permission group applies to: the function group.
 4. Set the **Weight**.
 5. Under **Content resources**, add each resource you want to control.

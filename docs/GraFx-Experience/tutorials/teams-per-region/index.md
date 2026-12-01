@@ -97,7 +97,7 @@ Put your test user in **Regional marketing** and **EMEA**.
 
 A field of type **User Group** labels templates and projects with scope groups.
 
-1. Go to **Admin Console** > **Settings** > **Fields and permissions** > **Fields** and create a field.
+1. Go to **Admin Console** > **Settings** > **Fields** and click **Create**.
 2. Fill in:
 
     | Setting | Value |
@@ -136,7 +136,7 @@ Projects created from a template take over its field values, so a project made f
 
 You create one permission group per function group, not one per region. The **Region** field filter limits each regional marketer to their own regions.
 
-1. Go to **Admin Console** > **Settings** > **Permissions** and click **Create permission group**.
+1. Go to **Admin Console** > **Settings** > **Permissions** and click **Create**.
 2. Create **Brand team**:
 
     | Setting | Value |
@@ -147,7 +147,7 @@ You create one permission group per function group, not one per region. The **Re
     | **Project** | No field filter. Actions: all |
     | **Production output** | No field filter. Actions: **View** |
 
-3. Click **Save**, then click **Create permission group** again.
+3. Click **Save**, then click **Create** again.
 4. Create **Regional marketing**:
 
     | Setting | Value |

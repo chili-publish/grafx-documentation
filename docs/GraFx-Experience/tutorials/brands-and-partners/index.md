@@ -109,12 +109,12 @@ At every sign-in, users get every group that matches their claims. A brand marke
 
 All agency users are in one group in your directory, `gx_partner`, so SSO gives them **Agencies**. Email domain mapping adds the brand they work for.
 
-1. Go to **Admin Console** > **Users and groups** > **E-mail domain mapping**.
+1. Go to **Admin Console** > **Users and groups** > **Email domain mapping**.
 2. Map `studionorth.com` to **Brand A**.
 3. Map `studiosouth.com` to **Brand B**.
 
 !!! abstract "Screenshot to add: `t3-04.png`"
-    The **E-mail domain mapping** page with the two domains mapped.
+    The **Email domain mapping** page with the two domains mapped.
 
 | Email address | Groups after sign-in |
 |---|---|

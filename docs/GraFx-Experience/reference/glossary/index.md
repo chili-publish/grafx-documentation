@@ -18,7 +18,7 @@ Terms used in the GraFx Experience documentation.
 | **Field** | Reusable metadata for templates, projects, production channels, and production outputs. See [Fields](/GraFx-Experience/concepts/fields/) |
 | **Function group** | A user group whose permission group decides what its members may do. See [Permission groups](/GraFx-Experience/admin/permission-groups/#how-it-works) |
 | **Folder** | A page tree item that groups pages into a sub-menu. See [Folders](/GraFx-Experience/admin/navigation/#folders) |
-| **GraFx admin** | Where admins manage templates, fields, production channels, projects, and outputs: **Admin Console** > **Extensions** > **Installed** > **GraFx**. See [CHILI GraFx in GraFx Experience](/GraFx-Experience/concepts/chili-grafx/) |
+| **GraFx admin** | Where admins manage templates, production channels, projects, and outputs: **Admin Console** > **Extensions** > **Installed** > **GraFx**. See [CHILI GraFx in GraFx Experience](/GraFx-Experience/concepts/chili-grafx/) |
 | **GraFx components** | The page components that show templates, projects, and production output on a page. See [GraFx components](/GraFx-Experience/admin/page-components/#grafx-components) |
 | **GraFx Portal Builder** | The part of GraFx Experience where admins build pages: the page editor, page tree, page components, brand templates, and translations |
 | **Launchpad** | The page with a tile for every space a user can open. See [The launchpad](/GraFx-Experience/admin/spaces/#the-launchpad) |
