@@ -43,4 +43,8 @@ A field can be applied to one or more of the following:
 
 Fields are defined centrally and then assigned to individual templates. When a field is assigned to a template, an admin sets its value for that template. The same field (e.g. "Template Type") can have different values on different templates.
 
-See [Manage fields](../../guides/manage-fields/) for step-by-step instructions on creating and assigning fields.
+See [Manage fields](/GraFx-Experience/guides/manage-fields/) for step-by-step instructions on creating and assigning fields.
+
+## Fields and permission groups
+
+User group fields also drive field-based visibility in [permission groups](/GraFx-Experience/admin/permission-groups/#field-based-visibility). For example, a permission group can limit a user group to the templates and projects of one region. The same fields work for templates and projects, so access stays consistent across both.

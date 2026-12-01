@@ -31,6 +31,11 @@ Define where output goes after a user finishes personalizing a template — a do
 **Projects**
 When an end user creates a project from a campaign, the result is a named, saved instance of a template with the user's chosen layouts and variable values. Admins can monitor all projects across the platform from the extension's admin console.
 
+**Outputs**
+Every file the extension generates, from template previews to production files, is listed with its status and, when it failed, the reason. See [Outputs](/GraFx-Experience/admin/outputs/).
+
+Each template also has a status that decides whether users can see it. See [Template status](/GraFx-Experience/concepts/template-status/).
+
 ## Connecting the extension to CHILI GraFx
 
 The extension authenticates to your CHILI GraFx environment using a Client ID and Client Secret. These are created in **Integrations** inside CHILI GraFx.

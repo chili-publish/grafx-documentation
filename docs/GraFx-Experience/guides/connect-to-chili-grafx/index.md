@@ -52,3 +52,26 @@ When you change the permissions of the integration in CHILI GraFx, open **Enviro
 ## Subscription sync
 
 GraFx Experience reads your CHILI GraFx subscription each time you save the GraFx authentication, and keeps it in sync every hour after that. Changes to your subscription in CHILI GraFx reach GraFx Experience within about an hour.
+
+## Optional authentication fields
+
+The **GraFx Authentication** page can also hold these fields. Only fill them in when CHILI publish gives you a value:
+
+| Field | What it is for |
+|---|---|
+| Redirect URIs | Up to three callback URLs. See [Extensions](/GraFx-Experience/concepts/extensions/#where-extensions-are-managed) |
+| Studio UI CDN URL | The CDN address of the GraFx Studio UI files |
+| Studio UI SDK URL | The address of the GraFx Studio UI SDK |
+| Editor link | A link to the GraFx editor |
+
+## Preview output settings
+
+Template and project previews are generated with an output setting per layout intent. Choose them in the extension's settings:
+
+| Setting | Used for previews of |
+|---|---|
+| Digital static output setting | Digital static layouts |
+| Digital animated output setting | Digital animated layouts |
+| Print output setting | Print layouts |
+
+When nothing is selected, previews use the standard JPG setting. To follow preview generation, see [Outputs](/GraFx-Experience/admin/outputs/).
