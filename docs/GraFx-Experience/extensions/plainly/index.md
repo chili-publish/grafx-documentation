@@ -4,6 +4,8 @@ The **Plainly** extension brings automated video production to GraFx Experience.
 
 [Plainly](https://www.plainlyvideos.com/) is a video automation platform. It renders the videos in the cloud.
 
+Plainly is a native extension: part of CHILI GraFx, and supported by CHILI publish. See [Native and custom extensions](/GraFx-Experience/concepts/extensions/#native-and-custom-extensions).
+
 ## How it works
 
 1. A creative team builds a template in **Adobe After Effects** and uploads it to Plainly.
@@ -23,4 +25,4 @@ Common uses are video versioning, localization, personalized campaigns, dynamic 
 
 You need a **Plainly license**. CHILI publish doesn't sell or set up Plainly accounts.
 
-The Plainly extension is a license add-on. To add it to your portal, contact CHILI publish. Once it is enabled, admins find it under **Admin Console** > **Extensions** > **Installed**. See [Extensions](/GraFx-Experience/concepts/extensions/#where-extensions-are-managed).
+The Plainly extension is a license add-on. To add it to your portal, contact CHILI publish. Once it is enabled, admins find it under **Admin Console** > **Extensions** > **Installed**. See [Manage extensions](/GraFx-Experience/admin/extensions/).

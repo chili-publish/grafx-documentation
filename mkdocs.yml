@@ -414,6 +414,7 @@ nav:
             - 'Design Systems':                     'GraFx-Experience/admin/design-systems/index.md'
             - 'Outputs':                            'GraFx-Experience/admin/outputs/index.md'
             - 'Branding & login':                   'GraFx-Experience/admin/branding/index.md'
+            - 'Manage extensions':                  'GraFx-Experience/admin/extensions/index.md'
         - 'End user':
             - 'Overview':                           'GraFx-Experience/end-user/overview/index.md'
             - 'Browse campaigns & start a project': 'GraFx-Experience/end-user/browse-and-start/index.md'
@@ -421,6 +422,7 @@ nav:
             - 'Manage your projects':               'GraFx-Experience/end-user/manage-projects/index.md'
             - 'Download and order output':          'GraFx-Experience/end-user/output-and-download/index.md'
         - 'Extensions':
+            - 'Overview':                           'GraFx-Experience/extensions/index.md'
             - 'CHILI GraFx':                        'GraFx-Experience/concepts/chili-grafx-extension/index.md'
             - 'Plainly':                            'GraFx-Experience/extensions/plainly/index.md'
             - 'Single Sign-On':                     'GraFx-Experience/extensions/single-sign-on/index.md'

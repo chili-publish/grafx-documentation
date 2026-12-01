@@ -59,7 +59,7 @@ The **GraFx Authentication** page can also hold these fields. Only fill them in 
 
 | Field | What it is for |
 |---|---|
-| Redirect URIs | Up to three callback URLs. See [Extensions](/GraFx-Experience/concepts/extensions/#where-extensions-are-managed) |
+| Redirect URIs | Up to three callback URLs. See [Manage extensions](/GraFx-Experience/admin/extensions/) |
 | Studio UI CDN URL | The CDN address of the GraFx Studio UI files |
 | Studio UI SDK URL | The address of the GraFx Studio UI SDK |
 | Editor link | A link to the GraFx editor |
