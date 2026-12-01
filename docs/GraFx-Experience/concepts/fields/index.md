@@ -4,7 +4,7 @@ Fields are reusable metadata elements that allow admins to enrich templates, pro
 
 A field is defined once and can then be assigned to templates, projects, production channels, or outputs. The same field can be used across multiple templates.
 
-Fields are managed in the **general settings** of GraFx Experience — not inside the CHILI GraFx extension. This separation allows fields to be used beyond GraFx content, for example in other editors and tools in the platform, making it possible to define permissions and metadata consistently across content types.
+Fields are managed in the **general settings** of GraFx Experience, not in the GraFx admin. This separation allows fields to be used beyond GraFx content, for example in other editors and tools in the platform, making it possible to define permissions and metadata consistently across content types.
 
 ## What fields are used for
 

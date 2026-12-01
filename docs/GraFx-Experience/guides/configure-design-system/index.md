@@ -1,16 +1,16 @@
 # Configure a Design System
 
-This guide explains how to make a GraFx Studio Design System available in GraFx Experience by adding and configuring it as a template in the CHILI GraFx extension.
+This guide explains how to make a GraFx Studio Design System available in GraFx Experience by adding and configuring it as a template in the GraFx admin.
 
 ## Before you start
 
 - The Design System must exist in GraFx Studio.
-- The extension must be connected to your CHILI GraFx environment. See [Connect the extension to CHILI GraFx](../connect-to-chili-grafx/).
-- You need access to the CHILI GraFx extension admin console in GraFx Experience.
+- GraFx Experience must be connected to your CHILI GraFx environment. See [Connect to CHILI GraFx](/GraFx-Experience/guides/connect-to-chili-grafx/).
+- You need access to the GraFx admin: **Admin Console** > **Extensions** > **Installed** > **GraFx**.
 
 ## Step 1: Add the template
 
-In the CHILI GraFx extension admin console, go to **Templates** and click **Add template**.
+In the GraFx admin, go to **Templates** and click **Add template**.
 
 A picker opens with the templates in your connected CHILI GraFx environment. Each one shows a preview, its name, its folder and when it was last modified. Use search and sort to find the right one.
 
@@ -43,7 +43,7 @@ In the **General** section, fill in:
 
 ## Step 3: Set field values
 
-Fields support filtering and access control on the campaigns page. They are defined centrally in **Fields** in the extension. See [Manage fields](../manage-fields/).
+Fields support filtering and access control on the campaigns page. They are defined centrally in **Fields**. See [Manage fields](/GraFx-Experience/guides/manage-fields/).
 
 The **Field values** section lists every field that is enabled for templates, each with a control that matches its type. There is no separate step to add a field to the template.
 
@@ -90,9 +90,9 @@ Open GraFx Experience as an end user and go to the campaigns page. Confirm the t
 
 ## Updating a template after changes in GraFx Studio
 
-When a Design System is updated in GraFx Studio, the extension does not automatically pick up those changes. To update the template:
+When a Design System is updated in GraFx Studio, GraFx Experience does not automatically pick up those changes. To update the template:
 
-1. Open the template in the extension admin console.
+1. Open the template in the GraFx admin.
 2. Click **Create version**, in the header's **⋯** menu or on the **Versions** tab. The draft is created right away from the latest design in GraFx Studio. If the template already has a draft, or a version that failed to sync, use **Resync** on that version instead.
 3. Test the draft if needed.
 4. Click **Publish** to make the new version available for new projects.
