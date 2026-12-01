@@ -50,8 +50,7 @@ Write down who gets which groups before you create anything. Every user gets one
 3. Click **Add row** again and enter **Region**.
 4. Click **Save changes**.
 
-!!! abstract "Screenshot to add: `t2-01.png`"
-    The **Types** table in **Settings** > **Advanced**, with the rows **Function** and **Region**.
+![The User group types table in Advanced settings, with the new rows Function and Region](t2-01.png){.screenshot-full}
 
 ## Step 3: Create the user groups
 
@@ -102,15 +101,16 @@ A field of type **User Group** labels templates and projects with scope groups.
 
     | Setting | Value |
     |---|---|
+    | **System name** | region |
     | **Name** | Region |
     | **Description** | The regions a template or project belongs to |
-    | **Type** | User Group |
+    | **Type** | User group |
+    | **User group type** | Region |
     | **Used on** | Template, Project |
 
 3. Click **Save**.
 
-!!! abstract "Screenshot to add: `t2-04.png`"
-    The new field form, filled in for **Region**, with **User Group** as the type and **Template** and **Project** selected.
+![The Create field form filled in for Region, with type User group, used on template and project](t2-04.png){.screenshot-full}
 
 See [Manage fields](/GraFx-Experience/guides/manage-fields/).
 

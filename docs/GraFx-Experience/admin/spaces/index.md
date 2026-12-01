@@ -33,7 +33,7 @@ Users move to a space by:
 ## Create a space
 
 1. Go to **Admin Console** > **Spaces**.
-2. Click **Create new space**.
+2. Click **Create**.
 3. Fill in the settings:
 
     | Setting | Description |
@@ -51,7 +51,7 @@ A new space comes with some starter content. Reuse it as a starting point, or re
 
 ## Edit or delete a space
 
-To edit a space, go to **Admin Console** > **Spaces**, click its **edit** button, change the name, access, image, or tile options, and click **Save**.
+To edit a space, go to **Admin Console** > **Spaces**, click its **Edit** button, change the name, access, image, or tile options, and click **Update**.
 
 The menu next to each space also offers **Launch space** and **Delete**.
 

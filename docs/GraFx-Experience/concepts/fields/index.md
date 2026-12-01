@@ -18,7 +18,7 @@ User group fields define which groups of users can see and work with a specific 
 
 ## Field types
 
-More field types are being added over time. Currently supported:
+A field has one of these types:
 
 **Select**
 A list of predefined options. When assigned to a template, an admin picks one or more of those options as the field's value. Examples: Template Type (Employer Branding, Campaign, Social Media), Output Intent (Print, Digital), Region (Europe, North America).
@@ -27,6 +27,9 @@ Select fields can be used as filters on the campaigns page, and as display infor
 
 **User Group**
 Links a field to user groups defined in GraFx Experience. Used to control access — a template with a User Group field will only be visible to users who belong to one of the selected groups. When no User Group field is assigned to a template, the template is visible to all users.
+
+**Text**, **Textarea**, and **Checkbox**
+A value that admins type or tick, on one line, on several lines, or as on and off.
 
 ## Where fields are used
 

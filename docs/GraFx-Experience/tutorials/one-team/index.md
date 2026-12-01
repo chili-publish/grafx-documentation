@@ -35,10 +35,9 @@ Your marketing team of twelve people creates campaign material for one brand. Tw
 1. Go to **Admin Console** > **Spaces**.
 2. Click the **edit** button of your space.
 3. Under **Access**, select **All users**.
-4. Click **Save**.
+4. Click **Update**.
 
-!!! abstract "Screenshot to add: `t1-01.png`"
-    The edit form of the space, with **All users** selected under **Access**.
+![The Edit space dialog, with All users selected under Access](t1-01.png){.screenshot}
 
 Every user is a member of **All users**, so everyone can open this space. With only one space, users skip the launchpad and go straight to it. See [Spaces](/GraFx-Experience/admin/spaces/).
 
@@ -60,8 +59,7 @@ Permissions always go to user groups, never to individual users. Even with one t
 
 4. Save the group.
 
-!!! abstract "Screenshot to add: `t1-02.png`"
-    The **Create** form of a user group, filled in for **Marketing**, with the campaigns page selected under **Redirect on login**.
+![The Create user group dialog filled in for Marketing, with a campaigns page selected under Redirect on login](t1-02.png){.screenshot}
 
 ## Step 3: Invite the team
 
@@ -69,12 +67,11 @@ Everyone in one invitation gets the same role and groups. Send one invitation fo
 
 1. Go to **Admin Console** > **Users and groups** > **All users** and click **Invite**.
 2. Paste the email addresses of the team, separated by commas. Add your test address too.
-3. Select the **Language** of the invitation email, then click **Select role**.
+3. Click **Select role**.
 4. Choose **User**, then click **Add groups**.
 5. Select **Marketing**, then click **Send invite**.
 
-!!! abstract "Screenshot to add: `t1-03.png`"
-    The **Invite** dialog with several email addresses entered and the **Language** selected.
+![The Invite user(s) dialog with three email addresses entered, and the Select role button](t1-03.png){.screenshot}
 
 !!! abstract "Screenshot to add: `t1-04.png`"
     The **Add groups** step of the invitation, with **Marketing** selected and the **Send invite** button.
@@ -90,11 +87,10 @@ Admins can edit every page and space, whatever their groups. The **Marketing** g
 ## Step 4: Follow up on the invitations
 
 1. Go to **Admin Console** > **Users and groups** > **Invited users**.
-2. Check the **Status** of each invitation: **Invitation pending** or **Invitation expired**.
-3. For an expired invitation, open the **...** menu of its row and click **Resend invitation**.
+2. Check the **Status** of each invitation, for example **Invite expired**.
+3. For an expired invitation, point to its row, open the **...** menu, and click **Resend invitation**.
 
-!!! abstract "Screenshot to add: `t1-05.png`"
-    The **Invited users** list, with the **...** menu of a row open on **Resend invitation**.
+![The Invited users list, with the menu of a row open on Edit, Resend invitation, and Revoke invitation](t1-05.png){.screenshot-full}
 
 When a user accepts, they move to **All users** with the role and groups of the invitation. See [Invited users](/GraFx-Experience/admin/users-and-groups/#invited-users).
 
@@ -117,8 +113,7 @@ As long as you haven't created any permission groups, everyone can do everything
 2. Sign in. Check that you land on the campaigns page.
 3. Check that every active template is shown, then create a project and download it.
 
-!!! abstract "Screenshot to add: `t1-07.png`"
-    The campaigns page as the test user sees it, with all active templates.
+![A campaigns page with three templates, each with a Create project button](t1-07.png){.screenshot-full}
 
 Back in the **Admin Console**, open the test user in **All users**. Check that their **Role** is **User**, and that **Assigned groups** shows **Marketing**.
 

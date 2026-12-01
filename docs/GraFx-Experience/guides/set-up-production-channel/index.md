@@ -11,14 +11,14 @@ See [Production channels](/GraFx-Experience/concepts/production-channels/) for a
 
 ## Step 1: Create a production channel
 
-In the GraFx admin, go to **Production Channels** and click **New production channel**. Fill in:
+In the GraFx admin, go to **Production channels** and click **Create**. Fill in:
 
 | Field | Description |
 |---|---|
 | Name | The channel name as shown to end users (e.g. "Printer West", "Digital Distribution") |
 | Type | Select **Print** or **Digital** |
 | Contact phone | Phone number of the production contact |
-| Contact email | Email address of the production contact |
+| Print manager email addresses | Up to five email addresses of the production contacts, separated by commas |
 | Available for user groups | Which user groups can see and use this channel |
 | Production outputs available for user group | Which outputs from this channel are visible to specific groups |
 

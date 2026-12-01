@@ -65,7 +65,7 @@ The claim values are examples. Use the exact values your IdP sends.
 
 ## Step 4: Create a space per brand
 
-1. Go to **Admin Console** > **Spaces** and click **Create new space**.
+1. Go to **Admin Console** > **Spaces** and click **Create**.
 2. Create **Brand A**:
 
     | Setting | Value |
@@ -77,7 +77,7 @@ The claim values are examples. Use the exact values your IdP sends.
 3. Click **Save**, and create **Brand B** in the same way, with **Brand B** and **Global brand managers**.
 
 !!! abstract "Screenshot to add: `t3-02.png`"
-    The **Create new space** form for **Brand A**, with **Brand A** and **Global brand managers** under **Access**.
+    The form to create the **Brand A** space, with **Brand A** and **Global brand managers** under **Access**.
 
 The scope groups open the spaces: everyone in **Brand A** opens the Brand A space, whatever their function. Global brand managers open both spaces, so they land on the launchpad and pick a brand. Everyone else has access to one space and goes straight to it. See [The launchpad](/GraFx-Experience/admin/spaces/#the-launchpad).
 
@@ -179,21 +179,21 @@ Agencies get **Create** on projects, but not **View**. They still see and edit t
 
 ## Step 11: Set up the production channel
 
-1. In the GraFx admin, go to **Production Channels** and click **New production channel**.
+1. In the GraFx admin, go to **Production channels** and click **Create**.
 2. Fill in:
 
     | Field | Value |
     |---|---|
     | **Name** | PrintCo |
     | **Type** | Print |
-    | **Contact phone** and **Contact email** | The contact details at PrintCo |
+    | **Contact phone** | The phone number of PrintCo |
+    | **Print manager email addresses** | The email addresses of the print managers at PrintCo |
     | **Available for user groups** | Global brand managers, Brand marketing |
     | **Production outputs available for user group** | Print partner |
 
 3. Click **Save**.
 
-!!! abstract "Screenshot to add: `t3-09.png`"
-    The **New production channel** form filled in for **PrintCo**.
+![The Create production channel form filled in for PrintCo with type Print, before the user groups are added](t3-09.png){.screenshot-full}
 
 Brand marketing sends print orders to PrintCo, and PrintCo follows them on the **Print orders** page. Agencies have no **Output** action, so a brand marketer sends their work to print. See [Set up a production channel](/GraFx-Experience/guides/set-up-production-channel/).
 

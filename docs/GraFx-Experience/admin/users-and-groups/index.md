@@ -34,7 +34,7 @@ Search by name or email, or filter by **Role** or **Status**. Click a row to ope
 
 1. Go to **All users** and click **Invite**.
 2. Enter one or more email addresses, separated by commas. You can paste up to 100 addresses at once, for example from a CSV file.
-3. Select the **Language** of the invitation email, then click **Select role**.
+3. Click **Select role**.
 4. Choose **User** or **Admin**, then click **Add groups**.
 5. Select the user groups the new users join, then click **Send invite**.
 
@@ -48,7 +48,7 @@ Invited users receive an email with your portal's branding and a link to accept 
 
 **Admin Console** > **Users and groups** > **Invited users** lists the invitations that haven't been accepted yet, with their **Email**, **Role**, **Invited on** date, and **Status**. Search by email or filter by **Status**.
 
-Click an invitation to open the invited user's profile. Its status is **Invitation pending** or **Invitation expired**. From there you can:
+Click an invitation to open the invited user's profile. Its status shows whether the invitation is still pending or has expired, for example **Invite expired**. From there you can:
 
 - Change the **Role** to **User** or **Admin**. **Account Owner** can't be given to an invited user
 - Change the groups with **Add or remove groups**, then click **Save**
