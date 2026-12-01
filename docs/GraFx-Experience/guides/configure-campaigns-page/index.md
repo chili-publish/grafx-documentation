@@ -55,7 +55,7 @@ Click **Save** in the widget settings, then **Save & Publish** the page to make 
 
 **No campaigns appear for a user**
 
-- Check the template is set to Active.
+- Check the template is set to Active and has a published version. See [Template status](/GraFx-Experience/concepts/template-status/).
 - Verify the user belongs to a user group that is mapped in the template view permissions.
 - Check that the template's User Group field contains that user group.
 - Confirm the page is published.
@@ -64,3 +64,7 @@ Click **Save** in the widget settings, then **Save & Publish** the page to make 
 
 - Check that the selected fields are marked as **Used on template**.
 - Check that Field visibility is set to show the field.
+
+## Next steps
+
+Set up the pages where users manage their projects and follow production output. See [GraFx components](/GraFx-Experience/admin/page-components/#grafx-components).

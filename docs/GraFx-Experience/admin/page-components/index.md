@@ -153,6 +153,26 @@ When the [CHILI GraFx extension](/GraFx-Experience/concepts/chili-grafx-extensio
 | **GraFx Projects** | Browse, filter, edit, and download their projects |
 | **GraFx Production Output** | View production outputs and their status |
 
+Put each one on its own page in the navigation, for example **Campaigns**, **Projects**, and **Production output**. The page names are up to you.
+
+### GraFx Projects settings
+
+The **GraFx Projects** component shows users their saved projects, with filters and actions such as edit and download, depending on their permissions. Open its settings in the page editor:
+
+| Setting | Description |
+|---|---|
+| **Filter fields** | The fields users can filter on. Only fields marked **Used on project** are listed |
+| **Field visibility** | The fields shown on project cards, for example region or output type |
+| **Show All projects** | When on, users with permission see the **All projects** tab, with projects from other users in the organization. When off, users only see **My projects** and **Downloads** |
+
+Projects take their field values from the template they were created from. See [Fields](/GraFx-Experience/concepts/fields/).
+
+Turn **Show All projects** on where managers or admins need to see across the organization, and off in spaces where users should only see their own work, such as a self-service marketing portal. Users without permission to see other people's projects never get **All projects**, whatever this setting says.
+
+### GraFx Production Output
+
+Use the **GraFx Production Output** component where users or printers follow the files sent to production. They can filter outputs by status and download finished files when they have permission.
+
 ## Slider
 
 A slider shows a set of slides that rotate on a timer or on demand. Users move through them with the previous and next arrows and the pagination dots. Each slide works like a [banner](#banner), with its own background, content, and optional link.
