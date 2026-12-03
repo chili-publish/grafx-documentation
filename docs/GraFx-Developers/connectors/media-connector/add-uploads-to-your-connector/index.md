@@ -98,10 +98,9 @@ if (typeof collectionId === 'string' && collectionId.trim()) {
 
 ## Verify the upload in GraFx Studio
 
-1. Build and publish the connector to a test environment using the [Connector CLI](../../connector-cli/). Include the hostnames your connector calls in `--proxyOption.allowedDomains`.
-2. [Enable the published connector](../build-a-simple-media-connector/#step-3-enabling-the-connector) so you can select it in Studio.
-3. Select your connector for an [image variable](../../../../GraFx-Studio/guides/template-variables/image/#connector-settings) and enable **Allow Upload**. Fill in any options your connector exposes.
-4. Upload an image in the end-user view. Verify that your service stores the file and Studio displays it in the linked image frame.
+1. Build and republish your existing connector in the test environment using the [Connector CLI](../../connector-cli/). Pass its ID with `--connectorId` and include the hostnames your connector calls in `--proxyOption.allowedDomains`.
+2. Select your connector for an [image variable](../../../../GraFx-Studio/guides/template-variables/image/#connector-settings) and enable **Allow Upload**. Fill in any options your connector exposes.
+3. Upload an image in the end-user view. Verify that your service stores the file and Studio displays it in the linked image frame.
 
 ## GraFx Media reference
 
