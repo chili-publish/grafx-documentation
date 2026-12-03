@@ -126,4 +126,4 @@ connector-cli delete \
 ## Next Steps
 
 1. Review the [Comprehensive Connector Documentation](/GraFx-Developers/connectors/connectors-introduction/) for in-depth information on connector functionality and best practices.
-2. Follow the [Add Uploads To Your Connector](/GraFx-Developers/connectors/media-connector/add-uploads-to-your-connector/) tutorial to let end users upload images through your connector.
+2. Follow the [Add uploads to a media connector](/GraFx-Developers/connectors/media-connector/add-uploads-to-your-connector/) tutorial to let end users upload images through your connector.

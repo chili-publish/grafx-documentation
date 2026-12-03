@@ -188,7 +188,7 @@ plugins:
           - GraFx-Developers/connectors/media-connector/media-connector-introduction/index.md: "Media connectors let Studio browse and use assets from any DAM or storage system"
           - GraFx-Developers/connectors/media-connector/media-connector-fundamentals/index.md: "Core concepts for building a media connector"
           - GraFx-Developers/connectors/media-connector/build-a-simple-media-connector/index.md: "Step-by-step guide to building a working media connector"
-          - GraFx-Developers/connectors/media-connector/add-uploads-to-your-connector/index.md: "Let end users upload images to your asset service through a custom media connector"
+          - GraFx-Developers/connectors/media-connector/add-uploads-to-your-connector/index.md: "Implement uploads in a custom media connector using the GraFx Media example"
           - GraFx-Developers/connectors/data-connector/data-connector-introduction/index.md: "Data connectors feed variable data into Studio templates from external sources"
           - GraFx-Developers/connectors/data-connector/data-connector-fundamentals/index.md: "Core concepts for building a data connector"
           - GraFx-Developers/connectors/data-connector/build-a-simple-data-connector/index.md: "Step-by-step guide to building a working data connector"
@@ -733,7 +733,7 @@ nav:
                 - 'Build a Simple Connector': 'GraFx-Developers/connectors/media-connector/build-a-simple-media-connector/index.md'
                 - 'Add Configuration Options To Your Connector': 'GraFx-Developers/connectors/media-connector/add-variable-settings-to-your-connector/index.md'
                 - 'Add Environment (Runtime) Options To Your Connector': 'GraFx-Developers/connectors/media-connector/add-environment-options-to-your-connector/index.md'
-                - 'Add Uploads To Your Connector': 'GraFx-Developers/connectors/media-connector/add-uploads-to-your-connector/index.md'
+                - 'Add uploads to a media connector': 'GraFx-Developers/connectors/media-connector/add-uploads-to-your-connector/index.md'
             - 'Data Connectors':
                 - 'Introduction': 'GraFx-Developers/connectors/data-connector/data-connector-introduction/index.md'
                 - 'Data Connector Fundamentals': 'GraFx-Developers/connectors/data-connector/data-connector-fundamentals/index.md'

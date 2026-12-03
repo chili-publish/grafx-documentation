@@ -226,7 +226,7 @@ async upload(
 }
 ```
 
-To enable it, add `Media.MediaConnectorUpload` to your class's `implements` list and set `upload: true` in `getCapabilities`. See [Add Uploads To Your Connector](/GraFx-Developers/connectors/media-connector/add-uploads-to-your-connector/) for a full example.
+To enable it, add `Media.MediaConnectorUpload` to your class's `implements` list and set `upload: true` in `getCapabilities`. See [Add uploads to a media connector](/GraFx-Developers/connectors/media-connector/add-uploads-to-your-connector/) for a full example.
 
 ## Next Steps
 
