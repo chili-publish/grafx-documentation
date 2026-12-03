@@ -42,10 +42,11 @@ The path can be fixed: **Set Value** or fed through a (text / list) variable hav
 
 ![BROWSE OPTIONS on the GraFx Media connector, with Allow Browse on, the Folder set by value and Include subfolders on](image05.png){.screenshot-full}
 
-Choose "Allow Upload" and set a path, to allow end-users to upload assets. We support 3 different types of assets: JPG, PNG, and TIFF.
+Turn on **Allow Upload** and set a path to let end users upload assets. Supported formats are **JPEG (JPG), PNG, TIFF, and PDF**.
 
-!!! note "Supported upload formats"
-    Uploads are limited to three file formats: **PNG**, **JPG** and **TIFF**. This is not configurable.
+!!! info "PDF availability"
+
+    During rollout, Studio Run mode offers PDF only in environments where PDF uploads are enabled.
 
 For uploads, you can define a minimum width and height in pixels.
 

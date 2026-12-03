@@ -6,7 +6,7 @@ Add these methods to a [working media connector](../build-a-simple-media-connect
 
 Import `Connector` and `Media` from `@chili-publish/studio-connectors`. Add `Media.MediaConnectorUpload` to your class's `implements` list to type-check `upload()`. In `getCapabilities()`, keep your existing capabilities and add `upload: true`.
 
-This example uses an illustrative asset API that accepts one file per multipart request and returns JSON with the created asset's `id`. Replace the URL, request fields, and response mapping with those of your service. Use the same asset ID in your connector's `detail()` and `download()` methods.
+This example uses an illustrative asset API that accepts one file per multipart request and returns JSON with the created asset's `id`. Replace the URL, request fields, and response mapping with those of your service. Point `detail()` and `download()` at your service so both methods can retrieve uploaded assets by the IDs returned by `upload()`. If you started from the simple media connector tutorial, update the `picsum.photos` requests in those methods.
 
 ```typescript
 getCapabilities(): Media.MediaConnectorCapabilities {
@@ -50,7 +50,9 @@ async upload(
 }
 ```
 
-`StudioFormData` and `ConnectorHttpError` are provided by the connector runtime. The example returns one media item per file, with `type: 0` for a file and `relativePath: '/'` for a flat asset library. With one request per file, some files may be stored even if another request fails.
+`StudioFormData` and `ConnectorHttpError` are provided by the connector runtime. The example returns one media item per file, with `type: 0` for a file and `relativePath: '/'` for a flat asset library.
+
+If one request fails, other uploads may finish even after `upload()` reports the error. If your service supports idempotency keys, reuse the same per-file key on retry to avoid duplicates. Otherwise, check which files the service stored before retrying the failed uploads.
 
 ## File types and size limits
 
@@ -59,7 +61,7 @@ async upload(
 
 !!! info "PDF availability"
 
-    PDF uploads may still be unavailable in some environments.
+    During rollout, Studio Run mode offers PDF only in environments where PDF uploads are enabled.
 
 ## Add optional settings
 
@@ -86,7 +88,7 @@ if (typeof collectionId === 'string' && collectionId.trim()) {
 
 ## Verify the upload in GraFx Studio
 
-1. Build and publish the connector to a test environment using the [Connector CLI](../../connector-cli/).
+1. Build and publish the connector to a test environment using the [Connector CLI](../../connector-cli/). Include your upload service's hostname in `--proxyOption.allowedDomains`. If your connector still requests `picsum.photos` for browsing, include that hostname as well.
 2. Select your connector for an [image variable](../../../../GraFx-Studio/guides/template-variables/image/#connector-settings) and enable **Allow Upload**. Fill in any options your connector exposes.
 3. Upload an image in the end-user view. Verify that your service stores the file and Studio displays it in the linked image frame.
 
