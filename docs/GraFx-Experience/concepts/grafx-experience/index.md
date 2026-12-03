@@ -16,6 +16,6 @@ The portal is set up and configured by CHILI publish. Customers receive access t
 
 ## How Design Systems get into the portal
 
-Design Systems from GraFx Studio are made available through the **CHILI GraFx extension**. The extension is the bridge between GraFx Experience and CHILI GraFx.
+Design Systems from GraFx Studio reach the portal because GraFx Experience works directly with your CHILI GraFx environment.
 
-See [CHILI GraFx extension](../chili-grafx-extension/) for details.
+See [CHILI GraFx in GraFx Experience](/GraFx-Experience/concepts/chili-grafx/) for details.

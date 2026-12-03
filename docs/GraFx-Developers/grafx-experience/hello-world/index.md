@@ -47,7 +47,7 @@ In short: the portal provides the context and access, your hosting runs the app,
 - A place to host static files over HTTPS
 
 !!! info "You choose where your extension runs"
-    You host the extension app yourself, or your customer or a third party hosts it. For now, CHILI GraFx does not host extension apps. See [Hosting your extension](/GraFx-Developers/grafx-experience/overview/#hosting-your-extension).
+    You host the extension app yourself, or your customer or a third party hosts it. CHILI GraFx does not host extension apps. See [Hosting your extension](/GraFx-Developers/grafx-experience/overview/#hosting-your-extension).
 
 ## Step 1: Create the project
 

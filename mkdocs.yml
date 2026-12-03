@@ -75,6 +75,7 @@ plugins:
         'GraFx-Studio/releasenotes.md': 'release-notes/index.md'
         'releasenotes/index.md': 'release-notes/index.md'
         'release-notes/experimental/index.md': 'release-notes/feature-maturity/index.md'
+        'GraFx-Experience/concepts/chili-grafx-extension/index.md': 'GraFx-Experience/concepts/chili-grafx/index.md'
         # 'release-notes/index.md': 'platform-updates/index.md'
   - search
   # Click a screenshot to open it full screen. Every image is wrapped unless it
@@ -389,30 +390,50 @@ nav:
             - 'First-time setup checklist':         'GraFx-Experience/getting-started/first-time-setup-checklist/index.md'
         - 'Concepts':
             - 'GraFx Experience':                   'GraFx-Experience/concepts/grafx-experience/index.md'
+            - 'CHILI GraFx in GraFx Experience':    'GraFx-Experience/concepts/chili-grafx/index.md'
             - 'Extensions':                         'GraFx-Experience/concepts/extensions/index.md'
-            - 'CHILI GraFx extension':              'GraFx-Experience/concepts/chili-grafx-extension/index.md'
             - 'Fields':                             'GraFx-Experience/concepts/fields/index.md'
             - 'Template versioning':                'GraFx-Experience/concepts/template-versioning/index.md'
+            - 'Template status':                    'GraFx-Experience/concepts/template-status/index.md'
             - 'Production channels':                'GraFx-Experience/concepts/production-channels/index.md'
         - 'How to':
             - 'Connect to CHILI GraFx':             'GraFx-Experience/guides/connect-to-chili-grafx/index.md'
+            - 'Connect a DAM':                      'GraFx-Experience/guides/connect-a-dam/index.md'
             - 'Configure a Design System':          'GraFx-Experience/guides/configure-design-system/index.md'
             - 'Manage fields':                      'GraFx-Experience/guides/manage-fields/index.md'
             - 'Configure the campaigns page':       'GraFx-Experience/guides/configure-campaigns-page/index.md'
             - 'Set up a production channel':        'GraFx-Experience/guides/set-up-production-channel/index.md'
+        - 'Tutorials':
+            - 'Permissions: One team, one brand':   'GraFx-Experience/tutorials/one-team/index.md'
+            - 'Permissions: Teams per region':      'GraFx-Experience/tutorials/teams-per-region/index.md'
+            - 'Permissions: Brands and partners':   'GraFx-Experience/tutorials/brands-and-partners/index.md'
         - 'Admin':
             - 'Admin overview':                     'GraFx-Experience/admin/overview/index.md'
+            - 'Spaces':                             'GraFx-Experience/admin/spaces/index.md'
+            - 'Users & groups':                     'GraFx-Experience/admin/users-and-groups/index.md'
+            - 'Permission groups':                  'GraFx-Experience/admin/permission-groups/index.md'
+            - 'Single Sign-On':                     'GraFx-Experience/admin/single-sign-on/index.md'
             - 'Pages':                              'GraFx-Experience/admin/pages/index.md'
+            - 'Page components':                    'GraFx-Experience/admin/page-components/index.md'
+            - 'Brand templates':                    'GraFx-Experience/admin/brand-templates/index.md'
             - 'Navigation':                         'GraFx-Experience/admin/navigation/index.md'
             - 'Visibility & access':                'GraFx-Experience/admin/page-visibility/index.md'
+            - 'Translations':                       'GraFx-Experience/admin/translations/index.md'
             - 'Design Systems':                     'GraFx-Experience/admin/design-systems/index.md'
+            - 'Outputs':                            'GraFx-Experience/admin/outputs/index.md'
             - 'Branding & login':                   'GraFx-Experience/admin/branding/index.md'
+            - 'Manage extensions':                  'GraFx-Experience/admin/extensions/index.md'
         - 'End user':
             - 'Overview':                           'GraFx-Experience/end-user/overview/index.md'
             - 'Browse campaigns & start a project': 'GraFx-Experience/end-user/browse-and-start/index.md'
             - 'Edit a project':                     'GraFx-Experience/end-user/edit-project/index.md'
             - 'Manage your projects':               'GraFx-Experience/end-user/manage-projects/index.md'
             - 'Download and order output':          'GraFx-Experience/end-user/output-and-download/index.md'
+        - 'Extensions':
+            - 'Overview':                           'GraFx-Experience/extensions/index.md'
+            - 'Plainly':                            'GraFx-Experience/extensions/plainly/index.md'
+        - 'Reference':
+            - 'Glossary':                           'GraFx-Experience/reference/glossary/index.md'
         - 'Build an extension ...':                 'GraFx-Developers/grafx-experience/overview/index.md'
 
     - 'GraFx Genie':
@@ -603,6 +624,12 @@ nav:
             - 'for Adobe® InDesign®':             'GraFx-Publisher/convert/Adobe-InDesign/index.md'
             - 'for Adobe® Illustrator®':          'GraFx-Publisher/convert/Adobe-Illustrator/index.md'
             - 'Plugin downloads':               'GraFx-Publisher/convert/downloads/index.md'
+        - 'Layouts in GraFx Experience':
+            - 'Overview':                       'GraFx-Publisher/layouts/index.md'
+            - 'Templates':                      'GraFx-Publisher/layouts/templates/index.md'
+            - 'Documents':                      'GraFx-Publisher/layouts/documents/index.md'
+            - 'Exports & export settings':      'GraFx-Publisher/layouts/exports/index.md'
+            - 'Print partners':                 'GraFx-Publisher/layouts/print-partners/index.md'
             
 
     - 'GraFx Media':

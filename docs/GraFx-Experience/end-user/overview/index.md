@@ -35,9 +35,37 @@ The table below uses the default page names. Your portal may use different label
 | Projects | View and manage all your saved projects |
 | Orders | Track the status of output sent to a production partner |
 
+Your portal can also hold information pages, such as brand guidelines with logo rules, typography, colors, and do's and don'ts.
+
+If you have access to more than one space, you land on the **launchpad** after you sign in. Pick the space you want to open. Switch spaces later with the menu in the upper left.
+
+In the upper right of the portal you find:
+
+| Control | What it does |
+|---|---|
+| **Language** (globe icon) | Switches the language of the portal |
+| **Support** (? icon) | Opens help or a support chat |
+| **Profile menu** (your avatar) | Opens **My profile**, support, and release notes, and lets you log out |
+
+!!! note "Use a desktop browser"
+    The portal is built for desktop browsers. Use a laptop or desktop computer to create projects and produce output.
+
+## Your profile
+
+Open your avatar in the upper right and select **My profile**:
+
+| Setting | What you can do |
+|---|---|
+| **Profile picture** | Upload or change your avatar |
+| **Preferred language** | Choose the language of the portal and of the emails you receive. The globe icon changes the language temporarily |
+| **First name** and **Last name** | Shown for reference. Ask your admin if they need to change |
+| **Security settings** | Manage how you sign in, such as your password |
+| **My organizations** | See the organizations you belong to, and switch between them |
+| **Delete my account** | Remove your account permanently. This can't be undone. To leave only one organization, ask your admin instead |
+
 ## In this section
 
-- [Browse campaigns and start a project](../browse-and-start/)
-- [Edit a project](../edit-project/)
-- [Manage your projects](../manage-projects/)
-- [Download and order output](../output-and-download/)
+- [Browse campaigns and start a project](/GraFx-Experience/end-user/browse-and-start/)
+- [Edit a project](/GraFx-Experience/end-user/edit-project/)
+- [Manage your projects](/GraFx-Experience/end-user/manage-projects/)
+- [Download and order output](/GraFx-Experience/end-user/output-and-download/)

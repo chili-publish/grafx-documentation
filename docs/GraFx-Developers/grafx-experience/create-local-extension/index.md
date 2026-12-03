@@ -61,7 +61,7 @@ What admins see in the list of installed extensions.
 
 Extensions use the platform API to read and change data in GraFx Experience, such as users, projects, and assets. The **Permissions** field decides which parts of the API the extension can use.
 
-Each permission combines a resource and an action:
+Each permission combines a resource and an action, for example:
 
 | Permission | Allows |
 |---|---|
@@ -76,8 +76,8 @@ Keep in mind:
 - **Access is always limited.** The extension can only do what its permissions allow.
 - **They apply to the extension, not the user.** A user's own [roles and group permissions](/GraFx-Experience/overview/roles-permissions/) are set separately.
 
-!!! info "More permissions are coming"
-    The Extension Framework is growing, so the list of permissions will too. Search the **Permissions** field to see what's available.
+!!! tip "See every permission"
+    Search the **Permissions** field to see all the permissions you can select.
 
 ## Capabilities
 
@@ -92,7 +92,7 @@ If you turn on **Experience pages** or **Admin Console pages**:
 - Set **Base URL** to the HTTPS address where your app is hosted. See [Hosting your extension](/GraFx-Developers/grafx-experience/overview/#hosting-your-extension).
 - Add at least one page, with a title and a path your app serves.
 
-Experience pages then show up as a page type in the page editor, named after your extension. See [How extensions appear in the portal](/GraFx-Experience/concepts/extensions/#how-extensions-appear-in-the-portal).
+Experience pages then show up as a page type in the page editor, named after your extension. See [Where an extension plugs in](/GraFx-Experience/concepts/extensions/#where-an-extension-plugs-in).
 
 ## Next step
 

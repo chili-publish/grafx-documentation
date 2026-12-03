@@ -1,10 +1,10 @@
-# Connect the extension to CHILI GraFx
+# Connect to CHILI GraFx
 
-This guide explains how to connect the CHILI GraFx extension to your CHILI GraFx environment using an integration.
+This guide explains how to connect GraFx Experience to your CHILI GraFx environment with an integration.
 
 ## Before you start
 
-- You need tenant admin access to the GraFx Experience admin console, with the CHILI GraFx extension enabled.
+- You need admin access to the GraFx admin: **Admin Console** > **Extensions** > **Installed** > **GraFx**. If **GraFx** is missing there, contact CHILI publish.
 - You need access to **Integrations** in CHILI GraFx to create or retrieve credentials.
 
 ## Step 1: Create an integration in CHILI GraFx
@@ -17,7 +17,7 @@ Note down the Client ID and Client Secret — you will need them in the next ste
 
 ## Step 2: Enter the credentials on the GraFx Authentication page
 
-In the admin console, open **Installed Extensions** and click **Authentication** (key icon) on the GraFx row. This opens the **GraFx Authentication** page.
+In the **Admin Console**, go to **Extensions** > **Installed**, and click **Authentication** (key icon) on the **GraFx** row. This opens the **GraFx Authentication** page.
 
 The page holds the connection details for your CHILI GraFx environment. Required fields are marked with a red asterisk.
 
@@ -34,7 +34,7 @@ Click **Save Authentication**. When you save, GraFx Experience checks the enviro
 
 ## Step 3: Verify the connection
 
-Open the extension's **Settings → Environment settings** and check that the access token has a recent refresh time. If the connection is successful, the GraFx Studio user interfaces and output settings from your environment are available when you configure templates in the extension.
+In the GraFx admin, open **Settings** > **Environment settings** and check that the access token has a recent refresh time. If the connection is successful, the GraFx Studio user interfaces and output settings from your environment are available when you configure templates.
 
 ## Settings are read live from CHILI GraFx
 
@@ -52,3 +52,26 @@ When you change the permissions of the integration in CHILI GraFx, open **Enviro
 ## Subscription sync
 
 GraFx Experience reads your CHILI GraFx subscription each time you save the GraFx authentication, and keeps it in sync every hour after that. Changes to your subscription in CHILI GraFx reach GraFx Experience within about an hour.
+
+## Optional authentication fields
+
+The **GraFx Authentication** page can also hold these fields. Only fill them in when CHILI publish gives you a value:
+
+| Field | What it is for |
+|---|---|
+| Redirect URIs | Up to three callback URLs. Each must match the app registration exactly, including `https`, trailing slashes, and paths |
+| Studio UI CDN URL | The CDN address of the GraFx Studio UI files |
+| Studio UI SDK URL | The address of the GraFx Studio UI SDK |
+| Editor link | A link to the GraFx editor |
+
+## Preview output settings
+
+Template and project previews are generated with an output setting per layout intent. Choose them in the GraFx admin:
+
+| Setting | Used for previews of |
+|---|---|
+| Digital static output setting | Digital static layouts |
+| Digital animated output setting | Digital animated layouts |
+| Print output setting | Print layouts |
+
+When nothing is selected, previews use the standard JPG setting. To follow preview generation, see [Outputs](/GraFx-Experience/admin/outputs/).

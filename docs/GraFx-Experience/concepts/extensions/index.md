@@ -1,83 +1,75 @@
 # Extensions
 
-An extension adds functionality to GraFx Experience. The portal provides the basics: users, groups, spaces, pages, and navigation. Extensions add specific capabilities on top, such as creative automation, media management, translations, or a connection to an external system.
+Extensions add capabilities to GraFx Experience. They are built on the [GraFx Extension Framework](/GraFx-Developers/grafx-experience/overview/), and they add to the core of CHILI GraFx without ever changing it, whoever builds them.
 
-Extensions are built on the **GraFx Extension Framework**. The Extension Framework defines how an extension registers itself, what it can access, and where it shows up for admins and end users.
+## The core, and what extensions add
 
-## Why extensions
+The core of CHILI GraFx covers brand execution itself: creating on-brand content, publishing it, and distributing it through your portal. Brand Kits, guidelines, and Design Systems enforce the brand rules up front, so approval rounds are rarely needed.
 
-Every organization needs a slightly different portal. GraFx Experience keeps the core lean, and extensions add what you need:
+Extensions reach beyond the core, to the work around it:
 
-- A capability that is part of the product, enabled through your license
-- An integration with a system you already use
-- A custom tool for your own organization
+| Area | What extensions add |
+|---|---|
+| **Plan and manage** | A connection to planning and workflow tools |
+| **Create and publish** | More ways to create content, such as personalized video |
+| **Channels** | More places to send content, such as advertising platforms, print, and in-store |
+| **Measure** | A connection to analytics tools |
 
-For example, the [CHILI GraFx extension](/GraFx-Experience/concepts/chili-grafx-extension/) brings Design Systems from GraFx Studio into the portal.
+Each extension has its own page in the **Extensions** section. Today that is [Plainly](/GraFx-Experience/extensions/plainly/), for personalized video from Adobe After Effects templates.
 
-## Shared and local extensions
+## Native and custom extensions
 
-**Shared extensions** are built once and used by many installations. They are enabled on your installation through your license. The CHILI GraFx extension is a shared extension.
+| | Native extensions | Custom extensions |
+|---|---|---|
+| **What they are** | Part of the CHILI GraFx product | Built on the Extension Framework for one organization's needs. Not part of the product |
+| **Built by** | CHILI publish, or a partner on behalf of CHILI publish | Customers, partners, or anyone else |
+| **How you get them** | Added to your portal, free or as a paid add-on | You build them, or have them built |
+| **Support** | Fully supported by CHILI publish | Not supported by CHILI publish |
 
-**Local extensions** are built for your installation only. Your admins create them in the **Admin Console** for needs that are specific to your organization, such as a link to an internal system or a custom internal tool. A local extension is never shared with other installations.
+Plainly is an example of a native extension. CHILI publish supports the platform that every extension runs on, but not the custom extensions themselves.
 
-To build one, see [Create a local extension](/GraFx-Developers/grafx-experience/create-local-extension/).
+### Shared and local extensions
 
-## What an extension can do
+**Shared extensions** are built once and used by many installations. Native extensions are shared. They are added to your installation through your license.
 
-An extension's **capabilities** define what it adds:
+**Local extensions** are built for your installation only, for needs specific to your organization, such as a link to an internal system or an internal tool. A local extension is never shared with other installations. To build one, see [Create a local extension](/GraFx-Developers/grafx-experience/create-local-extension/).
+
+## What the Extension Framework provides
+
+- **One central list.** Extensions are listed centrally, and each portal gets the ones it needs.
+- **Secure access.** An extension only gets the access granted to it, never full access. Its API permissions are separate from the [roles and group permissions](/GraFx-Experience/overview/roles-permissions/) of users.
+- **A place in the product.** An extension can add pages to the portal and to the **Admin Console**, or handle production output with its own service. See [Where an extension plugs in](#where-an-extension-plugs-in).
+- **A developer kit.** Building an extension is close to building a web app.
+
+See the [Extension Framework](/GraFx-Developers/grafx-experience/overview/) in the Developer Center.
+
+## The parts of an extension
+
+Technically, an extension is a web app that GraFx Experience loads on the pages it adds. See [What extensions are](/GraFx-Experience/extensions/).
+
+Every extension is registered on your installation, under **Admin Console** > **Extensions** > **Installed**. The registration tells GraFx Experience what the app is and what it may do:
+
+| Part | What it sets |
+|---|---|
+| **Extension key and name** | A unique identifier, and the name admins and users see |
+| **Capabilities** | Where the extension plugs in. See [Where an extension plugs in](#where-an-extension-plugs-in) |
+| **API permissions** | Which platform data the extension can read or change, such as users, projects, or assets. They apply to the extension, not to the user |
+| **Authentication** | Whether its pages receive a token, and how it signs in to an external service |
+| **Base URL and pages** | The HTTPS address of the app, and the page paths it serves |
+| **Active** | Whether the extension is on |
+
+Native extensions, such as Plainly, are registered through your license. A custom extension you register yourself, as a [local extension](/GraFx-Developers/grafx-experience/create-local-extension/).
+
+## Where an extension plugs in
+
+An extension's capabilities set where it plugs in. An extension can have more than one.
 
 | Capability | What it adds |
 |---|---|
 | **Experience pages** | Pages in a space in the portal |
 | **Admin Console pages** | Pages in the **Admin Console** |
-| **Production output handler** | Production output handled by the extension's own service |
+| **Production output handler** | Production output, created by the extension's own service |
 
-An extension also has **API permissions**. They define which parts of the platform API it can use, such as reading users or writing assets. An extension only gets the permissions selected for it, never full access.
+An extension with experience pages adds its own page type to the page editor, named **{Extension name} page**. Admins configure that page rather than build it from page components. See [Extension pages](/GraFx-Experience/admin/extensions/#extension-pages).
 
-!!! note "Extension permissions are not user permissions"
-    API permissions control what the extension can do. A user's [roles and group permissions](/GraFx-Experience/overview/roles-permissions/) are set separately.
-
-## How extensions appear in the portal
-
-An extension with experience pages adds its own page type to the page editor, named **{Extension name} page**. Which page types you see depends on the extensions installed and active on your installation.
-
-Each extension page has two sets of settings:
-
-| Settings | Opened from | Controls |
-|---|---|---|
-| **Extension settings** | **Configure** in the page editor | What the extension shows and how it behaves |
-| **Page settings** | **⋯** next to the page, then **Page settings** | Title, navigation name, access, and menu visibility |
-
-Extension settings are stored per page, so two pages of the same type can use different options, such as a different filter. The settings are kept when you export or import page JSON.
-
-!!! tip "Check both"
-    A page can be configured correctly and still be hidden if it is disabled in **Page settings** or if a parent folder restricts access. See [Visibility & access](/GraFx-Experience/admin/page-visibility/).
-
-## Where extensions are managed
-
-Admins manage extensions in the **Admin Console** under **Extensions** > **Installed**. Every extension opens on a detail page with the same layout:
-
-| Area | What you find |
-|---|---|
-| **Header** | Extension name and short description |
-| **Side navigation** | Sections such as **Authentication** and **Settings** |
-| **Main panel** | Forms and tables for the selected section |
-| **Save bar** | Appears when you have unsaved changes |
-
-Extensions that connect to an external service usually have:
-
-- **Authentication**: client IDs, secrets, endpoints, and redirect URIs
-- **Settings**: how the extension behaves once connected
-
-If an extension signs in to an external platform with OAuth, register its **redirect URIs** on that platform exactly as GraFx Experience shows them, including `https`, trailing slashes, and paths. You can add up to three redirect URIs per extension.
-
-If a shared extension is missing under **Installed**, contact CHILI publish.
-
-## Build your own extension
-
-An extension is a web app that GraFx Experience embeds in the portal or the **Admin Console**. The Extension SDK takes care of the connection and authenticated API calls.
-
-!!! info "You choose where your extension runs"
-    You host the extension app yourself, or your customer or a third party hosts it. For now, CHILI GraFx does not host extension apps. See [Hosting your extension](/GraFx-Developers/grafx-experience/overview/#hosting-your-extension).
-
-Get started in the Developer Center: [Extend GraFx Experience](/GraFx-Developers/grafx-experience/overview/).
+To manage the extensions installed on your portal, see [Manage extensions](/GraFx-Experience/admin/extensions/).

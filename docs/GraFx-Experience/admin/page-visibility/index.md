@@ -12,6 +12,8 @@ Each page can restrict access so only certain users see it.
 
 Access control works at the group level. If a user is not in any of the selected groups, the page will be hidden from them.
 
+Access set on a folder applies to the folder and the pages inside it, unless a page sets its own. See [Folder settings](/GraFx-Experience/admin/navigation/#folder-settings).
+
 ## Visibility settings
 
 ### Enable page
@@ -20,6 +22,8 @@ Access control works at the group level. If a user is not in any of the selected
 - When **disabled**, the page is hidden in navigation and cannot be reached even via direct link.
 
 Disabled pages do not show up anywhere for end users.
+
+Folders have the same setting. Disabling a folder hides the folder and every page inside it, even for users with access.
 
 ### Hide from navigation
 

@@ -2,6 +2,21 @@
 
 Before you begin using GraFx Experience for production, complete the items below.
 
+## Set up your portal
+
+If you are the admin setting up a new portal, this order works well:
+
+1. **Open the Admin Console.** You land on **Overview**, with the statistics of your portal. See [Admin Console home](/GraFx-Experience/admin/overview/#admin-console-home).
+2. **Connect to CHILI GraFx.** See [Connect to CHILI GraFx](/GraFx-Experience/guides/connect-to-chili-grafx/).
+3. **Create your spaces.** See [Spaces](/GraFx-Experience/admin/spaces/).
+4. **Create user groups.** See [Users & groups](/GraFx-Experience/admin/users-and-groups/#plan-your-user-groups).
+5. **Build your pages**, with brand guidelines, campaigns, and projects. See [Pages](/GraFx-Experience/admin/pages/) and [Configure the campaigns page](/GraFx-Experience/guides/configure-campaigns-page/).
+6. **Add Design Systems.** See [Configure a Design System](/GraFx-Experience/guides/configure-design-system/).
+7. **Set permissions** on spaces, pages, and templates. See [Roles & permissions](/GraFx-Experience/overview/roles-permissions/).
+8. **Invite users.** See [Invite users](/GraFx-Experience/admin/users-and-groups/#invite-users).
+
+Then check the items below.
+
 ## User access & identity
 
 - [ ] Your user account exists (local or federated via SSO).  
@@ -27,7 +42,7 @@ Before you begin using GraFx Experience for production, complete the items below
 
 ## Integration & connectors
 
-- [ ] External DAM (if used) is connected via the **Connector Framework**.  
+- [ ] External DAM (if used) is connected via the **Connector Framework**. See [Connect a DAM](/GraFx-Experience/guides/connect-a-dam/).
 - [ ] Any required data sources (PIM, CRM, CDP) are connected and passing data correctly.  
 - [ ] SSO integration (if used) is active and group attributes map correctly at login.
 

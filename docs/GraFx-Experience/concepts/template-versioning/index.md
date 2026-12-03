@@ -4,7 +4,7 @@ Template versioning allows admins to update a template in GraFx Studio and stage
 
 ## How versions work
 
-Every template in the extension has one or more versions. Each version has one of these statuses:
+Every template in GraFx Experience has one or more versions. Each version has one of these statuses:
 
 **Draft**
 A draft version is not yet visible to end users. When a new template is first added, it starts as a draft. It must be published before end users can create projects from it. A template has at most one draft at a time.
@@ -46,7 +46,7 @@ The page header also shows which published version new projects use, and links t
 
 ## Creating a version from GraFx Studio changes
 
-When a Design System is updated in GraFx Studio, those changes are not automatically reflected in the extension. Click **Create version**, in the header's **⋯** menu or on the **Versions** tab, to create a draft from the latest design right away. No name, comment or confirmation is needed.
+When a Design System is updated in GraFx Studio, those changes are not automatically reflected in GraFx Experience. Click **Create version**, in the header's **⋯** menu or on the **Versions** tab, to create a draft from the latest design right away. No name, comment or confirmation is needed.
 
 A template has only one draft at a time. While a draft exists, or a version failed to sync, you can't create another version. Use **Resync** on that version to update it with the latest design, or publish the draft first.
 

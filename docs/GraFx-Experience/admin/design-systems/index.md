@@ -1,12 +1,12 @@
 # Design Systems in GraFx Experience
 
-GraFx Experience exposes **Design Systems** created in **GraFx Studio** through the GraFx Experience extension.
+GraFx Experience makes **Design Systems** created in **GraFx Studio** available in the portal.
 
 This is where admins decide **which Design Systems are available**, how they are identified, and how they can be used in pages.
 
 ## Where this is configured
 
-Admins manage Design Systems from the **GraFx Experience admin**, under the **GraFx extension**.
+Admins manage Design Systems in the **GraFx admin**: **Admin Console** > **Extensions** > **Installed** > **GraFx**.
 
 This section acts as the bridge between:
 - Design Systems authored in GraFx Studio
@@ -43,7 +43,7 @@ This overview helps admins verify which Design Systems are connected and ready f
 A Design System becomes usable in Experience when:
 
 - It exists and is published in **GraFx Studio**
-- It is registered and active in the **GraFx Experience extension**
+- It is registered and active in the **GraFx admin**
 - Access is granted through groups and page visibility
 
 Registering a Design System here does not automatically expose it to users.  
@@ -58,7 +58,7 @@ This means:
 - Removing or disabling a Design System makes it unavailable in pages
 - Access to a Design System is further restricted by page and group settings
 
-The extension defines *what is possible*; pages define *where it appears*.
+The GraFx admin defines *what is possible*; pages define *where it appears*.
 
 ## Admin responsibilities
 
@@ -75,7 +75,7 @@ This ensures end users only work with approved and supported Design Systems.
 ## Key principle
 
 - **GraFx Studio** defines *how a Design System works*
-- **GraFx Experience (extension)** defines *which Design Systems are available*
+- **The GraFx admin** defines *which Design Systems are available*
 - **Pages and access rules** define *who can use them and where*
 
 This separation keeps design, governance, and execution clearly scoped.

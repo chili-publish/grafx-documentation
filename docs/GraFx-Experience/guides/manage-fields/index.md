@@ -2,7 +2,7 @@
 
 This guide explains how to create fields and assign them to templates, projects, production channels, and outputs.
 
-See [Fields](../../concepts/fields/) for a conceptual explanation of what fields are and how they work.
+See [Fields](/GraFx-Experience/concepts/fields/) for a conceptual explanation of what fields are and how they work.
 
 ## Before you start
 
@@ -10,7 +10,7 @@ See [Fields](../../concepts/fields/) for a conceptual explanation of what fields
 
 ## Create a field
 
-In the GraFx Experience general settings, go to **Fields** and click **New field**. Fill in:
+Go to **Admin Console** > **Settings** > **Fields** and click **Create**. Fill in:
 
 | Setting | Description |
 |---|---|
@@ -43,7 +43,7 @@ Use **Clear** to remove a value. Click **Save** to apply.
 
 To make a Select field available as a filter on the campaigns page, the field must be flagged as **Used on template** when it was created. The field then becomes available in the campaigns page widget configuration.
 
-See [Configure the campaigns page](../configure-campaigns-page/) for instructions on enabling filters.
+See [Configure the campaigns page](/GraFx-Experience/guides/configure-campaigns-page/) for instructions on enabling filters.
 
 ## Assign a field to a project
 
