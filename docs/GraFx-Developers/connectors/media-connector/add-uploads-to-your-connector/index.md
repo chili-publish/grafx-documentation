@@ -6,7 +6,9 @@ Add these methods to a [working media connector](../build-a-simple-media-connect
 
 Import `Connector` and `Media` from `@chili-publish/studio-connectors`. Add `Media.MediaConnectorUpload` to your class's `implements` list to type-check `upload()`. In `getCapabilities()`, keep your existing capabilities and add `upload: true`.
 
-This example uses an illustrative asset API that accepts one file per multipart request and returns JSON with the created asset's `id`. Replace the URL, request fields, and response mapping with those of your service. Point `detail()` and `download()` at your service so both methods can retrieve uploaded assets by the IDs returned by `upload()`. If you started from the simple media connector tutorial, update the `picsum.photos` requests in those methods.
+This example uses an illustrative asset API that accepts one file per multipart request and returns JSON with the created asset's `id`. Replace the URL, request fields, and response mapping with those of your service.
+
+Both `detail()` and `download()` must resolve asset IDs from `query()` and `upload()`. If you started from the simple media connector tutorial, update `query()`, `detail()`, and `download()` to use your asset service so each asset keeps the same ID across methods.
 
 ```typescript
 getCapabilities(): Media.MediaConnectorCapabilities {
@@ -23,7 +25,7 @@ async upload(
   files: Connector.FilePointer[],
   _context: Connector.Dictionary
 ): Promise<Media.Media[]> {
-  return Promise.all(
+  const results = await Promise.allSettled(
     files.map(async (file): Promise<Media.Media> => {
       const formData = new StudioFormData();
       formData.append('file', file);
@@ -47,12 +49,20 @@ async upload(
       };
     })
   );
+
+  return results.map((result) => {
+    if (result.status === 'rejected') {
+      throw result.reason;
+    }
+
+    return result.value;
+  });
 }
 ```
 
 `StudioFormData` and `ConnectorHttpError` are provided by the connector runtime. The example returns one media item per file, with `type: 0` for a file and `relativePath: '/'` for a flat asset library.
 
-If one request fails, other uploads may finish even after `upload()` reports the error. If your service supports idempotency keys, reuse the same per-file key on retry to avoid duplicates. Otherwise, check which files the service stored before retrying the failed uploads.
+The example waits for all requests to settle before reporting a failure. Some files may already be stored. If your service supports idempotency keys, reuse the same per-file key on retry. For uncertain outcomes such as timeouts, check which files the service stored before retrying.
 
 ## File types and size limits
 
@@ -88,9 +98,10 @@ if (typeof collectionId === 'string' && collectionId.trim()) {
 
 ## Verify the upload in GraFx Studio
 
-1. Build and publish the connector to a test environment using the [Connector CLI](../../connector-cli/). Include your upload service's hostname in `--proxyOption.allowedDomains`. If your connector still requests `picsum.photos` for browsing, include that hostname as well.
-2. Select your connector for an [image variable](../../../../GraFx-Studio/guides/template-variables/image/#connector-settings) and enable **Allow Upload**. Fill in any options your connector exposes.
-3. Upload an image in the end-user view. Verify that your service stores the file and Studio displays it in the linked image frame.
+1. Build and publish the connector to a test environment using the [Connector CLI](../../connector-cli/). Include the hostnames your connector calls in `--proxyOption.allowedDomains`.
+2. [Enable the published connector](../build-a-simple-media-connector/#step-3-enabling-the-connector) so you can select it in Studio.
+3. Select your connector for an [image variable](../../../../GraFx-Studio/guides/template-variables/image/#connector-settings) and enable **Allow Upload**. Fill in any options your connector exposes.
+4. Upload an image in the end-user view. Verify that your service stores the file and Studio displays it in the linked image frame.
 
 ## GraFx Media reference
 
