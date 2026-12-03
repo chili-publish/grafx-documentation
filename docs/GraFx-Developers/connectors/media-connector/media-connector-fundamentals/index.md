@@ -45,6 +45,8 @@ Your connector class needs to implement five key methods:
 4. download
 5. detail
 
+To let end users upload images through your connector, also implement the optional [upload](#upload-method) method.
+
 ### getCapabilities Method
 
 This method communicates to the SDK what features the connector supports:
@@ -78,6 +80,8 @@ getConfigurationOptions(): Connector.ConnectorConfigValue[] | null {
 ```
 
 When you define configuration options in this method, you're essentially telling the SDK, "My connector supports these customization options." These values can then be accessed and utilized in other methods of your connector through the `context` argument.
+
+Add a `context` field to an option to choose where the image variable shows it: `['query']` for **Browse Options**, `['upload']` for **Upload Options**, or both.
 
 ### query Method
 
@@ -208,6 +212,21 @@ async detail(
 ```
 
 Although not strictly required by the type signature, the Template Designer Workspace expects width and height information to set the initial image frame size. If omitted, built-in GUI’s defaults are used instead.
+
+### upload Method
+
+The `upload` method is optional. Studio calls it when an end user uploads images through an image variable that has **Allow Upload** turned on. It receives a pointer to each staged file and returns the stored files as media items, so that `detail` and `download` can load them by ID.
+
+```typescript
+async upload(
+  files: Connector.FilePointer[],
+  context: Connector.Dictionary
+): Promise<Media.Media[]> {
+  // Store each file in your asset service and return it as a media item
+}
+```
+
+To enable it, add `Media.MediaConnectorUpload` to your class's `implements` list and set `upload: true` in `getCapabilities`. See [Add Uploads To Your Connector](/GraFx-Developers/connectors/media-connector/add-uploads-to-your-connector/) for a full example.
 
 ## Next Steps
 

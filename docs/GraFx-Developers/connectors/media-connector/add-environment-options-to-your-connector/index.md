@@ -98,7 +98,7 @@ connector-cli publish \
         -ro baseURL="picsum.photos"
 ```
 
-After publishing, test your connector as we did in [Add Configuratio Options To Your Connector](/GraFx-Developers/connectors/media-connector/add-variable-settings-to-your-connector/#step-3:-publish-and-test). For an additional test, try re-publishing with an incorrect `baseURL` to verify that it doesn't work, demonstrating the importance of the environment option.
+After publishing, test your connector as we did in [Add Configuration Options To Your Connector](/GraFx-Developers/connectors/media-connector/add-variable-settings-to-your-connector/#step-3-publish-and-test). For an additional test, try re-publishing with an incorrect `baseURL` to verify that it doesn't work, demonstrating the importance of the environment option.
 
 ## Key Accomplishments
 
@@ -126,3 +126,4 @@ connector-cli delete \
 ## Next Steps
 
 1. Review the [Comprehensive Connector Documentation](/GraFx-Developers/connectors/connectors-introduction/) for in-depth information on connector functionality and best practices.
+2. Follow the [Add Uploads To Your Connector](/GraFx-Developers/connectors/media-connector/add-uploads-to-your-connector/) tutorial to let end users upload images through your connector.

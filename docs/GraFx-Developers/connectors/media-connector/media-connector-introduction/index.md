@@ -18,7 +18,7 @@ For those new to building media connectors, we recommend following this structur
 2. [Build a Simple Media Connector](/GraFx-Developers/connectors/media-connector/build-a-simple-media-connector/): Create your first media connector with step-by-step guidance.
 3. [Add Variable Settings To Your Connector](/GraFx-Developers/connectors/media-connector/add-variable-settings-to-your-connector/): Enhance your connector with customizable settings.
 4. [Add Environment (Runtime) Options To Your Connector](/GraFx-Developers/connectors/media-connector/add-environment-options-to-your-connector/): Learn to configure your connector for different environments.
-5. [Add uploads to a media connector](../add-uploads-to-your-connector/).
+5. [Add Uploads To Your Connector](/GraFx-Developers/connectors/media-connector/add-uploads-to-your-connector/): Let end users upload images to your asset service through an image variable.
 
 ## Reference Documentation
 

@@ -1,10 +1,19 @@
-# Add uploads to a media connector
+# Add Uploads To Your Connector
 
-Add these methods to a [working media connector](../build-a-simple-media-connector/) so end users can upload images through an image variable in GraFx Studio.
+A media connector can let end users upload their own images through an image variable. When the template designer turns on **Allow Upload** for that variable, Studio checks each file the end user picks, stages it in your environment, and passes it to your connector's `upload()` method. Your connector stores the file in your asset service and returns it as a media item. Studio then loads that item through `detail()` and `download()`, like an image the end user browsed to.
+
+This guide adds uploads to a [working media connector](/GraFx-Developers/connectors/media-connector/build-a-simple-media-connector/).
+
+## Requirements
+
+- [Connector CLI](/GraFx-Developers/connectors/connector-cli/) tool
+- Environment Admin user with a Template Designer license
+- A media connector published in your environment, for example from the [Build a Simple Media Connector](/GraFx-Developers/connectors/media-connector/build-a-simple-media-connector/) tutorial
+- An asset service with an API that accepts file uploads
 
 ## Implement uploads
 
-Import `Connector` and `Media` from `@chili-publish/studio-connectors`. Add `Media.MediaConnectorUpload` to your class's `implements` list to type-check `upload()`. In `getCapabilities()`, keep your existing capabilities and add `upload: true`.
+Import `Connector` and `Media` from `@chili-publish/studio-connectors`. Add `Media.MediaConnectorUpload` to your class's `implements` list to type-check `upload()`. In `getCapabilities()`, keep your existing capabilities and add `upload: true`. The image variable shows the **Upload** settings only for connectors that report this capability.
 
 This example uses an illustrative asset API that accepts one file per multipart request and returns JSON with the created asset's `id`. Replace the URL, request fields, and response mapping with those of your service.
 
@@ -66,12 +75,11 @@ The example waits for all requests to settle before reporting a failure. Some fi
 
 ## File types and size limits
 
-- **File types.** Studio supports **JPEG (JPG), PNG, TIFF, and PDF** for image-variable uploads.
-- **File size.** The default limit is **about 1 GB per file**. Your destination service may apply a lower limit.
+Studio checks each file before it calls `upload()`, so your connector only receives files that meet these rules:
 
-!!! info "PDF availability"
-
-    During rollout, Studio Run mode offers PDF only in environments where PDF uploads are enabled.
+- **File types.** JPEG (JPG), PNG and TIFF.
+- **File size.** About 1 GB per file. Your asset service may apply a lower limit.
+- **Dimensions.** At least the minimum width and height set on the image variable, if the template designer set them.
 
 ## Add optional settings
 
@@ -98,10 +106,18 @@ if (typeof collectionId === 'string' && collectionId.trim()) {
 
 ## Verify the upload in GraFx Studio
 
-1. Build and republish your existing connector in the test environment using the [Connector CLI](../../connector-cli/). Pass its ID with `--connectorId` and include the hostnames your connector calls in `--proxyOption.allowedDomains`.
-2. Select your connector for an [image variable](../../../../GraFx-Studio/guides/template-variables/image/#connector-settings) and enable **Allow Upload**. Fill in any options your connector exposes.
+1. Build and republish your existing connector in the test environment using the [Connector CLI](/GraFx-Developers/connectors/connector-cli/). Pass its ID with `--connectorId` and include the hostnames your connector calls in `--proxyOption.allowedDomains`.
+2. Select your connector for an [image variable](/GraFx-Studio/guides/template-variables/image/#connector-settings) and enable **Allow Upload**. Fill in any options your connector exposes.
 3. Upload an image in the end-user view. Verify that your service stores the file and Studio displays it in the linked image frame.
 
-## GraFx Media reference
+## Example: the GraFx Media connector
 
-The GraFx Media example reads an `uploadFolder` setting and defaults to `/Upload`. It posts each file to the GraFx Environment API's `/media` endpoint with the folder path and file name. [GraFx Media upload method](https://github.com/chili-publish/studio-connector-framework/blob/a37f089d9a1e55c89a8753589e08e60b71a87ea0/src/connectors/grafx-media-example/connector.ts#L193-L231) · [Folder handling](https://github.com/chili-publish/studio-connector-framework/blob/a37f089d9a1e55c89a8753589e08e60b71a87ea0/src/connectors/grafx-media-example/lib/path.ts#L28-L35)
+The GraFx Media example connector in the [studio-connector-framework](https://github.com/chili-publish/studio-connector-framework) repository implements uploads against the GraFx Environment API. It reads an `uploadFolder` setting, defaults to `/Upload`, and posts each file to the `/media` endpoint with the folder path and file name.
+
+- [Upload method](https://github.com/chili-publish/studio-connector-framework/blob/a37f089d9a1e55c89a8753589e08e60b71a87ea0/src/connectors/grafx-media-example/connector.ts#L193-L231)
+- [Folder handling](https://github.com/chili-publish/studio-connector-framework/blob/a37f089d9a1e55c89a8753589e08e60b71a87ea0/src/connectors/grafx-media-example/lib/path.ts#L28-L35)
+
+## Next Steps
+
+1. Review the [Media Connector Fundamentals](/GraFx-Developers/connectors/media-connector/media-connector-fundamentals/) for the other connector methods and their return formats.
+2. Review [Authorization for Connectors](/GraFx-Developers/connectors/authorization-for-connectors/) if your asset service requires authentication.
