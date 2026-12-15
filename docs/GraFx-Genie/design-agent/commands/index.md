@@ -1,6 +1,6 @@
 # What you can ask the Design Agent
 
-The [Design Agent](/GraFx-Genie/design-agent/) understands plain language; there is no command syntax to learn. This page lists what it can do, grouped by area of GraFx Studio, with example requests you can adapt. Where the agent asks a question or refuses something, that is noted too. For which GraFx Studio features the agent supports, see [what the Design Agent supports](/GraFx-Genie/design-agent/beta-status/).
+The [Design Agent](/GraFx-Genie/design-agent/) understands plain language; there is no command syntax to learn. This page lists what it can do, grouped by area of GraFx Studio, with example requests you can adapt. Where the agent asks a question or refuses something, that is noted too. For which GraFx Studio features the agent supports, see [what the Design Agent supports](/GraFx-Genie/design-agent/capabilities/).
 
 A few habits make every request land better:
 
@@ -126,6 +126,8 @@ See [Components](/GraFx-Studio/concepts/components/) and [variable mapping](/Gra
 | Place an image | "Put the breakfast photo from the brand kit in the hero frame" | The fit mode follows the kind of image: Smart Crop for a lifestyle photo, Fit for a product shot, logo or illustration, Fill for a background. Images come from the Brand Kit or a media connector, not from a web address. |
 | Link imagery | "Link the lifestyle image to the *Campaigns/Approved* folder in our DAM", "Let users pick the product photo, starting with the white sneaker" | Creates an image variable on the media connector you name, or the environment's default one, limited to that folder when the connector supports folders, with a default image when one is known. The folder can follow another variable, such as a brand list. |
 
+See [Guide: let end users pick images from a folder](/GraFx-Genie/design-agent/image-variables/).
+
 ## Data source and batch output
 
 | You want to | Say for example | Notes |
@@ -133,13 +135,15 @@ See [Components](/GraFx-Studio/concepts/components/) and [variable mapping](/Gra
 | Set up | "Connect this template to our *Weekly offers* data source", "Set up batch output with this Google Sheet: …" | The agent uses your environment's data connector, or asks which one when there are several, and asks for each setting you did not give, such as the sheet's address. It then matches columns to variables by name: a variable that nearly matches a column takes the column's name and keeps its old name as its label, so end users see no change. For columns with no variable, it asks *Create them* or *Skip*. After that, use Run Mode to step through records. |
 | Inspect, remove | "What data source is on this template?", "Turn off batch output" | |
 
-See [Connectors for Data](/GraFx-Studio/concepts/connectors-data/).
+See [Guide: set up batch output](/GraFx-Genie/design-agent/data-source/) and [Connectors for Data](/GraFx-Studio/concepts/connectors-data/).
 
 ## Copy from another template
 
 | You want to | Say for example | Notes |
 |---|---|---|
 | Reuse pieces | "Copy the *Price* variable and its action from *Summer leaflet*", "Copy the layouts from template *Master formats*", "Copy the frames of the *Promo slot* component onto this layout" | Variables, layouts, frames, animations and Actions, from one other template or library component per request, with what they need, such as an Action's variables. Frames are scaled to fit the layout and centered. When a name already exists in this template, the agent asks *Use existing* or *Copy as new*. The reply says what came across, what was renamed or scaled, and what didn't. An ambiguous template name gives you chips. |
+
+See [Guide: copy from another template or component](/GraFx-Genie/design-agent/copy-from-template/).
 
 ## Generate a design
 

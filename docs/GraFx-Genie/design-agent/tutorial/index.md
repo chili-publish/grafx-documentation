@@ -1,108 +1,101 @@
-# Tutorial: work effectively with the Design Agent
+# Tutorial: your first template with the Design Agent
 
-This tutorial is a first session with the [Design Agent](/GraFx-Genie/design-agent/), on any template you have. It takes about twenty minutes and teaches the habits that make the agent useful: ask before you instruct, give it names and context, work in small turns, check the canvas, undo without hesitation. Nothing you do here is special; by the end you will have a feel for when to type and when to click.
+In this tutorial you turn a finished design into a template that end users can fill in, using only the chat of the [Design Agent](/GraFx-Genie/design-agent/). You start from a sample: a static A4 promotion for a weekend brunch. By the end, end users can change the headline, the price and the photo, switch a discount badge on and off, and produce the same promotion as a social media post.
 
-If you want a finished outcome instead, follow one of the guides: [adapt an existing design](/GraFx-Genie/design-agent/adapt-a-design/) or [design from scratch](/GraFx-Genie/design-agent/design-from-scratch/).
+It takes about 30 minutes. You need a Template Designer seat in an environment where the Design Agent is available, see [Availability and usage](/GraFx-Genie/design-agent/manage/).
 
-## Before you start
+!!! note "Your results can differ"
+    The agent writes its own replies and picks its own names, so your chat will not match this page word for word. When a result is not what you expected, undo it with ++ctrl+z++ (++cmd+z++ on macOS) and ask again.
 
-- Open a template in the GraFx Studio workspace. A copy of a real one is ideal: something with a few layouts, variables and an Action or two.
-- Click the **GraFx Genie** button at the bottom of the left sidebar to open the chat. Use the **…** menu at the top of the chat to dock it, float it, or open it in a new window.
+## 1. Import the sample and open the chat
 
-## 1. Let the agent explain the template
+1. Download the sample template: [design-agent-tutorial.zip](design-agent-tutorial.zip).
+2. In GraFx Studio, go to **Templates › Import .ZIP** and select the file.
+3. Open the imported template. It has one A4 portrait print layout with a 3 mm bleed: a photo, a headline, body copy, a price, a round discount badge, a logo and a legal line. Its frames still have their default names, such as *Text 1* and *Image 1*, and it has no variables or Actions yet.
+4. Click the **GraFx Genie** button at the bottom of the left sidebar to open the chat.
 
-Start by asking, not instructing:
+## 2. Let the agent explain the template
+
+Start with a question:
 
 > Explain this template.
 
-The reply walks through the variables and where they appear, the layouts, and the Actions as trigger → effect, in plain language.
+The agent reads the template and describes it: one layout, the frames and what they hold, and that there are no variables or Actions yet. A question never changes the canvas, so this is always a safe first message on a template you don't know.
 
-![The agent explaining a simple A4 template: its Headline and Lifestyle photo frames, the image variable, the single layout with 3 mm bleed, and the absence of Actions](chat-explain.png){.screenshot}
+## 3. Give the frames names
 
-Now pick something you are curious about:
+Names like *Text 3* make every later request harder. Ask the agent to fix them:
 
-> What does the *Toggle badge* action do?
+> Rename the frames to describe what they contain.
 
-> Why is the *Subhead* frame not visible on the Story layout?
+Renaming several things at once is one of the changes the agent [asks about first](/GraFx-Genie/design-agent/how-it-works/#the-agent-asks-before-it-breaks-something). It lists the names it proposes, such as *Headline*, *Price* and *Lifestyle photo*, and asks you to confirm. Click the chip that confirms, or type "yes". To use names of your own, type them instead: "call the round shape *Badge*".
 
-The agent reads the live document, so this works on templates you did not build yourself. Use it as a first step on any unfamiliar template: it is faster than opening every panel, and it tells you the names you will use in the next steps.
+Check the Layers panel: every frame now has a name you can use in the chat.
 
-**Habit:** when you do not know how something works, ask. A question never changes the canvas.
+## 4. Make the content editable
 
-## 2. Make one small change
+> Make the headline, the price and the lifestyle photo editable.
 
-> Rename the *Text 3* frame to *Subhead*.
+The agent creates three variables and links each to its frame:
 
-Watch the Layers panel update, then undo it with ++ctrl+z++ (++cmd+z++ on macOS) and watch it revert. Each change the agent makes is one undo step, however big. Redo it, or ask again.
+- two text variables that hold the current headline and price, so the design looks the same, and the text keeps its style;
+- an image variable on your environment's default media connector, such as GraFx Media, so end users can pick another photo.
 
-**Habit:** try things. Undo is always one keystroke away, and a stopped or undone turn costs nothing.
+Open the Variables panel to see them. The reply names each variable and the frame it fills.
 
-## 3. Ask for a plan, then execute it
+## 5. Add a toggle for the badge
 
-> What would you change to turn this into a template end users can use?
+> Add a toggle so end users can show or hide the discount badge.
 
-You get a proposal: which frames should become variables, what should be locked, where logic is needed. The agent does not act on its own proposal. Pick the parts you agree with and ask for them:
+A toggle is two things: a boolean variable, such as *Show badge*, and an Action that shows or hides the badge frames when it changes. The agent makes both. Under its reply, the chat lists the new Action: every Action the agent adds, changes or deletes is listed there, because Actions run for end users.
 
-> Do the first three. Leave the price alone, it comes from the data source.
+Open the Actions panel to read the Action. It is a regular Action, like one you would write by hand.
 
-**Habit:** the agent does nothing you did not ask for. Suggestions come when you ask for them; changes come when you ask for them.
+## 6. Add a social media layout
 
-## 4. Use names, and give the agent context
+> Add a 1080 × 1080 px social layout called *Social square*.
 
-> Make the headline editable.
+The agent adds the layout as a child of the A4 layout, so it inherits the frames, and sets it to 1080 × 1080 px. A square is shorter than A4, so the inherited design rarely fits as it is. The agent looks at the new layout and, when something is cut off or overlaps, says so and offers to rework it. Accept the offer, or ask:
 
-If the template has one frame that looks like a headline, this works. If it has two, the agent asks which one, with chips to pick from. Answer, or rephrase with the name:
+> Rework the design of *Social square* so everything fits.
 
-> Make the *Headline* frame editable.
+A rework keeps your photo, variables and copy. Frames the square design does not use, such as the legal line, are hidden on that layout, not deleted. Select *Social square* in the Layouts panel to look at the result.
 
-Now give the agent something it cannot see on its own:
+## 7. Make the layout responsive
 
-> Add a description to the *Headline* variable: "Campaign message, max two lines, shown on all layouts."
-
-Descriptions on variables and on Brand Kit elements are how the agent knows the *purpose* of things, not only their names. The more of them a template has, the less you need to explain in each request. See [prepare your template](/GraFx-Genie/design-agent/template-setup/).
-
-**Habit:** name what you mean. When the agent asks, answer with a name. When you find yourself explaining the same thing twice, write it down as a description or a [custom skill](/GraFx-Genie/design-agent/skills/).
-
-## 5. Work in turns, check the canvas
-
-> Add a 1080 × 1080 px digital layout called *Social square*.
-
-Select the new layout in the Layouts panel and look at it. Then:
-
-> On *Social square*, move the image to the top half and the copy to the bottom half.
-
-Two turns, two chances to look. A single "add a social layout and rearrange it and animate it and make everything editable" works too, but when the result is half right, it is harder to see which part went wrong and to undo only that part.
-
-**Habit:** one intention per message for anything you want to inspect; chain steps only when you are confident.
-
-## 6. Stop, and continue
-
-Ask for something long:
+End users will not resize this layout, but the frames should still hold together when the size changes, for example when you add a 1080 × 1350 px layout later. Select *Social square*, then:
 
 > Make this layout responsive.
 
-The line under your message shows each step as the agent works: anchoring the frames, then trying the layout at other sizes. Click **Stop** halfway. The step in progress finishes, nothing more starts, and your request is back in the text box. What landed stays; undo removes it if you want. Press ++up++ to recall the prompt, edit it, send it again.
+Watch the line under your message: the agent anchors each frame by its role (the photo stretches, the logo stays in its corner, the headline shrinks long text to fit), then tries the layout at three other sizes on temporary layouts, fixes what does not hold, and removes them again. The layout itself keeps its size.
 
-**Habit:** stop when you see it going the wrong way. It is never an error.
+## 8. Undo a change
 
-## 7. Mix chat and hands
+Press ++ctrl+z++ (++cmd+z++ on macOS) once. The anchoring from step 7 is undone in one go: each change the agent makes is one undo step. Redo it, or ask again.
 
-Drag a frame a few millimetres by hand. Change a color in the properties panel. Then ask the agent to continue from there:
+Undo is your safety net for everything the agent does. When a result is not what you meant, undo it and rephrase, rather than asking for a fix on top.
 
-> Align the subhead with the headline's left edge.
+## 9. Try it as an end user
 
-The agent reads the document again when it needs to, including your manual edits. There is no mode to switch, no handover. Use whichever is faster for the step at hand: the chat for anything structural or repetitive, your hands for a nudge.
+Switch to **Run** mode and use the template the way end users will:
 
-**Habit:** the agent is a colleague at the same desk, not a separate tool.
+1. Change the headline and the price in the form.
+2. Pick another photo.
+3. Switch the badge off and on.
+4. Switch between the A4 and *Social square* layouts.
 
-## 8. Ask what changed
+Everything you built in the chat is a regular part of the template: variables, an Action, a layout and anchors. Edit any of it by hand, or keep going in the chat.
 
-> What did you change in this session?
+## What you learned
 
-A recap you can paste into a handover note or a ticket.
+- Ask first: "explain this template" is a safe start on any template.
+- Name things, so every later request is clear.
+- The agent asks before changes that reach further than they look, such as renaming several frames.
+- Changed Actions are listed under the reply.
+- Each change is one undo step.
 
-## What to do next
+## Next steps
 
-- Give the agent context once, so every session starts further ahead: [Brand Kit descriptions](/GraFx-Genie/design-agent/brand-kit-descriptions/) and [custom skills](/GraFx-Genie/design-agent/skills/).
-- Keep [What you can ask](/GraFx-Genie/design-agent/commands/) open the first few times; it lists what the agent understands, by area.
-- Keep an eye on the [release notes](/release-notes/) for changes to the Design Agent.
+- [Work effectively](/GraFx-Genie/design-agent/work-effectively/): the habits that get good results on your own templates.
+- [Brand Kit descriptions](/GraFx-Genie/design-agent/brand-kit-descriptions/) and [custom skills](/GraFx-Genie/design-agent/skills/): give the agent your brand and your way of working, once.
+- [Guide: adapt an existing design](/GraFx-Genie/design-agent/adapt-a-design/): the same steps on your own design, with more layouts, animation and a DAM.
