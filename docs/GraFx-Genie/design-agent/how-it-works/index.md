@@ -110,7 +110,7 @@ The reply links to the page it used, in a new tab. When the documentation does n
 
 A how-to question does not change the canvas. A request phrased as a question, such as "how do I get this red?", makes the change. When the agent cannot tell, it asks: *Just explain* or *Do it for me*.
 
-![The agent's answer to "How does copyfitting work?", ending with a link to the copyfitting documentation](chat-docs-answer.png){.screenshot}
+![The agent's answer to "How does copyfitting work?", ending with a link to the text frame Auto Resize guide](chat-docs-answer.png){.screenshot}
 
 ## What the agent takes as instructions
 
