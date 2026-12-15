@@ -12,7 +12,7 @@ With a data source, one template gives one output per row, such as a shelf label
 
 Ask for batch output and give the details you have:
 
-> Set up batch output with this Google Sheet: https://docs.google.com/spreadsheets/d/…
+> Set up batch output with this Google Sheet: `YOUR_GOOGLE_SHEET_URL`
 
 The agent checks your environment's data connectors:
 
@@ -46,7 +46,7 @@ In **Run** mode, step through the rows to see each one on the canvas. For one ou
 | You ask | The agent |
 |---|---|
 | "What feeds this template?" | Reads the current data source. |
-| "Use the *Spring offers* sheet instead: https://docs.google.com/spreadsheets/d/…" | Replaces it and matches the columns again. |
+| "Use the *Spring offers* sheet instead: `YOUR_GOOGLE_SHEET_URL`" | Replaces it and matches the columns again. |
 | "Turn off batch output." | Removes it. The variables stay. |
 
 ## Related
