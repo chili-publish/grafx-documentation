@@ -13,13 +13,13 @@
 
     ---
 
-    **Dec 03, 2026**: GraFx Studio: Uploads in custom media connectors
+    **Nov 25, 2026**: Environment API: Modify projects without opening the editor
 
-    ![GraFx Studio icon for the uploads in custom media connectors release note](/assets/icon-GraFx-Studio.svg){.rn_icon}
+    ![CHILI GraFx icon for the Environment API project modification release note](/assets/icon-CHILI-GraFx.svg){.rn_icon}
 
-    A new developer guide shows how to let end users upload images through your own media connector, the same way they upload to GraFx Media.
+    Integrations can now set a project's variables, layout and page size on the server, and run its Actions, through public Environment API endpoints.
 
-    [:octicons-arrow-right-24: Full Release Note](/release-notes/2026/12/03/grafx-studio-uploads-in-custom-media-connectors/)
+    [:octicons-arrow-right-24: Full Release Note](/release-notes/2026/11/25/environment-api-modify-projects-without-opening-the-editor/)
 
     ---
 
