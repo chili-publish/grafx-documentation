@@ -65,8 +65,7 @@ Write down who gets which groups before you create anything. Every user gets one
     | Americas | Region | None |
     | APAC | Region | None |
 
-!!! abstract "Screenshot to add: `t2-02.png`"
-    The **User groups** list with the five new groups and their **User group type**.
+![The User groups list with Brand team, Regional marketing, EMEA, Americas, and APAC, and their user group type](t2-02.png){.screenshot-full}
 
 A user in several groups gets no redirect on login. Regional marketers are always in at least two groups, so a redirect on their groups has no effect. See [Create a user group](/GraFx-Experience/admin/users-and-groups/#create-a-user-group).
 
@@ -87,8 +86,7 @@ For people who already have an account, such as the **Marketing** group from One
 3. Do the same in **Regional marketing** and the other regions.
 4. Remove them from **Marketing** with **Remove from group** in the **...** menu of their row.
 
-!!! abstract "Screenshot to add: `t2-03.png`"
-    The member list of the **EMEA** group, with the **Add users** button.
+![The member list of the EMEA group, with the Add users button](t2-03.png){.screenshot-full}
 
 Put your test user in **Regional marketing** and **EMEA**.
 
@@ -124,8 +122,7 @@ See [Manage fields](/GraFx-Experience/guides/manage-fields/).
 4. Click **Save**.
 5. Repeat for every template.
 
-!!! abstract "Screenshot to add: `t2-05.png`"
-    The **Field values** section of a template, with **EMEA** selected for **Region**.
+![The Field values section of a template, with EMEA selected for Region](t2-05.png){.screenshot-full}
 
 Projects created from a template take over its field values, so a project made from an EMEA template is an EMEA project.
 
@@ -159,11 +156,9 @@ You create one permission group per function group, not one per region. The **Re
 
 5. Click **Save**.
 
-!!! abstract "Screenshot to add: `t2-06.png`"
-    The permission group form for **Regional marketing**, with the **Region** field filter and the selected actions on **Project**.
+![The permission group form for Regional marketing, with the Region field filter on Template and Project, and View, Create, Update, and Output on Project](t2-06.png){.screenshot-full}
 
-!!! abstract "Screenshot to add: `t2-07.png`"
-    The list of permission groups, with **Brand team** at weight 100 and **Regional marketing** at weight 50.
+![The list of permission groups, with Brand team at weight 100 and Regional marketing at weight 50](t2-07.png){.screenshot-full}
 
 Without a field filter, a rule applies to every item, so the brand team works across all regions. With the **Region** filter, each regional marketer only sees the items labelled with one of their own regions. If someone is in both function groups, the **Brand team** rules win, because their weight is higher. See [Weight](/GraFx-Experience/admin/permission-groups/#weight).
 
@@ -173,8 +168,7 @@ Without a field filter, a rule applies to every item, so the brand team works ac
 2. Select your test user, and an EMEA template. Check that **View** is allowed.
 3. Select an APAC template. Check that the test user can't see it.
 
-!!! abstract "Screenshot to add: `t2-08.png`"
-    The **Test permissions** result for the test user and an EMEA template.
+![The Permission tester for a test user in Regional marketing and EMEA and an EMEA template, with the result Allowed](t2-08.png){.screenshot-full}
 
 ## Step 9: Check the result
 

@@ -60,8 +60,7 @@ The claim values are examples. Use the exact values your IdP sends.
 1. Go to **Admin Console** > **Users and groups** > **User groups** and click **Create**.
 2. Create the six groups from step 1, each with its **User group type**.
 
-!!! abstract "Screenshot to add: `t3-01.png`"
-    The **User groups** list with the six groups and their types.
+![The User groups list with the six groups and their user group types](t3-01.png){.screenshot-full}
 
 ## Step 4: Create a space per brand
 
@@ -76,8 +75,7 @@ The claim values are examples. Use the exact values your IdP sends.
 
 3. Click **Save**, and create **Brand B** in the same way, with **Brand B** and **Global brand managers**.
 
-!!! abstract "Screenshot to add: `t3-02.png`"
-    The form to create the **Brand A** space, with **Brand A** and **Global brand managers** under **Access**.
+![The Create space dialog for Brand A, with Brand A and Global brand managers under Access](t3-02.png){.screenshot}
 
 The scope groups open the spaces: everyone in **Brand A** opens the Brand A space, whatever their function. Global brand managers open both spaces, so they land on the launchpad and pick a brand. Everyone else has access to one space and goes straight to it. See [The launchpad](/GraFx-Experience/admin/spaces/#the-launchpad).
 
@@ -97,8 +95,7 @@ The scope groups open the spaces: everyone in **Brand A** opens the Brand A spac
 
 4. Click **Save changes**.
 
-!!! abstract "Screenshot to add: `t3-03.png`"
-    The SSO **Settings** with the five mappings.
+![The User group source of the SSO settings, with the five claim values mapped to user groups](t3-03.png){.screenshot}
 
 !!! warning "Values must match exactly"
     **Claim name** and **Value** must match what your IdP sends, character for character. See [Map claims to user groups](/GraFx-Experience/admin/single-sign-on/#map-claims-to-user-groups).
@@ -113,8 +110,7 @@ All agency users are in one group in your directory, `gx_partner`, so SSO gives 
 2. Map `studionorth.com` to **Brand A**.
 3. Map `studiosouth.com` to **Brand B**.
 
-!!! abstract "Screenshot to add: `t3-04.png`"
-    The **Email domain mapping** page with the two domains mapped.
+![The email domain list, with studionorth.com mapped to Brand A and studiosouth.com mapped to Brand B](t3-04.png){.screenshot-full}
 
 | Email address | Groups after sign-in |
 |---|---|
@@ -143,11 +139,9 @@ Agencies and the print partner open the brand space, but they don't need every p
 3. Add a folder named **Internal** for pages only your staff should see. Set its access to **Global brand managers** and **Brand marketing**.
 4. Add a page named **Print orders**, with the **GraFx Production Output** component. In **Page settings** > **Access**, select **Global brand managers**, **Brand marketing**, and **Print partner**.
 
-!!! abstract "Screenshot to add: `t3-05.png`"
-    The **Access** settings of the **Internal** folder, with **Select specific user groups** and the two groups.
+![The Access settings of the Internal folder, with Select specific user groups, Global brand managers, and Brand marketing](t3-05.png){.screenshot}
 
-!!! abstract "Screenshot to add: `t3-06.png`"
-    The page tree of the Brand A space with the **Campaigns** and **Internal** folders and the **Print orders** page.
+![The page tree of the Brand A space, with the Campaigns and Internal folders and the Print orders page](t3-06.png){.screenshot}
 
 Users only see the pages they have access to, so each group gets its own navigation. See [Visibility & access](/GraFx-Experience/admin/page-visibility/) and [Folders](/GraFx-Experience/admin/navigation/#folders).
 
@@ -158,8 +152,7 @@ Users only see the pages they have access to, so each group gets its own navigat
     - A template of one brand gets that brand, for example **Brand A**.
     - A template shared by both brands gets **Brand A** and **Brand B**.
 
-!!! abstract "Screenshot to add: `t3-07.png`"
-    The **Field values** of a template with **Brand A** selected for **Brand**.
+![The Field values section of a template, with Brand A selected for Brand](t3-07.png){.screenshot-full}
 
 ## Step 10: Create the permission groups
 
@@ -172,8 +165,7 @@ Create one permission group per function group, in **Admin Console** > **Setting
 | **Agencies** | 10 | Field filter **Brand**, **All values**. **View** | **Create** | None |
 | **Print partner** | 5 | None | None | **View** |
 
-!!! abstract "Screenshot to add: `t3-08.png`"
-    The permission group form for **Agencies**, with the **Brand** field filter on **Template** and only **Create** on **Project**.
+![The permission group form for Agencies, with the Brand field filter on Template and only Create on Project](t3-08.png){.screenshot-full}
 
 Agencies get **Create** on projects, but not **View**. They still see and edit the projects they create, because users always keep access to what they created. They don't see the projects of your staff, or of another agency. In the same way, brand marketers follow the print orders they send. See [Your own resources](/GraFx-Experience/admin/permission-groups/#your-own-resources).
 
@@ -212,8 +204,7 @@ Brand marketing sends print orders to PrintCo, and PrintCo follows them on the *
 
 4. In **Admin Console** > **Users and groups** > **All users**, open each test user, and check their groups. SSO users show an **SSO** badge.
 
-!!! abstract "Screenshot to add: `t3-10.png`"
-    The Brand A space as the Studio North test user sees it, with the **Campaigns** folder and without **Internal** or **Print orders**.
+![The Brand A space as an agency user sees it, with Home and Campaigns in the navigation and no Internal or Print orders](t3-10.png){.screenshot-full}
 
 SSO is ready when sign-in works and the groups match your directory. See [Test and go live](/GraFx-Experience/admin/single-sign-on/#5-test-and-go-live).
 
