@@ -27,7 +27,7 @@ For more habits, such as one intention per message, see [Work effectively](/GraF
 |---|---|---|
 | Add layouts | "Add an A4 portrait layout", "Add a 1080 × 1920 px layout" | By [preset](/GraFx-Studio/guides/layouts/#reference-available-layout-preset-sizes) name, custom size (mm, inches or px), or name only. A layout added by name only takes its parent's size, unit and intent. |
 | Rename, resize, change intent | "Make this layout 210 × 297 mm" | A resize changes only the side you name and moves no frames. If the design no longer fits, the agent offers to rework it. |
-| Hide a layout from end users | "Hide the *Master* layout in Run Mode" | |
+| Hide a layout from end users | "Hide the *Default* layout in Run Mode" | |
 | Delete layouts | "Delete all child layouts" | The agent never deletes the root layout. |
 | Bleed | "Set 3 mm bleed on all print layouts" | Print layouts only. On a digital layout, the agent offers to switch it to print. |
 | Copy settings | "Apply the settings of *A4 portrait* to this layout" | The agent says what was copied and what wasn't, and checks a layout whose size changed. |
@@ -158,7 +158,7 @@ Then use Run Mode to step through records. See [Guide: set up batch output](/Gra
 
 | You want to | Say for example | Notes |
 |---|---|---|
-| Reuse pieces | "Copy the *Price* variable and its action from *Summer leaflet*", "Copy the layouts from template *Master formats*", "Copy the frames of the *Promo slot* component onto this layout" | Variables, layouts, frames, animations and Actions, with what they need, from one other template or library component per request. |
+| Reuse pieces | "Copy the *Price* variable and its action from *Summer leaflet*", "Copy the layouts from template *Default formats*", "Copy the frames of the *Promo slot* component onto this layout" | Variables, layouts, frames, animations and Actions, with what they need, from one other template or library component per request. |
 
 - **Frames**: the agent scales them to fit the layout and centers them.
 - **Name already in this template**: the agent asks *Use existing* or *Copy as new*.

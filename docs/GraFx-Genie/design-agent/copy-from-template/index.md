@@ -18,7 +18,7 @@ When several templates in your environment match the name, the agent asks which,
 
 > Copy the *Price* variable and its action from *Summer leaflet*.
 
-> Copy the layouts from template *Master formats*.
+> Copy the layouts from template *Default formats*.
 
 > Copy the frames of the *A4 portrait* layout of *Summer leaflet* onto this layout.
 

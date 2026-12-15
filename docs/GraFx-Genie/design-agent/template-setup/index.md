@@ -45,7 +45,7 @@ Keep names unique: two frames or Actions with the same name make the agent ask w
 
 The agent works on the **selected layout**, and in a multi-page document the selected page. Select what you want to change before you ask, or name it: "on the landscape layouts, move the image to the left".
 
-- **Root layout**: keep it as the master. Child layouts inherit its size and frames. The agent never deletes the root.
+- **Root layout**: keep it as the default layout. Child layouts inherit its size and frames. The agent never deletes the root.
 - **[Layout intent](/GraFx-Studio/concepts/layout-intent/)**: set it correctly. The agent applies animation only on digital animated layouts, and bleed only on print layouts. It asks before it switches a layout to animated.
 - **[Layout presets](/GraFx-Studio/guides/layouts/#reference-available-layout-preset-sizes)**: add layouts by name. "Add an Instagram story" uses your environment's preset as it is, with its unit, size, bleed and intent.
 
