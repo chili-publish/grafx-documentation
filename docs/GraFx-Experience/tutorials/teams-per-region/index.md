@@ -151,8 +151,8 @@ You create one permission group per function group, not one per region. The **Re
     |---|---|
     | **User group** | Regional marketing |
     | **Weight** | 50 |
-    | **Template** | Field filter: **Region**, **All values**. Actions: **View** |
-    | **Project** | Field filter: **Region**, **All values**. Actions: **View**, **Create**, **Update**, **Output** |
+    | **Template** | Field filter: **Region**, **User's groups**. Actions: **View** |
+    | **Project** | Field filter: **Region**, **User's groups**. Actions: **View**, **Create**, **Update**, **Output** |
 
 5. Click **Save**.
 
@@ -165,8 +165,9 @@ Without a field filter, a rule applies to every item, so the brand team works ac
 ## Step 8: Test the permissions
 
 1. In the list of permission groups, click **Test permissions**.
-2. Select your test user, and an EMEA template. Check that **View** is allowed.
-3. Select an APAC template. Check that the test user can't see it.
+2. Select your test user, **Template** as **Resource Type**, and **View** as **Action**.
+3. Select **Test on a specific template instance**, select an EMEA template, and click **Check Permission**. Check that the result is **Allowed**.
+4. Select an APAC template, and click **Check Permission** again. Check that **View** isn't allowed.
 
 ![The Permission tester for a test user in Regional marketing and EMEA and an EMEA template, with the result Allowed](t2-08.png){.screenshot-full}
 

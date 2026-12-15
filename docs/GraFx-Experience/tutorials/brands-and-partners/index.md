@@ -161,8 +161,8 @@ Create one permission group per function group, in **Admin Console** > **Setting
 | Permission group | Weight | Template | Project | Production output |
 |---|---|---|---|---|
 | **Global brand managers** | 100 | No field filter. **View**, **Create**, **Update**, **Delete**, **Publish** | No field filter. All actions | No field filter. All actions |
-| **Brand marketing** | 50 | Field filter **Brand**, **All values**. **View** | Field filter **Brand**, **All values**. **View**, **Create**, **Update**, **Delete**, **Output** | None |
-| **Agencies** | 10 | Field filter **Brand**, **All values**. **View** | **Create** | None |
+| **Brand marketing** | 50 | Field filter **Brand**, **User's groups**. **View** | Field filter **Brand**, **User's groups**. **View**, **Create**, **Update**, **Delete**, **Output** | None |
+| **Agencies** | 10 | Field filter **Brand**, **User's groups**. **View** | **Create** | None |
 | **Print partner** | 5 | None | None | **View** |
 
 ![The permission group form for Agencies, with the Brand field filter on Template and only Create on Project](t3-08.png){.screenshot-full}

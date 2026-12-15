@@ -60,8 +60,9 @@ Field filters set the scope of a rule. A field filter uses a field of type **use
 | Field filter | The rule applies to |
 |---|---|
 | No field filter | **All** items of that resource |
+| Field set to **User's groups** | Only items labelled with one of the user's own groups for that field |
 | Field set to **All values** | All items, whatever their value for that field |
-| Field set to a value, such as **EMEA** | Only items with that value |
+| Field set to **Specific field values**, such as **EMEA** | Only items with those values |
 
 What a user sees is the overlap between their scope groups and the values on an item. A user scoped to **EMEA** and **Business unit 1** only sees items labelled with **both**.
 
