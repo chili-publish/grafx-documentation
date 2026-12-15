@@ -1,6 +1,6 @@
 # Guide: set up batch output with the Design Agent
 
-With a data source, one template gives one output per row, such as a shelf label per product. The [Design Agent](/GraFx-Genie/design-agent/) connects the data source and matches its columns to your variables.
+With a data source, one template gives a result for every row, such as a shelf label per product. The [Design Agent](/GraFx-Genie/design-agent/) connects the data source and matches its columns to your variables.
 
 ## Before you start
 
@@ -39,7 +39,10 @@ The reply names the data source, the matched columns, and the renamed or new var
 
 ## 3. Step through the rows
 
-In **Run** mode, step through the rows to see each one on the canvas. For one output per row, switch on **Data source** in the [output settings](/GraFx-Studio/guides/output/settings/#data-source).
+In **Run** mode, step through the rows to see each one on the canvas. For output of every row, switch on **Data source** in the [output settings](/GraFx-Studio/guides/output/settings/#data-source):
+
+- **JPG, PNG, GIF and MP4**: one file per row, in a ZIP.
+- **PDF**: the output setting decides, such as one PDF with a page per row, or one PDF per row.
 
 ## Change or remove the data source
 

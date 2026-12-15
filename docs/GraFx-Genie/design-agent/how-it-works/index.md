@@ -75,7 +75,10 @@ The Brand Kit is the agent's source of truth for how things look:
 - **Its own colors**: when no kit color fits, or there is no kit, CMYK on a print layout and hex on a digital one.
 - **Readable text**: at least 3:1 contrast against the background. Text the agent colored gets the kit color that reads best. Text you colored keeps your color, and the agent offers the better one.
 
-Colors and text styles belong in GraFx Brand Kits. Before it creates, changes or deletes one on the template, the agent asks: *Add it here on the template* or *Skip, I'll do it in GraFx Brand Kits*. Only a change in [GraFx Brand Kits](/GraFx-Brand-Kits/) reaches every template on the kit.
+Colors and text styles belong in GraFx Brand Kits. Before it creates, changes or deletes one on the template, the agent asks you to choose:
+
+- *Add it here on the template*, or *Change it here…* or *Delete it here…*: the agent makes a one-off change on this template.
+- *Skip, I'll do it in GraFx Brand Kits*: nothing changes. Only a change in [GraFx Brand Kits](/GraFx-Brand-Kits/) reaches every template on the kit.
 
 On a template without a Brand Kit, the agent first proposes a kit from your environment, and applies it when you agree.
 

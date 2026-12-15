@@ -25,7 +25,7 @@ For more habits, such as one intention per message, see [Work effectively](/GraF
 
 | You want to | Say for example | Notes |
 |---|---|---|
-| Add layouts | "Add an A4 portrait layout", "Add a 1080 × 1920 px layout" | By [preset](/GraFx-Studio/guides/layouts/#reference-available-layout-preset-sizes) name, custom size (mm, inches or px), or name only. A new layout takes its parent's size, unit and intent. |
+| Add layouts | "Add an A4 portrait layout", "Add a 1080 × 1920 px layout" | By [preset](/GraFx-Studio/guides/layouts/#reference-available-layout-preset-sizes) name, custom size (mm, inches or px), or name only. A layout added by name only takes its parent's size, unit and intent. |
 | Rename, resize, change intent | "Make this layout 210 × 297 mm" | A resize changes only the side you name and moves no frames. If the design no longer fits, the agent offers to rework it. |
 | Hide a layout from end users | "Hide the *Master* layout in Run Mode" | |
 | Delete layouts | "Delete all child layouts" | The agent never deletes the root layout. |
@@ -115,7 +115,7 @@ See [Animation](/GraFx-Studio/concepts/animation/).
 | Themes | "Switch to the *Print* theme" | |
 | Media | "What logos are in the brand kit?" | Answers quote the [descriptions](/GraFx-Genie/design-agent/brand-kit-descriptions/). |
 | Use a color | "Make the headline red", "Use our Pantone 485 for the badge" | Words or an exact value get the matching kit color. For a Pantone or spot color the template lacks, the agent asks you to add it in GraFx Brand Kits. |
-| Colors | "Add a color *Primary* #F40009", "Delete the unused colors" | The agent asks first: *Add it here on the template* or *Skip, I'll do it in GraFx Brand Kits*. |
+| Colors | "Add a color *Primary* #F40009", "Delete the unused colors" | The agent asks first: *Add it here on the template* (or *Change it here…*, *Delete it here…*) or *Skip, I'll do it in GraFx Brand Kits*. |
 | Text styles | "Create a paragraph style *Price*, 36 pt bold" | The agent asks first, as for colors. |
 | Apply a Brand Kit | "Apply the *Spring* Brand Kit to this template" | One of your environment's kits. It replaces the template's kit, so the agent asks first when there is one. |
 

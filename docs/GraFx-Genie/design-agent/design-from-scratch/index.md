@@ -23,7 +23,7 @@ If you skip step 2, the agent proposes the environment's Brand Kit that fits you
 
 ## 1. Describe the page
 
-> Create a leaflet page, A4 portrait with 3 mm bleed, with five promo slots, a lifestyle image in the background, a headline at the top and a footer with the disclaimer. Users must be able to edit all elements.
+> Create a leaflet page for a barbecue promotion, A4 portrait with 3 mm bleed, with five promo slots, a lifestyle image in the background, a headline at the top and a footer with the disclaimer. Users must be able to edit all elements.
 
 The line under your message shows progress: the agent reads the kit, designs frame by frame, then checks and corrects the result.
 

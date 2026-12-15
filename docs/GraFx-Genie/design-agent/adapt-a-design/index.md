@@ -33,7 +33,7 @@ Adjust it in the chat: "the price is not editable here, it comes from the data s
 
 The agent creates:
 
-- an image variable, seeded with the current lifestyle photo;
+- an image variable, seeded with the current lifestyle photo when that photo is in the variable's connector;
 - two text variables, with the current copy as default and the styling kept;
 - a link from each variable to its frame;
 - [constraints](/GraFx-Studio/concepts/constraints/) on the disclaimer frame.
@@ -58,7 +58,7 @@ The agent rearranges those layouts only. Check them in the Layouts panel; ++ctrl
 
 > Add animations on the animated layouts.
 
-Set the Full HD layout's intent to *digital animated* first, or let the agent do it: it asks before it switches a layout to animated.
+Set the Full HD layout's intent to *digital animated* first, or let the agent do it: it asks before it switches a layout to animated. In a multi-page document, the agent switches no layout to animated: an animated layout shows only one page.
 
 The agent replaces any earlier animation on the layout. Backgrounds show from start to end; other frames enter one after another. Fine-tune in the [timeline](/GraFx-Studio/guides/animate-frame/) or in the chat: "make the headline fade in later and loop the whole thing".
 
@@ -76,7 +76,7 @@ Both are regular Actions in the Actions panel, also listed under the chat reply.
 
 > Link the lifestyle image to the *Campaigns/Approved* folder in our DAM.
 
-The agent points the image variable at the media connector you name, or your environment's default, and limits it to that folder. End users can then pick another approved image.
+The agent points the image variable at the media connector you name, or your environment's default, and, when the connector supports folders, limits it to that folder. End users can then pick another approved image.
 
 ## 7. Make it resize well (optional)
 

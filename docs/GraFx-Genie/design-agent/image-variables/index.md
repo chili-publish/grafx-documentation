@@ -21,7 +21,7 @@ The agent works in this order:
 1. **Variable**: an image variable for the frame.
 2. **Connector**: your environment's default media connector, or the one you name ("from our DAM"). If none matches, it asks which, with chips.
 3. **Folder**: the agent limits the picker to your folder through the connector's folder setting. Without that setting, it says the picker can't be limited.
-4. **Default image**: the one you named, or the frame's current image if it's in the variable's connector. Otherwise none, and the agent says so. The frame stays empty until an end user picks one.
+4. **Default image**: the one you named or the frame's current image, if that image is in the variable's connector. Otherwise none, and the agent says so. The frame stays empty until an end user picks one.
 5. **Link**: the agent links the variable to the frame. The frame keeps its size and position.
 
 The reply sums up the result in one sentence.
