@@ -13,6 +13,26 @@
 
     ---
 
+    **Dec 15, 2026**: GraFx Genie: Design Agent, out of Beta
+
+    ![GraFx Genie icon for the Design Agent out of Beta release note](/assets/icon-Grafx-Genie.svg){.rn_icon}
+
+    The Design Agent checks its own work, asks before changes that reach further than they look, and builds on your Brand Kit by default.
+
+    [:octicons-arrow-right-24: Full Release Note](/release-notes/2026/12/15/grafx-genie-design-agent-out-of-beta/)
+
+    ---
+
+    **Dec 11, 2026**: GraFx Publisher: Adobe® InDesign® plugin 8.1.0.0
+
+    ![GraFx Publisher icon for the Adobe InDesign plugin 8.1.0.0 release note](/assets/icon-GraFx-Publisher.svg){.rn_icon}
+
+    A security release of the Adobe® InDesign® plugin with updated third-party components, for Adobe® InDesign® 2026.
+
+    [:octicons-arrow-right-24: Full Release Note](/release-notes/2026/12/11/grafx-publisher-adobe-indesign-plugin-8100/)
+
+    ---
+
     **Dec 03, 2026**: GraFx Studio: Uploads in custom media connectors
 
     ![GraFx Studio icon for the uploads in custom media connectors release note](/assets/icon-GraFx-Studio.svg){.rn_icon}
@@ -50,26 +70,6 @@
     The Design Agent knows when you build a component, respects what a component can do, and protects the variables templates map to.
 
     [:octicons-arrow-right-24: Full Release Note](/release-notes/2026/10/29/grafx-genie-design-agent-in-the-component-workspace/)
-
-    ---
-
-    **Oct 26, 2026**: GraFx Experience 1.23: output settings for production, variable data output and branding without Assets
-
-    ![GraFx Experience icon for the GraFx Experience 1.23 release note](/assets/icon-GraFx-Experience.svg){.rn_icon}
-
-    Production outputs use a chosen PDF output setting, data-driven projects produce a ZIP with one file per record, and new tenants brand their portal with images uploaded to GraFx Media.
-
-    [:octicons-arrow-right-24: Full Release Note](/release-notes/2026/10/26/grafx-experience-123-output-settings-for-production-variable-data-output-and-branding-without-assets/)
-
-    ---
-
-    **Oct 22, 2026**: GraFx Genie: Design Agent (Beta)
-
-    ![GraFx Genie icon for the Design Agent Beta release note](/assets/icon-Grafx-Genie.svg){.rn_icon}
-
-    Chat with your Design System in the GraFx Studio workspace: the Design Agent explains, adapts and builds templates from your Brand Kit, guided by descriptions and custom skills, with an opt-out per environment.
-
-    [:octicons-arrow-right-24: Full Release Note](/release-notes/2026/10/22/grafx-genie-design-agent-beta/)
 
     ---
 
