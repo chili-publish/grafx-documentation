@@ -43,6 +43,16 @@
 
     ---
 
+    **Nov 25, 2026**: Environment API: Modify projects without opening the editor
+
+    ![CHILI GraFx icon for the Environment API project modification release note](/assets/icon-CHILI-GraFx.svg){.rn_icon}
+
+    Integrations can now set a project's variables, layout and page size on the server, and run its Actions, through public Environment API endpoints.
+
+    [:octicons-arrow-right-24: Full Release Note](/release-notes/2026/11/25/environment-api-modify-projects-without-opening-the-editor/)
+
+    ---
+
     **Nov 24, 2026**: GraFx Studio: Pen tool and components in the Brand Kit
 
     ![GraFx Studio icon for the Pen tool and Brand Kit components release note](/assets/icon-GraFx-Studio.svg){.rn_icon}
@@ -60,16 +70,6 @@
     Admins add and edit a template on one page, picked from the CHILI GraFx environment, and the next editing session, preview or output picks up Studio version and output setting changes without a manual refresh.
 
     [:octicons-arrow-right-24: Full Release Note](/release-notes/2026/11/18/grafx-experience-124-redesigned-template-page-and-live-settings-from-chili-grafx/)
-
-    ---
-
-    **Oct 29, 2026**: GraFx Genie: Design Agent in the component workspace
-
-    ![GraFx Genie icon for the Design Agent in the component workspace release note](/assets/icon-Grafx-Genie.svg){.rn_icon}
-
-    The Design Agent knows when you build a component, respects what a component can do, and protects the variables templates map to.
-
-    [:octicons-arrow-right-24: Full Release Note](/release-notes/2026/10/29/grafx-genie-design-agent-in-the-component-workspace/)
 
     ---
 

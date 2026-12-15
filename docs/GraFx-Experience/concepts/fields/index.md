@@ -4,7 +4,7 @@ Fields are reusable metadata elements that allow admins to enrich templates, pro
 
 A field is defined once and can then be assigned to templates, projects, production channels, or outputs. The same field can be used across multiple templates.
 
-Fields are managed in the **general settings** of GraFx Experience — not inside the CHILI GraFx extension. This separation allows fields to be used beyond GraFx content, for example in other editors and tools in the platform, making it possible to define permissions and metadata consistently across content types.
+Fields are managed in the **general settings** of GraFx Experience, not in the GraFx admin. This separation allows fields to be used beyond GraFx content, for example in other editors and tools in the platform, making it possible to define permissions and metadata consistently across content types.
 
 ## What fields are used for
 
@@ -18,7 +18,7 @@ User group fields define which groups of users can see and work with a specific 
 
 ## Field types
 
-More field types are being added over time. Currently supported:
+A field has one of these types:
 
 **Select**
 A list of predefined options. When assigned to a template, an admin picks one or more of those options as the field's value. Examples: Template Type (Employer Branding, Campaign, Social Media), Output Intent (Print, Digital), Region (Europe, North America).
@@ -27,6 +27,9 @@ Select fields can be used as filters on the campaigns page, and as display infor
 
 **User Group**
 Links a field to user groups defined in GraFx Experience. Used to control access — a template with a User Group field will only be visible to users who belong to one of the selected groups. When no User Group field is assigned to a template, the template is visible to all users.
+
+**Text**, **Textarea**, and **Checkbox**
+A value that admins type or tick, on one line, on several lines, or as on and off.
 
 ## Where fields are used
 
@@ -43,4 +46,8 @@ A field can be applied to one or more of the following:
 
 Fields are defined centrally and then assigned to individual templates. When a field is assigned to a template, an admin sets its value for that template. The same field (e.g. "Template Type") can have different values on different templates.
 
-See [Manage fields](../../guides/manage-fields/) for step-by-step instructions on creating and assigning fields.
+See [Manage fields](/GraFx-Experience/guides/manage-fields/) for step-by-step instructions on creating and assigning fields.
+
+## Fields and permission groups
+
+User group fields also drive field-based visibility in [permission groups](/GraFx-Experience/admin/permission-groups/#field-based-visibility). For example, a permission group can limit a user group to the templates and projects of one region. The same fields work for templates and projects, so access stays consistent across both.
