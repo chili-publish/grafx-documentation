@@ -119,7 +119,7 @@ See [Animation](/GraFx-Studio/concepts/animation/).
 | Text styles | "Create a paragraph style *Price*, 36 pt bold" | The agent asks first, as for colors. |
 | Apply a Brand Kit | "Apply the *Spring* Brand Kit to this template" | One of your environment's kits. It replaces the template's kit, so the agent asks first when there is one. |
 
-A color or style you change in the chat applies to this template only. To change it on every template, use [GraFx Brand Kits](/GraFx-Brand-Kits/). See [Brand Kit first](/GraFx-Genie/design-agent/how-it-works/#brand-kit-first).
+A color or style you change in the chat applies to this template only. To change it for every template on the kit, use [GraFx Brand Kits](/GraFx-Brand-Kits/): templates pick it up at their next [sync](/GraFx-Studio/guides/brandkits/#keep-a-brand-kit-in-sync). See [Brand Kit first](/GraFx-Genie/design-agent/how-it-works/#brand-kit-first).
 
 ## Components
 

@@ -78,7 +78,7 @@ The Brand Kit is the agent's source of truth for how things look:
 Colors and text styles belong in GraFx Brand Kits. Before it creates, changes or deletes one on the template, the agent asks you to choose:
 
 - *Add it here on the template*, or *Change it here…* or *Delete it here…*: the agent makes a one-off change on this template.
-- *Skip, I'll do it in GraFx Brand Kits*: nothing changes. Only a change in [GraFx Brand Kits](/GraFx-Brand-Kits/) reaches every template on the kit.
+- *Skip, I'll do it in GraFx Brand Kits*: nothing changes here. A change in [GraFx Brand Kits](/GraFx-Brand-Kits/) reaches the templates on the kit at their next [sync](/GraFx-Studio/guides/brandkits/#keep-a-brand-kit-in-sync). A sync does not remove an element you deleted in the kit.
 
 On a template without a Brand Kit, the agent first proposes a kit from your environment, and applies it when you agree.
 
