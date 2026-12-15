@@ -13,7 +13,7 @@ Output generated in a sandbox environment has a watermark and does not count as 
 ### What you can use it for
 
 - **Explore connectors.** Set up and try [media and data connectors](/GraFx-Studio/concepts/connectors/), or build and debug your own, without affecting production.
-- **Try extensions and integrations.** Connect extensions such as the [CHILI GraFx extension](/GraFx-Experience/concepts/chili-grafx-extension/), or integrations that call the API, and see how they work end-to-end.
+- **Try extensions and integrations.** Connect [GraFx Experience](/GraFx-Experience/concepts/chili-grafx/), extensions such as [Plainly](/GraFx-Experience/extensions/plainly/), or integrations that call the API, and see how they work end-to-end.
 - **Try new versions.** Check new features and your existing setup on a newer GraFx Studio version before you move production to it. See [Testing](#testing).
 
 ### Templates
