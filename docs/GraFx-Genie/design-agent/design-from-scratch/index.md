@@ -1,6 +1,6 @@
 # Guide: design from scratch with the Design Agent
 
-With a well-described Brand Kit, the [Design Agent](/GraFx-Genie/design-agent/) can design a page from a sentence. This guide builds a leaflet page for a meat-section promotion, adds a web banner, and prepares both for weekly production.
+With a well-described Brand Kit, the [Design Agent](/GraFx-Genie/design-agent/) can design a page from a sentence. The example: a leaflet page for a barbecue promotion and a web banner, both ready for weekly production.
 
 ## Before you start
 

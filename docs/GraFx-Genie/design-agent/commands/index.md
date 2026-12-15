@@ -1,6 +1,6 @@
 # What you can ask the Design Agent
 
-The [Design Agent](/GraFx-Genie/design-agent/) understands plain language, with no command syntax to learn. Below are example requests per area of GraFx Studio. For what it supports, see [Capabilities](/GraFx-Genie/design-agent/capabilities/).
+Ask the [Design Agent](/GraFx-Genie/design-agent/) in plain language; there is no command syntax. For what it supports, see [Capabilities](/GraFx-Genie/design-agent/capabilities/).
 
 Two habits help every request:
 

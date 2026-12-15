@@ -1,6 +1,6 @@
 # Work effectively with the Design Agent
 
-The [Design Agent](/GraFx-Genie/design-agent/) understands plain language, so there is no syntax to learn. These habits get good results. New to the agent? Start with the [tutorial](/GraFx-Genie/design-agent/tutorial/).
+New to the [Design Agent](/GraFx-Genie/design-agent/)? Start with the [tutorial](/GraFx-Genie/design-agent/tutorial/).
 
 ## Ask before you instruct
 

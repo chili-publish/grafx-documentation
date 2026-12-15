@@ -1,6 +1,6 @@
 # Tutorial: your first template with the Design Agent
 
-In this tutorial you turn a static A4 promotion for a weekend brunch into a template, using only the chat of the [Design Agent](/GraFx-Genie/design-agent/). By the end, end users can:
+Turn a static A4 promotion for a weekend brunch into a template, using only the chat of the [Design Agent](/GraFx-Genie/design-agent/). End users can then:
 
 - change the headline, the price and the photo;
 - switch a discount badge on and off;

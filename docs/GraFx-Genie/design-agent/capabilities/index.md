@@ -1,7 +1,5 @@
 # Capabilities
 
-This page lists what the [Design Agent](/GraFx-Genie/design-agent/) can do, per area of GraFx Studio. This is an overview, not a complete reference. For example requests, see [What you can ask](/GraFx-Genie/design-agent/commands/).
-
 - **Supported**: the agent can read and change it. The note says how, where that matters.
 - **Not supported**: the agent can't do it, for the reason in the note. Ask for it and the agent says so; make the change by hand in GraFx Studio.
 
@@ -184,3 +182,7 @@ The Design Agent works on the open template. By design, it doesn't handle:
 - **Template management**: projects, collections and tags. The agent finds other templates by name only to read or copy from them.
 - **Brand Kit and media assets**: changes to the assets in GraFx Brand Kits or GraFx Media. For kit-wide changes, the agent points you to GraFx Brand Kits.
 - **Requests unrelated to templates**.
+
+## Related
+
+- [What you can ask](/GraFx-Genie/design-agent/commands/): example requests per area.

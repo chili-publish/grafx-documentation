@@ -1,6 +1,6 @@
 # How the Design Agent works
 
-The [Design Agent](/GraFx-Genie/design-agent/) works on your template the way you would. This page shows what happens in a turn, and when to step in.
+The [Design Agent](/GraFx-Genie/design-agent/) works on your template the way you would.
 
 ## One turn, step by step
 

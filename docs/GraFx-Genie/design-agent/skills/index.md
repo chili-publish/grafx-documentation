@@ -2,7 +2,7 @@
 
 The [Design Agent](/GraFx-Genie/design-agent/) knows GraFx Studio, but not your way of working. **Custom skills** teach it: that your campaigns ship in six formats, that print layouts need a QR code bottom-right, or which digital asset management (DAM) folder holds approved images.
 
-For what a skill is and when to use one, see [Skills](/CHILI-GraFx/concepts/skills/). This page covers how the Design Agent uses skills and how to write them.
+For what a skill is and when to use one, see [Skills](/CHILI-GraFx/concepts/skills/).
 
 ## Where skills live
 
