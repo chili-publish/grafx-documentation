@@ -32,30 +32,30 @@ If you prefer your own naming or grouping, say so now, or capture it once in a [
 
 > Add layouts for A4 and A3 portrait posters, and a Full HD landscape layout for the digital displays.
 
-Layouts are added by [preset](/GraFx-Studio/guides/layouts/#reference-available-layout-preset-sizes) name or size, as children of the root layout, inheriting its frames. A landscape display rarely wants a portrait arrangement, so:
+Layouts are added by [preset](/GraFx-Studio/guides/layouts/#reference-available-layout-preset-sizes) name or size. With the root layout selected, they become its children and inherit its frames. The agent then looks at the smallest new layout and the one with the most different shape, and offers to rework one that breaks. A landscape display rarely wants a portrait arrangement, so:
 
 > On the landscape layouts, put the image on the left and all other elements on the right.
 
-The agent rearranges the frames on those layouts only. Select a layout in the Layouts panel to look at the result; ++ctrl+z++ reverts the whole turn if you want to describe it differently.
+The agent rearranges the frames on those layouts only. Select a layout in the Layouts panel to look at the result; ++ctrl+z++ reverts the change if you want to describe it differently.
 
 ## 4. Animate the digital layouts
 
 > Add animations on the animated layouts.
 
-Set the intent of the Full HD layout to *digital animated* first (or ask the agent to). The agent resets any existing schedule, sets a duration and animates the frames, showing the stages as it goes. Fine-tune in the [timeline](/GraFx-Studio/guides/animate-frame/) or in the chat: "make the headline fade in later and loop the whole thing".
+Set the intent of the Full HD layout to *digital animated* first, or let the agent do it: it asks before it switches a layout's intent. The agent replaces any earlier animation on the layout: backgrounds show from start to end, and the other frames enter one after another. Fine-tune in the [timeline](/GraFx-Studio/guides/animate-frame/) or in the chat: "make the headline fade in later and loop the whole thing".
 
 ## 5. Add a choice and a toggle
 
 > Add a dropdown so users can pick a badge: 25% off, 50% off, BOGO, BOGO 50.
 > Add a toggle so users can show or hide the badge.
 
-The first request creates a list variable and the logic to swap the badge artwork or copy; the second adds a boolean variable and an Action that shows or hides the badge frame. Both are regular Actions you can open in the Actions panel.
+The first request creates a list variable and the logic to swap the badge artwork or copy; the second adds a boolean variable and an Action that shows or hides the badge frame. Both are regular Actions you can open in the Actions panel, and the chat lists them under the reply.
 
 ## 6. Connect imagery to the DAM
 
 > Link the lifestyle image to the *Campaigns/Approved* folder in our DAM.
 
-If a media connector is deployed in the environment, the agent points the image variable at that connector and folder; otherwise GraFx Media is used. End users can now pick another approved lifestyle image.
+The agent points the image variable at the media connector you name, or at your environment's default media connector, and limits it to that folder. End users can now pick another approved lifestyle image.
 
 ## 7. Make it resize well (optional)
 
@@ -65,7 +65,7 @@ and, for a layout that must survive different proportions:
 
 > Make this layout responsive.
 
-The agent sets [anchors](/GraFx-Studio/concepts/anchoring/), auto-grow and copyfitting, tests a few sizes, and restores the original size.
+The agent sets [anchors](/GraFx-Studio/concepts/anchoring/), auto-grow and copyfitting, then tries the layout at a few other sizes on temporary layouts and removes them again. The layout itself keeps its size.
 
 ## 8. Test, then publish
 

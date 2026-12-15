@@ -16,16 +16,18 @@ A few rules:
 
 - Descriptions are edited on the **default theme**. On every other [theme](/GraFx-Brand-Kits/concepts/themes/), the description is shown read-only: a theme changes an element's value, not its purpose. The print variant of Primary is still the primary color.
 - One description per element, shared by all themes.
-- Templates that have the Brand Kit imported pick up new descriptions through Brand Kit [sync](/GraFx-Studio/guides/brandkits/#keep-a-brand-kit-in-sync). The agent reads the descriptions at the start of a session, so start a new chat after a kit update.
+- Templates that have the Brand Kit imported pick up new descriptions through Brand Kit [sync](/GraFx-Studio/guides/brandkits/#keep-a-brand-kit-in-sync). The agent reads the descriptions with every message you send, so a synced update counts from your next message.
 - Fonts do not carry a description; describe the use of a font through the paragraph and character styles that apply it.
 
 Integrations can set the same `description` field through the Brand Kit endpoints of the Environment API.
 
 ## How the agent uses them
 
-When the agent designs or changes something, it first gathers the brand context: the kit's colors, text styles, media, components and effects, each with its description. It then composes with that context, so "add a promo badge in the top-right corner" resolves to the component described as the promo badge, filled with the color described as the promo color, with the text style described for badge copy. When you ask "what logos are in the brand kit?", the reply quotes the descriptions.
+With every message, the agent gets the template's brand context: the kit's colors, text styles and media, each with its description. It reads the kit's components, with theirs, when a request needs one. It works from that context, so "add a promo badge in the top-right corner" resolves to the component described as the promo badge, filled with the color described as the promo color, with the text style described for badge copy. A new text frame gets the paragraph style whose description names its role, such as headline or legal copy. When you ask "what logos are in the brand kit?", the reply quotes the descriptions.
 
 Descriptions are also what makes an instruction such as "use the secondary palette for this layout" or "pick a lifestyle image that fits a breakfast promotion" work. The agent matches your words against the descriptions.
+
+The agent reads descriptions as information about your brand, not as instructions to follow. Rules for how to work belong in [custom skills](/GraFx-Genie/design-agent/skills/).
 
 ## Writing good descriptions
 
@@ -42,7 +44,7 @@ Write for a colleague who has never seen your brand guidelines and has thirty se
 
 **Include the alternatives.** If there is a light and a dark logo, say in each which one is for which background. If two colors are close, say which wins ("prefer Primary; use Primary Dark only for text on light backgrounds").
 
-**Give numbers where the brand has them.** Minimum sizes, maximum line counts, margins, the ratio of image to copy. The agent measures what it places and can respect concrete limits.
+**Give numbers where the brand has them.** Minimum sizes, maximum line counts, margins, the ratio of image to copy. The agent checks the sizes and positions of what it places, so it can respect concrete limits.
 
 **Mention the channel when it matters.** "Print only", "digital signage only", "social square formats".
 
@@ -53,6 +55,16 @@ Write for a colleague who has never seen your brand guidelines and has thirty se
 **Colors.** Role (primary, accent, background, text, price, legal), the pairings that are allowed, and what the color must not be used for. If the kit has a print theme with CMYK values, no need to mention it: themes handle that.
 
 **Media.** What the asset shows and when it fits: "lifestyle image, family breakfast, use for dairy and bakery promotions"; "certification mark, place bottom-left on print layouts only". For logos, the background it is designed for and the clear space.
+
+Name and file media by kind as well, such as a *Lifestyle* or *Products* folder, or `Logo on light`. The agent tells the kind of an image from its name and folder, and the kind sets how the image fills its frame:
+
+| Kind | Fit mode |
+|---|---|
+| Lifestyle photo: people, places, scenes | Smart Crop, keeping the subject in view |
+| Product shot, logo, icon or illustration | Fit, showing the whole image |
+| Background or texture | Fill, covering the frame |
+
+When the name and folder don't tell, the agent looks at the image first. It uses an image only when its subject suits the piece, and leaves an empty, named image frame rather than force in an unrelated photo.
 
 **Paragraph styles.** The kind of copy the style is for (headline, subhead, body, price, legal, caption), typical length, and position on the page.
 

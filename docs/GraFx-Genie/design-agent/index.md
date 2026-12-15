@@ -4,9 +4,7 @@
   Design Agent has its own sub-section; this page is the concept + entry point.
 -->
 
-# Design Agent (Beta)
-
-The GraFx Genie Design Agent is available in [Beta](/release-notes/feature-maturity/#maturity-how-finished-it-is).
+# Design Agent
 
 ## What it is
 
@@ -16,7 +14,7 @@ Think of it as a design colleague who knows GraFx Studio inside out, works from 
 
 Three things to know before you start:
 
-- **If you can do it in the interface, you can ask for it.** The agent's reach is the GraFx Studio workspace itself: layouts, pages, frames, text, variables, Actions, animation, Brand Kit, media, components, data sources, barcodes. During the Beta, not every feature is supported yet; the agent tells you when something is out of reach. See [Beta status](/GraFx-Genie/design-agent/beta-status/) for what is supported today.
+- **If you can do it in the interface, you can ask for it.** The agent's reach is the GraFx Studio workspace itself: layouts, pages, frames, text, variables, Actions, animation, Brand Kit, media, components, data sources, barcodes. A few settings are out of its reach, such as private data and images from a web address; the agent tells you when you ask for one. See [what the Design Agent supports](/GraFx-Genie/design-agent/beta-status/).
 - **It only does what you ask.** The agent does not tidy up, optimize or add things on its own initiative. Ask for a plan if you want suggestions; ask for a change if you want a change.
 - **It works as is, and works better with context.** On any template the agent can explain, change and build. The more it knows about your brand and your way of working, from [Brand Kit descriptions](/GraFx-Genie/design-agent/brand-kit-descriptions/), [variable descriptions](/GraFx-Studio/guides/template-variables/define/#description) and [custom skills](/GraFx-Genie/design-agent/skills/), the closer its first result is to what you meant.
 
@@ -33,19 +31,19 @@ Building a Design System in GraFx Studio is largely structural work. The creativ
 
 The Design Agent does that work from a conversation. Big picture, it can:
 
-- **Explain and troubleshoot.** Ask "what does this do?" about a template, an Action or a variable, why a frame is hidden, or how a Studio feature works. The agent reads the live document and, when it needs product knowledge, searches the GraFx documentation and links to the page it used.
+- **Explain and troubleshoot.** Ask "what does this do?" about a template, an Action or a variable, why a frame is hidden, or how a Studio feature works. "Explain this template" walks through its variables and where each is used, its layouts and its Actions. The agent reads the live document and, when it needs product knowledge, searches the GraFx documentation and links to the page it used.
 - **Turn a design into a template.** Make frames editable as variables, lock what must not change, add toggles and conditions through Actions, link image frames to GraFx Media or a connected DAM, set up a data source for batch output.
 - **Adapt a design to other formats.** Add layouts by name, canvas preset or custom size, rework the arrangement for a different proportion, make frames pin, stretch, grow or copyfit per layout, add animation to animated layouts.
-- **Generate a design from scratch.** Starting from a Brand Kit, describe a page and the agent composes it: colors, text styles, media and components from the kit, placed on a layout of the size you asked for.
+- **Generate a design from scratch.** Describe a page and the agent designs it with the template's Brand Kit: its text styles, colors, media and logo, on a layout preset or at a size that suits the piece. On a template without a Brand Kit, it first proposes the kit from your environment that fits.
 - **Follow your organization's rules.** Brand Kit element descriptions tell the agent when to use which color, image, style or component. Custom skills add your own guidelines and design-system guidance at environment level.
-- **Warn you about dependencies.** Before it deletes something, the agent checks what refers to it, so "delete the old badge" warns you about the Action that uses it.
+- **Warn you about dependencies.** Before it deletes something, the agent checks what refers to it, so "delete the old badge" warns you about the Action that uses it. A rename updates the Actions that use the old name.
 
 ## Three ways to start
 
 How much the agent can do unattended depends on what you give it:
 
 1. **From scratch.** Open any template, or a blank one, and talk. The agent explains, changes and builds from the names and properties it finds in the document. Good for exploring, troubleshooting and quick edits.
-2. **From a Brand Kit.** Import a Brand Kit with [descriptions](/GraFx-Genie/design-agent/brand-kit-descriptions/) on its colors, media, text styles and components. The agent now designs with your palette and picks the right element for the purpose: generating and adapting designs becomes on-brand by default.
+2. **From a Brand Kit.** Import a Brand Kit with [descriptions](/GraFx-Genie/design-agent/brand-kit-descriptions/) on its colors, media, text styles and components, or ask the agent to apply one of your environment's kits. The agent now designs with your palette and picks the right element for the purpose: generating and adapting designs becomes on-brand by default.
 3. **From a Brand Kit and custom skills.** Add [custom skills](/GraFx-Genie/design-agent/skills/) that describe your campaign formats, naming, image sources and rules. A request like "prepare this for the Spring campaign" now produces the same structure every time, the way your team would build it.
 
 Most teams start at 1 to learn what the agent does, and move to 3 for the work they repeat.
@@ -77,37 +75,46 @@ Closing the chat does not end the conversation: reopen it and the thread is stil
 
 ### Send a message
 
-Type what you want and press ++enter++. ++shift+enter++ inserts a line break. While the agent is working, the thread shows *GraFx Genie is thinking* and the send button makes way for a **Stop** button; the reply streams in as it is written.
+Type what you want and press ++enter++. ++shift+enter++ inserts a line break. While the agent is working, the send button makes way for a **Stop** button, and a line under your message says what the agent is doing: *GraFx Genie is thinking* at first, then each step, such as *Searching the documentation* or *Adding the Valid until date*. A timer next to it counts from when you sent the message.
 
 ![A sent request in the chat, with "GraFx Genie is thinking" below it and the Stop button next to the text box](chat-working.png){.screenshot-full}
 
-A message you send is a **turn**. A turn can involve several steps: the agent may read the document, measure a frame, apply a change, check the result and correct it before replying. For longer operations such as animating a layout, generating a design or writing an Action, the chat shows the stages of that work as they complete, so you know what is happening.
+A message you send is a **turn**. A turn can involve several steps: the agent reads the template, makes the change, checks the result against your request, and corrects what is missing or wrong before it replies. For a design or a moved frame, it also looks at a picture of the layout. The line under your message follows each step.
 
 The ++up++ and ++down++ arrow keys walk through the prompts you sent earlier in the session, like a terminal: handy to repeat a command on another layout.
 
 ### The agent asks before guessing
 
-When a request is ambiguous, the agent pauses and asks, often with choice chips you can click: which of two layouts with similar names, whether hiding a frame should reflow the rest of the layout, whether to reuse an existing variable group or create a new one, which data connector to use. Answer in the chat and the turn continues.
+When a request leaves open a choice that changes the result, the agent asks, often with choice chips you can click: which of two frames or layouts you mean, whether new layouts should be child layouts of the selected one, whether hiding a large frame should rework the layout or keep the gap, which page you mean in a multi-page document. Click a chip or type your answer.
+
+A question ends the turn. The agent first does every part of your request that does not depend on the answer, and your answer starts a new turn.
 
 ![The agent asking "should the lifestyle image be a static asset or variable-driven?", with two chips: Static image and Variable image](chat-question.png){.screenshot-full}
 
-When the turn is done, the reply summarizes what was created or changed, naming the frames and variables involved, and the result is on the canvas.
+When the turn is done, the reply summarizes what was created or changed, naming the frames and variables involved, and the result is on the canvas. When the turn added, changed or deleted Actions, the chat lists them under the reply: Actions run for end users, so none changes without you seeing it.
 
 ![The reply after choosing Variable image: the agent created the Lifestyle image variable, bound it to the Lifestyle photo frame, and the two new frames show on the A4 page](chat-reply.png){.screenshot}
 
-Before destructive operations, such as deleting all child layouts or deleting a variable that an Action refers to, the agent reports what is affected and asks for confirmation first.
+Before a change that can break something, the agent asks first and names what is affected:
+
+- renaming something that Actions, display names or data source columns use;
+- deleting something an Action refers to, or every frame or variable of the template;
+- resizing a layout of a multi-page document, which resizes every page;
+- creating, changing or deleting a template color or text style. [GraFx Brand Kits](/GraFx-Brand-Kits/) manages those for every template on the kit, so the agent offers to make a one-off change here, or to leave it for you to do in GraFx Brand Kits.
 
 ### Stop and undo
 
 A **Stop** control is shown while a turn is running. One click ends the turn and puts your request back in the text box, so you can adjust and resend it. What already landed on the canvas stays; use undo for that.
 
-Every turn is a **single undo step**. Whatever the agent changed in one turn, from one frame to a complete generated design, ++ctrl+z++ (++cmd+z++ on macOS) reverts it in one go. This also holds for a stopped turn.
+Each change the agent makes is a **single undo step**, from one frame to a complete generated design: ++ctrl+z++ (++cmd+z++ on macOS) reverts it in one go.
+
+Most requests are one change. When the agent needed more than one, for example a design and then a correction after checking it, each takes its own undo. This also holds for a stopped turn.
 
 If the connection to GraFx Genie goes silent, the chat retries once and then ends the turn with an error. Changes made before that stay on the canvas; undo reverts them. If a turn needs more steps than one turn allows, the chat shows a warning with a **Continue** option.
 
 ### Answers grounded in the documentation
 
-When you ask how something works ("how do image variables work?", "what is the difference between layouts and pages?", "walk me through anchoring"), the agent searches the GraFx documentation (the CHILI GraFx, GraFx Studio, GraFx Brand Kits, GraFx Fonts, GraFx Media and GraFx Genie sections) before answering. The chat shows *Searching the documentation* and then *Writing the reply*. The reply links to the page it used, opening in a new tab, and says so when the documentation did not cover the question. A how-to question does not change the canvas; a request phrased as a question ("how do I get this red?") is treated as a request to make the change.
+When you ask how something works ("how do image variables work?", "what is the difference between layouts and pages?", "walk me through anchoring"), the agent searches the GraFx documentation (the CHILI GraFx, GraFx Studio, GraFx Brand Kits, GraFx Fonts, GraFx Media and GraFx Genie sections) before answering, and the line under your message says *Searching the documentation*. The reply links to the page it used, opening in a new tab, and says so when the documentation did not cover the question. A how-to question does not change the canvas; a request phrased as a question ("how do I get this red?") is treated as a request to make the change. When the agent cannot tell which you want, it asks: *Just explain* or *Do it for me*.
 
 ![The agent's answer to "How does copyfitting work?", ending with a link to the copyfitting documentation](chat-docs-answer.png){.screenshot}
 
@@ -119,10 +126,10 @@ It also does not publish, approve or distribute anything, it does not alter the 
 
 ### Known limitations
 
-!!! warning "Known limitations in this beta"
+!!! warning "Known limitations"
     - Running the same prompt twice can give different results. Check the outcome on the canvas; the template is fully editable.
-    - After a series of changes, the agent's picture of the template can lag behind the document. If an answer looks wrong, ask it to look again ("list the variables") or clear the chat history.
-    - Not every GraFx Studio feature is available to the agent yet; support is added throughout the Beta. When you ask for something outside its range, the agent tells you, and you can make that change by hand. See [Beta status](/GraFx-Genie/design-agent/beta-status/).
+    - The agent places images from the Brand Kit or a media connector only, not from a web address. Add the image to GraFx Media or your DAM first.
+    - Some GraFx Studio settings are out of the agent's reach, such as private data and a manual image crop. When you ask for one, the agent tells you, and you make that change by hand. See [what the Design Agent supports](/GraFx-Genie/design-agent/beta-status/).
 
 ## Where to find it
 
@@ -130,5 +137,5 @@ The Design Agent is part of **GraFx Studio**, in the template workspace. Availab
 
 - [GraFx Studio](/GraFx-Studio/): the Smart Template editor the agent works in.
 - [GraFx Brand Kits](/GraFx-Brand-Kits/): the source of truth the agent designs from.
-- [GraFx Genie for Actions](/GraFx-Genie/concepts/actions/): the Action-writing capability the Design Agent relies on when it adds logic.
+- [GraFx Genie for Actions](/GraFx-Genie/concepts/actions/): GraFx Genie in the Actions editor, which writes the script of one Action from your description.
 - [Use of AI in CHILI GraFx](/CHILI-GraFx/trust/AI/): how AI is governed on the platform.

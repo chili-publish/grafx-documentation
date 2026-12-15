@@ -33,7 +33,7 @@ The agent reads the live document, so this works on templates you did not build 
 
 > Rename the *Text 3* frame to *Subhead*.
 
-Watch the Layers panel update, then undo it with ++ctrl+z++ (++cmd+z++ on macOS) and watch it revert. Every turn is one undo step, however big. Redo it, or ask again.
+Watch the Layers panel update, then undo it with ++ctrl+z++ (++cmd+z++ on macOS) and watch it revert. Each change the agent makes is one undo step, however big. Redo it, or ask again.
 
 **Habit:** try things. Undo is always one keystroke away, and a stopped or undone turn costs nothing.
 
@@ -71,7 +71,7 @@ Select the new layout in the Layouts panel and look at it. Then:
 
 > On *Social square*, move the image to the top half and the copy to the bottom half.
 
-Two turns, two undo steps, two chances to look. A single "add a social layout and rearrange it and animate it and make everything editable" works too, but when the result is half right you can only undo all of it.
+Two turns, two chances to look. A single "add a social layout and rearrange it and animate it and make everything editable" works too, but when the result is half right, it is harder to see which part went wrong and to undo only that part.
 
 **Habit:** one intention per message for anything you want to inspect; chain steps only when you are confident.
 
@@ -81,7 +81,7 @@ Ask for something long:
 
 > Make this layout responsive.
 
-The chat shows the stages: snapshot, anchors, test resizes, corrections. Click **Stop** halfway. The step in progress finishes, nothing more starts, and your request is back in the text box. What landed stays; undo removes it if you want. Press ++up++ to recall the prompt, edit it, send it again.
+The line under your message shows each step as the agent works: anchoring the frames, then trying the layout at other sizes. Click **Stop** halfway. The step in progress finishes, nothing more starts, and your request is back in the text box. What landed stays; undo removes it if you want. Press ++up++ to recall the prompt, edit it, send it again.
 
 **Habit:** stop when you see it going the wrong way. It is never an error.
 
@@ -105,4 +105,4 @@ A recap you can paste into a handover note or a ticket.
 
 - Give the agent context once, so every session starts further ahead: [Brand Kit descriptions](/GraFx-Genie/design-agent/brand-kit-descriptions/) and [custom skills](/GraFx-Genie/design-agent/skills/).
 - Keep [What you can ask](/GraFx-Genie/design-agent/commands/) open the first few times; it lists what the agent understands, by area.
-- Keep an eye on the [release notes](/release-notes/); the Beta changes often.
+- Keep an eye on the [release notes](/release-notes/) for changes to the Design Agent.

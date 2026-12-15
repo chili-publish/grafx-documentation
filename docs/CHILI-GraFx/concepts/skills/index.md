@@ -2,7 +2,7 @@
 
 A **skill** is a reusable, plain-language instruction that tells GraFx Genie *how* to carry out a kind of task in your environment. Where a Brand Kit tells GraFx Genie what your brand looks like, a skill tells it how your organization works: which layouts a campaign needs, where approved imagery lives, how variables are named, what must never be editable.
 
-Skills are defined **per environment**, in **Environment settings › Skills**, and read by GraFx Genie at the start of every session. Each skill has a name, a description that says when it applies, and Markdown instructions that say what to do. GraFx Genie reads the names and descriptions on every prompt, loads the skills that match the request, and follows their instructions. An environment can hold up to 10 skills.
+Skills are defined **per environment**, in **Environment settings › Skills**. Each skill has a name, a description that says when it applies, and Markdown instructions that say what to do. GraFx Genie gets the enabled skills with every message, applies the ones whose description fits the request, and follows their instructions. An environment can hold up to 10 skills.
 
 Today, skills are used by the [GraFx Genie Design Agent](/GraFx-Genie/design-agent/) in GraFx Studio.
 

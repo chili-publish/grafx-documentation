@@ -2,7 +2,16 @@
 
 ## Availability
 
-The [Design Agent](/GraFx-Genie/design-agent/) is available in [Beta](/release-notes/feature-maturity/#maturity-how-finished-it-is) in the GraFx Studio template workspace, to users with a Template Designer seat. It carries a **Beta** label in the interface. For which features the agent supports during the Beta, see [Beta status](/GraFx-Genie/design-agent/beta-status/). The Design Agent is part of the product, not a [GraFx Labs](/CHILI-GraFx/concepts/grafx-labs/) experiment.
+The [Design Agent](/GraFx-Genie/design-agent/) is available in the GraFx Studio template and component workspace, to users with a Template Designer seat. For which features the agent supports, see [what the Design Agent supports](/GraFx-Genie/design-agent/beta-status/). The Design Agent is part of the product, not a [GraFx Labs](/CHILI-GraFx/concepts/grafx-labs/) experiment.
+
+## Requirements
+
+The Design Agent needs GraFx Studio version 1.48 or later. An environment set to **Latest** has it; an environment pinned to an older version does not. See [Manage environment version](/CHILI-GraFx/guides/manage-environment-version/). When the chat can't work with the template, it says why:
+
+| Message | What to do |
+|---|---|
+| *GraFx Genie only works with a workspace version of 1.48 or above.* | The environment is pinned to an older GraFx Studio version. Ask an Environment Admin to move it to 1.48 or later, or to **Latest**. |
+| *GraFx Genie can't load Studio's API right now, try again in a minute.* | Wait a minute and send your message again. |
 
 ## Opt out per environment
 
@@ -26,4 +35,4 @@ Only Subscription Admins and Environment Admins can change the opt-out, see [rol
 
 ## Usage
 
-AI calls count against the fair-use allowance of your subscription tier. During the Beta this is a soft, monitored limit; it is not enforced and there is no usage report in the Platform UI. Your Account Manager can tell you where you stand.
+AI calls count against the fair-use allowance of your subscription tier. There is no usage report in the Platform UI; your Account Manager can tell you where you stand.

@@ -2,7 +2,7 @@
 
 The [Design Agent](/GraFx-Genie/design-agent/) knows GraFx Studio. It does not know that your campaigns always ship in six formats, that every print layout needs a QR code bottom-right, that image variables must point at the `Campaigns/Approved` folder of your DAM, or that the words "Transition zone" mean something specific in your stores. **Custom skills** are how you teach it.
 
-A skill is a reusable instruction, written in plain language, about *how* the agent should carry out a kind of task in your environment. The agent reads the skills of the environment at the start of every session, picks the ones that match what you ask, and follows them. Think of a skill as a page of your design-system handbook, written for the agent.
+A skill is a reusable instruction, written in plain language, about *how* the agent should carry out a kind of task in your environment. The agent gets the enabled skills of the environment with every message you send, applies the ones that fit what you ask, and checks its result against them. Think of a skill as a page of your design-system handbook, written for the agent.
 
 ## What a skill is good for
 
@@ -26,7 +26,9 @@ Skills complement [Brand Kit descriptions](/GraFx-Genie/design-agent/brand-kit-d
 
 Skills are a platform concept, see [Skills](/CHILI-GraFx/concepts/skills/). Subscription Admins and Environment Admins manage them per environment in **Environment settings › Skills**: see [Manage skills](/CHILI-GraFx/guides/manage-skills/) for creating, editing, enabling, importing, exporting and deleting skills, and for the field limits. Every environment can hold up to **10** skills.
 
-Each skill has a **name**, a **description** and **instructions**. The agent reads the names and descriptions of all enabled skills on every prompt to decide which ones to load, then follows the instructions of the skills it loaded. The description is the trigger: the more specific it is, the more reliably the skill is picked up.
+Each skill has a **name**, a **description** and **instructions**. With every message, the agent gets all enabled skills, each with its description as *when to apply it*. It applies every skill whose description fits the request, several at once when they do, and follows their instructions. The description is the trigger: the more specific it is, the more reliably the skill is applied.
+
+The instructions of all enabled skills together can run to 40,000 characters. Past that total, a skill reaches the agent with its name and description only, without its instructions. Disable the skills you don't use rather than keeping them all on.
 
 The agent reads the skills when a template is opened. Reopen the template to pick up a new or changed skill.
 
@@ -45,7 +47,7 @@ When you create a skill in environment settings, you can describe what it should
 
 ## Best practices for custom skills
 
-The agent decides which skills to load from their **name and description**, then follows the **instructions**. A skill with a vague description is never picked up; one with vague instructions is picked up and ignored.
+The agent decides which skills apply from their **name and description**, then follows the **instructions**. A skill with a vague description is applied when it should not be, or not when it should; one with vague instructions is applied, but loosely.
 
 **Name and description: say when.** Not "Layouts" but "Campaign layout set — use when asked to add layouts for a seasonal or promo campaign". List the phrasings people use: "add the campaign formats", "make all the sizes", "prepare for the November campaign".
 
@@ -59,9 +61,11 @@ The agent decides which skills to load from their **name and description**, then
 
 **One topic per skill.** A skill for the campaign layout set, one for image selection, one for naming. Smaller skills trigger more reliably and are easier to maintain than one large handbook. With a cap of 10, group related rules by topic rather than by campaign.
 
-**Expect style skills to be applied on request.** A skill about tone of voice or general style is picked up when a request matches it. Mention the style in the chat ("write the placeholder copy, use our tone of voice") if you want to be sure.
+**Say in the description when a style skill applies.** A skill about tone of voice is applied to the requests its description names. "Apply whenever you write or change copy" covers every request that writes text; "tone of voice" alone leaves the agent to guess.
 
-**Where a skill overlaps with the agent's built-in way of working, the built-in behavior generally wins.** Skills are for adding your rules, not for overriding how GraFx Studio features work.
+**Scope a skill to what it governs.** A skill applies only to what it says it is for, so a skill for one brand's designs is left out on a template of another brand. Say so in the description ("for templates of the *FreshMart* brand").
+
+**A skill shapes how the agent works, not what it does.** It decides which styles, colors, folders or checks the agent uses for what you asked. A skill never adds web addresses, connectors, data mappings, Actions or data flows you did not ask for in the chat, and never makes the agent remove something you did not ask to remove. Where a skill tells the agent to ask you something, the agent first does the work it can, then asks. Skills are for adding your rules, not for overriding how GraFx Studio features work.
 
 **Test in the chat.** After saving, ask the agent for the task the skill covers and check the canvas. If it did not pick the skill up, sharpen the description. If it picked it up and got a step wrong, sharpen that step.
 

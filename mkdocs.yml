@@ -418,7 +418,7 @@ nav:
 
     - 'GraFx Genie':
         - 'Introduction':                       'GraFx-Genie/index.md'
-        - 'Design Agent (Beta)':
+        - 'Design Agent':
             - 'Introduction':                   'GraFx-Genie/design-agent/index.md'
             - 'Tutorial: work effectively':     'GraFx-Genie/design-agent/tutorial/index.md'
             - 'Prepare your template':          'GraFx-Genie/design-agent/template-setup/index.md'
@@ -469,7 +469,7 @@ nav:
             - 'Crop':                           'GraFx-Studio/concepts/crop/index.md'
             - 'Crop Marks':                     'GraFx-Studio/concepts/crop-marks/index.md'
             - 'Design & Run':                   'GraFx-Studio/concepts/design-run/index.md'
-            - 'Design Agent (Beta)':            'GraFx-Studio/concepts/design-agent/index.md'
+            - 'Design Agent':                   'GraFx-Studio/concepts/design-agent/index.md'
             - 'Drop Shadow':                    'GraFx-Studio/concepts/drop-shadow/index.md'
             - 'Frames':                         'GraFx-Studio/concepts/frames/index.md'
             - 'Gradients':                      'GraFx-Studio/concepts/gradients/index.md'

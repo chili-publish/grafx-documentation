@@ -24,8 +24,8 @@ Alternatively, fill in the **Name**, **Description** and **Instructions** fields
 | Field | Limit | Purpose |
 |---|---|---|
 | **Name** | 64 characters | What the skill is for. |
-| **Description** | 1,024 characters | When the skill applies. GraFx Genie reads this on every prompt to decide whether to load the skill. |
-| **Instructions** | 20,000 characters, Markdown | What GraFx Genie does once the skill is loaded. |
+| **Description** | 1,024 characters | When the skill applies. GraFx Genie reads this with every message to decide whether the skill applies. |
+| **Instructions** | 20,000 characters, Markdown | What GraFx Genie does when the skill applies. The instructions of all enabled skills together can run to 40,000 characters; see [custom skills](/GraFx-Genie/design-agent/skills/#where-skills-live). |
 
 **Create skill** is disabled once the environment holds 10 skills.
 
