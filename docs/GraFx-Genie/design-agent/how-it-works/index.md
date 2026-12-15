@@ -39,7 +39,7 @@ Closing the chat keeps the conversation. To start over, choose **Clear chat hist
 - **Repeat a prompt**: ++up++ and ++down++ bring back the prompts you sent earlier in the session.
 - **Watch the steps**: a line under your message shows what the agent is doing, in your language, such as *GraFx Genie is thinking*, *Reading the variables* or *Searching the documentation*. A timer counts from when you sent the message.
 
-![A sent request in the chat, with "GraFx Genie is thinking" below it and the Stop button next to the text box](chat-working.png){.screenshot-full}
+![A sent request in the chat, with the live line showing the current step and a timer, and the Stop button next to the text box](chat-working.png){.screenshot-full}
 
 ## The agent asks when you need to choose
 
@@ -66,6 +66,8 @@ Before a change that reaches further than it looks, the agent asks and names wha
 | Switching a print or static layout to animated | The layout's intent changes. |
 | Creating, changing or deleting a template color or text style | See [Brand Kit first](#brand-kit-first). |
 
+![The agent proposes new frame names and asks before renaming them, with the Rename and Cancel choice chips](chat-question.png){.screenshot}
+
 ## Brand Kit first
 
 The Brand Kit is the agent's source of truth for how things look:
@@ -80,6 +82,8 @@ Colors and text styles belong in GraFx Brand Kits. Before it creates, changes or
 - *Add it here on the template*, or *Change it here…* or *Delete it here…*: the agent makes a one-off change on this template.
 - *Skip, I'll do it in GraFx Brand Kits*: nothing changes here. A change in [GraFx Brand Kits](/GraFx-Brand-Kits/) reaches the templates on the kit at their next [sync](/GraFx-Studio/guides/brandkits/#keep-a-brand-kit-in-sync). A sync does not remove an element you deleted in the kit.
 
+![The agent asks where to add a new color, with the choices Add it here on the template and Skip, I'll do it in GraFx Brand Kits](chat-brand-kit-question.png){.screenshot}
+
 On a template without a Brand Kit, the agent first proposes a kit from your environment, and applies it when you agree.
 
 ## What the reply tells you
@@ -87,6 +91,8 @@ On a template without a Brand Kit, the agent first proposes a kit from your envi
 - **What changed**: what was created or changed, naming the frames and variables. The result is on the canvas.
 - **After a design**: the page it made, such as "an A5 flyer, 148 × 210 mm, a print layout with a 3 mm bleed", and the empty image frames for you to fill.
 - **Actions**: a list of the Actions the turn added, changed or deleted. Actions run for end users, so none changes without you seeing it.
+
+![The agent's reply after adding a toggle for the name tag, with the Action it added listed under the reply](chat-reply.png){.screenshot}
 
 ## Stop and undo
 

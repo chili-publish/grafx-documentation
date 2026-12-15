@@ -31,6 +31,8 @@ A question never changes the canvas: a safe first message on any template.
 - The layout, the frames and what they hold.
 - That there are no variables or Actions.
 
+![The agent's explanation of a template: its variables, layouts and Actions](chat-explain.png){.screenshot}
+
 ## 3. Give the frames names
 
 Names like *Text 3* make every later request harder.
@@ -41,6 +43,8 @@ Names like *Text 3* make every later request harder.
 
 - A list of proposed names, such as *Headline*, *Price* and *Lifestyle photo*.
 - A question to confirm: renaming several things at once is one of the changes the agent [asks about first](/GraFx-Genie/design-agent/how-it-works/#the-agent-asks-before-it-breaks-something).
+
+![The agent proposes new frame names and asks to confirm, with the Rename and Cancel choice chips](rename-proposal.png){.screenshot}
 
 Confirm with the chip or type "yes", or type names of your own: "call the round shape *Badge*". In the Layers panel, every frame now has a name you can use in the chat.
 
@@ -56,6 +60,8 @@ Variables are what end users fill in.
 - An image variable for the photo, on your environment's default media connector, such as GraFx Media.
 - A reply that names each variable and the frame it fills. The Variables panel lists them.
 
+![The agent's reply naming the new variables, with the Variables panel listing them](editable-content.png){.screenshot-full}
+
 ## 5. Add a toggle for the badge
 
 A toggle is a boolean variable, such as *Show badge*, plus an Action that shows or hides the badge frames when it changes. The agent makes both.
@@ -66,6 +72,8 @@ A toggle is a boolean variable, such as *Show badge*, plus an Action that shows 
 
 - The new Action, listed under the reply. Because Actions run for end users, the chat lists every Action the agent adds, changes or deletes.
 - In the Actions panel: a regular Action, like one you write by hand.
+
+![The agent's reply after adding a show-or-hide toggle, with the new Action listed under the reply](badge-toggle.png){.screenshot}
 
 ## 6. Add a social media layout
 
@@ -83,6 +91,8 @@ Accept the offer, or ask:
 > Rework the design of *Social square* so everything fits.
 
 A rework keeps your photo, variables and copy. The agent hides frames the square design does not use, such as the legal line, on that layout instead of deleting them. Select *Social square* in the Layouts panel to check.
+
+![The Social square layout after the rework, with the agent's reply in the chat](social-square.png){.screenshot-full}
 
 ## 7. Make the layout responsive
 
@@ -114,6 +124,8 @@ Switch to **Run** mode and use the template the way end users will:
 2. Pick another photo.
 3. Switch the badge off and on.
 4. Switch between the A4 and *Social square* layouts.
+
+![The template in Run mode, with the layout selector, the editable variables and the toggle in the form](run-mode.png){.screenshot-full}
 
 Everything you built is a regular part of the template: variables, an Action, a layout and anchors. Edit it by hand, or keep going in the chat.
 
