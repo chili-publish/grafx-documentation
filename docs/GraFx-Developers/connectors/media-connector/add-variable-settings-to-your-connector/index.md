@@ -13,7 +13,7 @@ This guide focuses on adding configurable settings to your connector within the 
 
 The `getConfigurationOptions` method is crucial for defining settings that appear in the GraFx Studio and are stored in the document JSON. It's important to note that this method, while named similarly, is distinct from `runtime.options` or `QueryOptions` passed to the `query` method.
 
-Settings values are passed via the `context` parameter in the `query`, `download`, and `detail` methods. This allows designers to customize connector behavior at the individual image variable level.
+Settings values are passed via the `context` parameter in the `query`, `download`, `detail`, and `upload` methods. This allows designers to customize connector behavior at the individual image variable level.
 
 !!! note "One Way Communication"
 

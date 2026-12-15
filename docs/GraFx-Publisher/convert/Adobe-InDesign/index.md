@@ -4,9 +4,10 @@
 
 Get the latest plugin from the [GraFx Publisher plugin downloads](/GraFx-Publisher/convert/downloads/) page.
 
-The plugin has been tested and is compatible with Adobe® InDesign® versions from 2024 and 2025.
+The minimal supported version is **Adobe® InDesign® 2026**. Older InDesign® versions are no longer supported.
 
-The latest tested version is 20.1 (January 2025).
+!!! info "Installation"
+    Uninstall any previous version of the plugin before installing v8.1.0.0.
 
 ## How to access Converter?
 

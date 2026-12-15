@@ -130,6 +130,9 @@ The rules are loaded when a template or project opens, in the Template Designer,
 
 ## How the value is formatted
 
+!!! info "Note on setting the text"
+    Make sure that any formatting in the text frame uses either a character style or a paragraph style from the **TEXT STYLE** section, and not the **TEXT** section.
+
 ### Elements with a matching rule
 
 Each element is formatted by the rule that matches it. When more than one rule matches the same element, the rule with the most matches wins — so a rule for `p` with `class` = `intro` beats a plain rule for `p`. If two rules match equally well, the first one in the rule set wins.

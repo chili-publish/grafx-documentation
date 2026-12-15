@@ -170,6 +170,7 @@ plugins:
           - GraFx-Developers/grafx-studio/integration-overview/02-integration-levels/index.md: "Three integration levels: API-only, embedded editor (SDK), or full self-service portal"
           - GraFx-Developers/grafx-studio/integration-overview/03-common-integration-workflows/index.md: "Common workflows: headless output, user-facing editor, template management"
           - GraFx-Developers/grafx-studio/integration-overview/04-managing-integrations-and-authentication/index.md: "Authentication setup for Studio integrations - tokens, scopes, and connector auth"
+          - GraFx-Developers/grafx-studio/template-information-service/index.md: "Template Information Service - read layouts, variables, data connector, and more from Template or Project JSON without parsing the internal document format"
           - GraFx-Developers/grafx-studio/editor-engine/studio-sdk-quickstart/01-overview/index.md: "Studio SDK quickstart - embed the GraFx Studio editor in your own application"
           - GraFx-Developers/grafx-studio/editor-engine/studio-sdk-quickstart/02-project-setup/index.md: "Project setup for the Studio SDK"
           - GraFx-Developers/grafx-studio/editor-engine/studio-sdk-quickstart/03-loading-studio-sdk/index.md: "How to load and initialise the Studio SDK"
@@ -188,6 +189,7 @@ plugins:
           - GraFx-Developers/connectors/media-connector/media-connector-introduction/index.md: "Media connectors let Studio browse and use assets from any DAM or storage system"
           - GraFx-Developers/connectors/media-connector/media-connector-fundamentals/index.md: "Core concepts for building a media connector"
           - GraFx-Developers/connectors/media-connector/build-a-simple-media-connector/index.md: "Step-by-step guide to building a working media connector"
+          - GraFx-Developers/connectors/media-connector/add-uploads-to-your-connector/index.md: "Implement uploads in a custom media connector using the GraFx Media example"
           - GraFx-Developers/connectors/data-connector/data-connector-introduction/index.md: "Data connectors feed variable data into Studio templates from external sources"
           - GraFx-Developers/connectors/data-connector/data-connector-fundamentals/index.md: "Core concepts for building a data connector"
           - GraFx-Developers/connectors/data-connector/build-a-simple-data-connector/index.md: "Step-by-step guide to building a working data connector"
@@ -676,6 +678,7 @@ nav:
                 - '04 Managing Integrations and Authentication':          'GraFx-Developers/grafx-studio/integration-overview/04-managing-integrations-and-authentication/index.md'
                 - '05 Versioning your integration':          'GraFx-Developers/grafx-studio/integration-overview/05-versioning/index.md'
             - 'Moving from GraFx Publisher':    'GraFx-Developers/grafx-studio/studio-publisher-integration-differences/index.md'
+            - 'Template Information Service':   'GraFx-Developers/grafx-studio/template-information-service/index.md'
             - 'Editor Engine' :
                 - 'Studio SDK Quickstart':
                     - '01 Overview':                'GraFx-Developers/grafx-studio/editor-engine/studio-sdk-quickstart/01-overview/index.md'
@@ -732,6 +735,7 @@ nav:
                 - 'Build a Simple Connector': 'GraFx-Developers/connectors/media-connector/build-a-simple-media-connector/index.md'
                 - 'Add Configuration Options To Your Connector': 'GraFx-Developers/connectors/media-connector/add-variable-settings-to-your-connector/index.md'
                 - 'Add Environment (Runtime) Options To Your Connector': 'GraFx-Developers/connectors/media-connector/add-environment-options-to-your-connector/index.md'
+                - 'Add uploads to a media connector': 'GraFx-Developers/connectors/media-connector/add-uploads-to-your-connector/index.md'
             - 'Data Connectors':
                 - 'Introduction': 'GraFx-Developers/connectors/data-connector/data-connector-introduction/index.md'
                 - 'Data Connector Fundamentals': 'GraFx-Developers/connectors/data-connector/data-connector-fundamentals/index.md'
