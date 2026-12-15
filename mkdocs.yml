@@ -176,7 +176,7 @@ plugins:
           - GraFx-Developers/grafx-studio/editor-engine/studio-sdk-quickstart/03-loading-studio-sdk/index.md: "How to load and initialise the Studio SDK"
           - GraFx-Developers/grafx-studio/editor-engine/studio-sdk-quickstart/04-communicating-with-sdk/index.md: "How to communicate with the SDK - controllers, events, and actions"
           - GraFx-Developers/grafx-studio/editor-engine/integrate-studio-ui/index.md: "How to embed the full Studio UI inside your application"
-          - GraFx-Developers/grafx-studio/supplementary-materials/templates-vs-projects/index.md: "Difference between templates (master designs) and projects (user instances)"
+          - GraFx-Developers/grafx-studio/supplementary-materials/templates-vs-projects/index.md: "Difference between templates (original designs) and projects (user instances)"
           - GraFx-Developers/grafx-studio/supplementary-materials/variable-data-printing-with-output-api/index.md: "How to drive variable data printing via the Output API"
           - GraFx-Developers/grafx-studio/references/index.md: "SDK and API references for Studio integration"
         Connectors:

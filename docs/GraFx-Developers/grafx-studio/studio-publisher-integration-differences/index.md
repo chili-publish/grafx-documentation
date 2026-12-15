@@ -69,9 +69,9 @@ The Environment API deals exclusively with `JSON` content types, as opposed to `
 
 ### Templates vs. Projects
 
-GraFx Publisher defines a single `resourceType` for document content as simply `documents`. It makes no delineation between the master template documents and customer/order copies that may have been generated from it.
+GraFx Publisher defines a single `resourceType` for document content as simply `documents`. It makes no delineation between the original template documents and customer/order copies that may have been generated from it.
 
-In contrast, GraFx Studio splits documents into `templates` and `projects`, which each have their own set of REST endpoints. A `project` is always generated from a `template`, you can think of this as simply codifying the relationship between GraFx Publisher "master documents" and "user/customer/order copies", if this is a workflow you already use.
+In contrast, GraFx Studio splits documents into `templates` and `projects`, which each have their own set of REST endpoints. A `project` is always generated from a `template`, you can think of this as simply codifying the relationship between GraFx Publisher "template documents" and "user/customer/order copies", if this is a workflow you already use.
 
 !!! warning "Projects Exist per-User"
 
