@@ -18,7 +18,7 @@ flowchart LR
 
 1. **It reads the live template**: layouts, the frames on the selected layout, variables, styles, Actions and the Brand Kit. Your own edits count too, so you can mix the chat and hand edits freely.
 2. **It changes the template**: using the same operations as the GraFx Studio workspace, with a few [exceptions](/GraFx-Genie/design-agent/capabilities/).
-3. **It checks its own work**: it reads the result back, looks at the layout after a visual change, and checks it against your request. It fixes what is missing or wrong.
+3. **It checks its own work** as it goes: text that fits its frame, text that reads on its background, and room between elements and to the edges. It reads the result back, looks at the layout after a visual change, and checks it against your request. It fixes what is missing or wrong.
 4. **It replies**: see [What the reply tells you](#what-the-reply-tells-you).
 
 ## Open the chat
@@ -92,6 +92,7 @@ On a template without a Brand Kit, the agent first proposes a kit from your envi
 
 - **Stop**: shown while a turn runs. It ends the turn and puts your request back in the text box. What already landed on the canvas stays.
 - **Undo**: each change the agent makes is a **single undo step**, from one frame to a complete design: ++ctrl+z++ (++cmd+z++ on macOS). A turn with more than one change, such as a design and a fix, takes one undo per change, also when you stopped it.
+- **Failed step**: a step that fails rolls itself back, so the template is never left half-changed. The agent then tries another way.
 - **Lost connection**: the chat retries once, then ends the turn with an error. Undo reverts what landed before that.
 - **Continue**: when a turn needs more steps than one turn allows, a warning offers a **Continue** option.
 

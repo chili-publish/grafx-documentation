@@ -13,13 +13,13 @@
 
     ---
 
-    **Dec 15, 2026**: GraFx Genie: Design Agent, out of Beta
+    **Dec 15, 2026**: GraFx Genie: a faster, rebuilt Design Agent
 
-    ![GraFx Genie icon for the Design Agent out of Beta release note](/assets/icon-Grafx-Genie.svg){.rn_icon}
+    ![GraFx Genie icon for the rebuilt Design Agent release note](/assets/icon-Grafx-Genie.svg){.rn_icon}
 
-    The Design Agent checks its own work, asks before changes that reach further than they look, and builds on your Brand Kit by default.
+    The rebuilt Design Agent is much faster, handles far more requests, and checks its own work as it goes.
 
-    [:octicons-arrow-right-24: Full Release Note](/release-notes/2026/12/15/grafx-genie-design-agent-out-of-beta/)
+    [:octicons-arrow-right-24: Full Release Note](/release-notes/2026/12/15/grafx-genie-a-faster-rebuilt-design-agent/)
 
     ---
 
