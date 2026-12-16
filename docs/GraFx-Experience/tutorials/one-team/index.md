@@ -73,8 +73,7 @@ Everyone in one invitation gets the same role and groups. Send one invitation fo
 
 ![The Invite user(s) dialog with three email addresses entered, and the Select role button](t1-03.png){.screenshot}
 
-!!! abstract "Screenshot to add: `t1-04.png`"
-    The **Add groups** step of the invitation, with **Marketing** selected and the **Send invite** button.
+![The Add groups step of the invitation, with Marketing selected and the Send invite button](t1-04.png){.screenshot}
 
 Now invite the second admin:
 
@@ -101,8 +100,7 @@ As long as you haven't created any permission groups, everyone can do everything
 1. Go to **Admin Console** > **Settings** > **Permissions**.
 2. Check that the list is empty.
 
-!!! abstract "Screenshot to add: `t1-06.png`"
-    The empty list of permission groups.
+![The Permissions page with an empty list of permission groups](t1-06.png){.screenshot-full}
 
 !!! warning "The first permission group starts restricting"
     As soon as you create a permission group, permission groups start restricting access. Create them only when you need different access for different groups, as in [Teams per region](/GraFx-Experience/tutorials/teams-per-region/).
