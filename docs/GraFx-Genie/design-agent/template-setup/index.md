@@ -20,7 +20,7 @@ The agent also follows your environment's [custom skills](/GraFx-Genie/design-ag
 
 ## Import a Brand Kit
 
-The Brand Kit is the agent's single source of truth for everything visual: text styles by role, and linked kit colors. On a template without a kit, the agent proposes one first. See [Brand Kit first](/GraFx-Genie/design-agent/how-it-works/#brand-kit-first).
+The Brand Kit is the agent's single source of truth for everything visual: text styles by role, and linked kit colors. Before it designs on a template without a kit, the agent proposes one. See [Brand Kit first](/GraFx-Genie/design-agent/how-it-works/#brand-kit-first).
 
 1. **Create** the Brand Kit in [GraFx Brand Kits](/GraFx-Brand-Kits/guides/create/), with the colors, fonts, media (logos, lifestyle imagery, badges), styles and components the brand uses.
 2. **Import** it [in the template](/GraFx-Studio/guides/brandkits/#import-a-brand-kit) from the Brand Kit panel, or ask the agent: "apply the *Spring* Brand Kit". Keep auto-sync on, so kit updates reach the template without re-importing.
@@ -46,7 +46,7 @@ Keep names unique: two frames or Actions with the same name make the agent ask w
 The agent works on the **selected layout**, and in a multi-page document the selected page. Select what you want to change before you ask, or name it: "on the landscape layouts, move the image to the left".
 
 - **Root layout**: keep it as the default layout. Child layouts inherit its size and frames. The agent never deletes the root.
-- **[Layout intent](/GraFx-Studio/concepts/layout-intent/)**: set it correctly. The agent applies animation only on digital animated layouts, and bleed only on print layouts. It asks before it switches a layout to animated.
+- **[Layout intent](/GraFx-Studio/concepts/layout-intent/)**: set it correctly. The agent applies animation only on digital animated layouts, and bleed only on print layouts. Asked to animate a print or static layout, it asks before it switches the layout to animated.
 - **[Layout presets](/GraFx-Studio/guides/layouts/#reference-available-layout-preset-sizes)**: add layouts by name. "Add an Instagram story" uses your environment's preset as it is, with its unit, size, bleed and intent.
 
 ## Make frames behave per layout
@@ -57,7 +57,7 @@ A design that must work across formats needs [anchoring](/GraFx-Studio/concepts/
 - It tests the layout at three other sizes and fixes what does not hold.
 - The layout keeps its size.
 
-The agent respects frame [constraints](/GraFx-Studio/concepts/constraints/) (no move, no resize, no inline text edit). Set them through the chat to keep, for example, the legal disclaimer in place.
+Frame [constraints](/GraFx-Studio/concepts/constraints/) (no move, no resize, no inline text edit) limit end users in Run mode, not the agent: asked to move or resize a locked frame, it does, as a Template Designer can. Set them through the chat to keep, for example, the legal disclaimer in place for end users.
 
 ## Make components reachable
 

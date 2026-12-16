@@ -67,7 +67,19 @@ A toggle is a boolean variable, such as *Show badge*, plus an Action that shows 
 - The new Action, listed under the reply. Because Actions run for end users, the chat lists every Action the agent adds, changes or deletes.
 - In the Actions panel: a regular Action, like one you write by hand.
 
-## 6. Add a social media layout
+## 6. Undo a change
+
+Undo is your safety net for everything the agent does. Press ++ctrl+z++ (++cmd+z++ on macOS) once.
+
+**What you see**:
+
+- The toggle variable and its Action are gone from the Variables and Actions panels: each change the agent makes is one undo step.
+
+Send the request from step 5 again to bring the toggle back. When a result is off, undo and rephrase rather than asking for a fix on top.
+
+A request that makes several changes, such as making a layout responsive, takes one undo per change.
+
+## 7. Add a social media layout
 
 End users need the same promotion as a social media post.
 
@@ -84,7 +96,7 @@ Accept the offer, or ask:
 
 A rework keeps your photo, variables and copy. The agent hides frames the square design does not use, such as the legal line, on that layout instead of deleting them. Select *Social square* in the Layouts panel to check.
 
-## 7. Make the layout responsive
+## 8. Make the layout responsive
 
 Frames should hold together when you add sizes later, such as 1080 × 1350 px. Select *Social square*, then:
 
@@ -95,16 +107,6 @@ Frames should hold together when you add sizes later, such as 1080 × 1350 px. S
 - The agent anchors each frame by its role: the photo stretches, the logo stays in its corner, the headline shrinks long text to fit.
 - It tries the layout at three other sizes on temporary layouts, fixes what does not hold, and removes them again.
 - The layout itself keeps its size.
-
-## 8. Undo a change
-
-Undo is your safety net for everything the agent does. Press ++ctrl+z++ (++cmd+z++ on macOS) once.
-
-**What you see**:
-
-- Undo reverts the anchoring from step 7 in one go: each change the agent makes is one undo step.
-
-Redo it, or ask again. When a result is off, undo and rephrase rather than asking for a fix on top.
 
 ## 9. Try it as an end user
 

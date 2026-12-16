@@ -17,7 +17,7 @@
 
     ![GraFx Genie icon for the rebuilt Design Agent release note](/assets/icon-Grafx-Genie.svg){.rn_icon}
 
-    The rebuilt Design Agent is much faster, handles far more requests, and checks its own work as it goes.
+    The rebuilt Design Agent designs much faster, handles far more requests, and checks its own work as it goes.
 
     [:octicons-arrow-right-24: Full Release Note](/release-notes/2026/12/15/grafx-genie-a-faster-rebuilt-design-agent/)
 

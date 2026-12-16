@@ -37,7 +37,7 @@ Closing the chat keeps the conversation. To start over, choose **Clear chat hist
 
 - **Send**: press ++enter++. ++shift+enter++ inserts a line break.
 - **Repeat a prompt**: ++up++ and ++down++ bring back the prompts you sent earlier in the session.
-- **Watch the steps**: a line under your message shows what the agent is doing, in your language, such as *GraFx Genie is thinking*, *Reading the variables* or *Searching the documentation*. A timer counts from when you sent the message.
+- **Watch the steps**: a line under your message shows what the agent is doing, such as *GraFx Genie is thinking*, *Reading the variables* or *Searching the documentation*. A timer counts from when you sent the message.
 
 ![A sent request in the chat, with the live line showing the current step and a timer, and the Stop button next to the text box](chat-working.png){.screenshot-full}
 
@@ -60,10 +60,10 @@ Before a change that reaches further than it looks, the agent asks and names wha
 | Renaming several things at once, or a name that Actions, display names or data source columns use | The agent updates Actions; integrations and data files outside the template need the new name too. |
 | Deleting something an Action refers to | The Action would stop working. |
 | Deleting every frame or every variable | Nothing of that kind would be left. |
-| Changing a component's variables in the component workspace | Templates that map them could break. |
+| In a component: removing a variable, changing its type, making it required, switching *Available for mapping* off, or narrowing its limits | Templates that map the variable could break. |
 | Resizing a layout of a multi-page document | Every page changes size. |
 | Copying something from another template whose name this template already has | You choose *Use existing* or *Copy as new*. |
-| Switching a print or static layout to animated | The layout's intent changes. |
+| Animating a print or static layout | Only animated layouts animate, so the layout would switch to animated. |
 | Creating, changing or deleting a template color or text style | See [Brand Kit first](#brand-kit-first). |
 
 ![The agent proposes new frame names and asks before renaming them, with the Rename and Cancel choice chips](chat-question.png){.screenshot}
@@ -84,7 +84,7 @@ Colors and text styles belong in GraFx Brand Kits. Before it creates, changes or
 
 ![The agent asks where to add a new color, with the choices Add it here on the template and Skip, I'll do it in GraFx Brand Kits](chat-brand-kit-question.png){.screenshot}
 
-On a template without a Brand Kit, the agent first proposes a kit from your environment, and applies it when you agree.
+Before it designs on a template without a Brand Kit, the agent proposes a kit from your environment, and applies it when you agree.
 
 ## What the reply tells you
 
@@ -99,7 +99,7 @@ On a template without a Brand Kit, the agent first proposes a kit from your envi
 - **Stop**: shown while a turn runs. It ends the turn and puts your request back in the text box. What already landed on the canvas stays.
 - **Undo**: each change the agent makes is a **single undo step**, from one frame to a complete design: ++ctrl+z++ (++cmd+z++ on macOS). A turn with more than one change, such as a design and a fix, takes one undo per change, also when you stopped it.
 - **Failed step**: a step that fails rolls itself back, so the template is never left half-changed. The agent then tries another way.
-- **Lost connection**: the chat retries once, then ends the turn with an error. Undo reverts what landed before that.
+- **Lost connection**: the chat retries, then ends the turn with an error. Undo reverts what landed before that.
 - **Continue**: when a turn needs more steps than one turn allows, a warning offers a **Continue** option.
 
 ## Answers from the documentation

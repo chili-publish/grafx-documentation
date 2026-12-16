@@ -54,7 +54,7 @@ See [How the Design Agent works](/GraFx-Genie/design-agent/how-it-works/).
 | Anchoring, auto-grow and copyfitting | Supported | |
 | Make a whole design responsive | Supported | Anchors each frame by its role, then tests three other sizes. The layout keeps its size. |
 | Manual image crop | Not supported | GraFx Studio crops only by hand. The agent uses Fit, Fill or Smart Crop. |
-| Rename frames | Supported | Updates the Actions that use the old name. Asks before renaming several things at once. |
+| Rename frames | Supported | Asks first when it renames several things, or a name that Actions use, then updates those Actions. |
 
 ## Text
 
@@ -113,7 +113,7 @@ See [How the Design Agent works](/GraFx-Genie/design-agent/how-it-works/).
 | Components | Supported | Including descriptions. Places a library-only component after you confirm. |
 | Themes | Supported | By name. |
 | Apply a Brand Kit | Supported | One of your environment's kits, by name. Asks first if the template has one. |
-| Propose a Brand Kit | Supported | On a template without one, proposes a kit that fits your request, and applies it when you agree. |
+| Propose a Brand Kit | Supported | Before it designs on a template without one, proposes a kit that fits your request, and applies it when you agree. |
 
 ## Components
 

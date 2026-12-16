@@ -62,7 +62,7 @@ Name and file media by kind, such as a *Lifestyle* or *Products* folder, or `Log
 
 | Kind | Fit mode |
 |---|---|
-| Lifestyle photo: people, places, scenes | Smart Crop, keeping the subject in view |
+| Lifestyle photo: people, places, scenes | [Smart Crop](/GraFx-Genie/concepts/smart-crop/) |
 | Product shot, logo, icon or illustration | Fit, showing the whole image |
 | Background or texture | Fill, covering the frame |
 

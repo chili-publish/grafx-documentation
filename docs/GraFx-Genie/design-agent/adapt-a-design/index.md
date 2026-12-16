@@ -58,7 +58,7 @@ The agent rearranges those layouts only. Check them in the Layouts panel; ++ctrl
 
 > Add animations on the animated layouts.
 
-Set the Full HD layout's intent to *digital animated* first, or let the agent do it: it asks before it switches a layout to animated. In a multi-page document, the agent switches no layout to animated: an animated layout shows only one page.
+Set the Full HD layout's intent to *digital animated* first, or let the agent do it: asked to animate a print or static layout, it asks before it switches the layout to animated. In a multi-page document, the agent switches no layout to animated: an animated layout shows only one page.
 
 The agent replaces any earlier animation on the layout. Backgrounds show from start to end; other frames enter one after another. Fine-tune in the [timeline](/GraFx-Studio/guides/animate-frame/) or in the chat: "make the headline fade in later and loop the whole thing".
 

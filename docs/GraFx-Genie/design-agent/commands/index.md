@@ -34,7 +34,7 @@ For more habits, such as one intention per message, see [Work effectively](/GraF
 | Rework the arrangement | "On the landscape layouts, put the image on the left" | |
 | Make resizable for end users | "Make this design resizable, minimum 100 × 100 mm" | See [layout size constraints](/GraFx-Studio/concepts/layout-size-constraints/). |
 | Pages | "Add a page", "Move page 3 to the front" | Pages are physical sheets, not layouts, and need a print layout: on a digital one, the agent changes no pages and offers to select a print layout. The reply names the pages it changed. |
-| Move or copy frames between pages | "Put this footer on every page" | Copied text that shows a variable follows it. For plain text, the agent offers to make it one variable first. |
+| Move or copy frames between pages | "Put this footer on every page" | Copied text that shows a variable follows it. For plain text, the agent offers after the copy to make it one variable. |
 
 The agent asks when you add:
 
@@ -52,7 +52,7 @@ The agent asks when you add:
 | Lock and constrain | "Lock the legal disclaimer so users can't move, resize or edit it" | End users edit text that a variable fills in the form, not on the canvas: the agent says so and does the rest. See [constraints](/GraFx-Studio/concepts/constraints/). |
 | Show or hide per layout | "Hide the QR code on the digital layouts" | If that leaves a gap, the agent asks: rework the layout, or keep the gap. |
 | Delete | "Delete the *Old badge* frame" | Asks first when an Action refers to the frame. |
-| Rename | "Rename the frames to describe what they contain" | Actions follow the new names. The agent lists them, and asks first when it renames several things, or names that display names or data source columns use. |
+| Rename | "Rename the frames to describe what they contain" | Actions follow the new names. The agent lists them, and asks first when it renames several things, or names that Actions, display names or data source columns use. |
 
 ## Text
 
@@ -114,7 +114,7 @@ See [Animation](/GraFx-Studio/concepts/animation/).
 |---|---|---|
 | Themes | "Switch to the *Print* theme" | |
 | Media | "What logos are in the brand kit?" | Answers quote the [descriptions](/GraFx-Genie/design-agent/brand-kit-descriptions/). |
-| Use a color | "Make the headline red", "Use our Pantone 485 for the badge" | Words or an exact value get the matching kit color. For a Pantone or spot color the template lacks, the agent asks you to add it in GraFx Brand Kits. |
+| Use a color | "Make the headline red", "Use our Pantone 485 for the badge" | Words get the matching kit color. An exact value is used as given, and linked to a kit color only when one has that exact value. For a Pantone or spot color the template lacks, the agent asks you to add it in GraFx Brand Kits. |
 | Colors | "Add a color *Primary* #F40009", "Delete the unused colors" | The agent asks first: *Add it here on the template* (or *Change it here…*, *Delete it here…*) or *Skip, I'll do it in GraFx Brand Kits*. |
 | Text styles | "Create a paragraph style *Price*, 36 pt bold" | The agent asks first, as for colors. |
 | Apply a Brand Kit | "Apply the *Spring* Brand Kit to this template" | One of your environment's kits. It replaces the template's kit, so the agent asks first when there is one. |
