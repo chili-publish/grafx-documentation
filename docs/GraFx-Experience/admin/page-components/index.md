@@ -236,4 +236,4 @@ A slide follows the same rules as a banner: it can't hold a banner or another sl
 Logos in the main navigation bar or on a page can look blurry on high-resolution screens when the file is smaller than the space it fills. The browser then scales it up, and quality drops.
 
 - **Use SVG where you can.** An SVG file has no fixed pixel grid, so it stays sharp at any size. Export it from a vector tool such as Adobe Illustrator, Figma, or Sketch.
-- **Otherwise, export PNG at least twice the display size.** Export from a vector source or from a much larger master file. Don't rely on the browser to enlarge a small image.
+- **Otherwise, export PNG at least twice the display size.** Export from a vector source or from a much larger original file. Don't rely on the browser to enlarge a small image.

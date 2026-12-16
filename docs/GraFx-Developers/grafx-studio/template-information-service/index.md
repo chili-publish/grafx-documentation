@@ -310,7 +310,7 @@ Child layouts inherit their size, unit, and intent from their parent layout when
   "value": [
     {
       "id": "0",
-      "name": "Master",
+      "name": "Default",
       "width": 210.0,
       "height": 297.0,
       "unit": "mm",
@@ -499,7 +499,7 @@ Text that isn't set is omitted, so an entry can be an empty object.
       }
     },
     "layouts": {
-      "Master": {},
+      "Default": {},
       "A5": { "displayName": "A5 flyer" }
     }
   }

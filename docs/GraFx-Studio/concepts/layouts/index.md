@@ -33,31 +33,31 @@ Click on **intro**, **emphasis** and **outro** to expand the respective properti
 
 ## Inheritance
 
-### Master vs. Sub-layout
+### Default layout and sub-layouts
 
 In the properties panel you see values "Inheriting from [Layout]".
 
-This means that values for this property have been taken from the master of this layout.
+This means that values for this property have been taken from the parent of this layout.
 
-![Layouts panel with SkyScraper nested under its master, Base Design](master.png){.screenshot-full}
+![Layouts panel with SkyScraper nested under its parent, the default layout Base Design](default-layout.png){.screenshot-full}
 
-The master of this layout is the one above the current layout, in the Layout menu.
+The top layout in the Layouts panel is the default layout. Every other layout is a sub-layout, nested under its parent layout.
 
-In this example **Base Design** is the master for **Skyscraper**, and **Skyscraper** is the current layout.
+In this example **Base Design** is the default layout and the parent of **Skyscraper**, and **Skyscraper** is the current layout.
 
 When switching layouts, the document will zoom to fit.
 
 ![Width 160 px and Height 600 px in yellow, under Inheriting from Base Design](inherited-values.png){.screenshot}
 
-When a value is colored (and the bullet next to **inherited** is colored), it means the current value for this layout is different than the master's value.
+When a value is colored (and the bullet next to **inherited** is colored), it means the current value for this layout is different from the parent's value.
 
-If it's white, it's the value taken from the master.
+If it's white, it's the value taken from the parent.
 
 ### Reset inherited values
 
 ![Opening the reset dropdown with Reset Overrides, Reset Width and Reset Height](inherited-values.gif){.screenshot-full}
 
-Reset all values, or only individual values by the left-turning arrow. A dropdown will provide you with the options to reset to the master's values.
+Reset all values, or only individual values by the left-turning arrow. A dropdown will provide you with the options to reset to the parent's values.
 
 ## Private data
 
