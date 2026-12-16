@@ -32,8 +32,13 @@ The agent matches columns to variables by name, ignoring case:
 - **Other spelling**: for a column `product_name` and a variable *Product name*, the variable takes the column's name. A variable without a label keeps its old name as label, so end users see no change.
 - **No variable**: the agent asks *Create them* or *Skip* for the useful columns, leaving out IDs, timestamps and similar. Add "and create variables for the other columns" to skip the question.
 
+Before it renames more than one variable, or one an Action uses, the agent asks first and says what it will rename. When a variable's label already shows its old name, you also choose what end users see:
+
+- *Rename and update the display names*: the label goes, so end users see the column's name, such as `product_name`.
+- *Rename, keep the display names*: the form stays as end users know it.
+
 !!! warning "Renamed variables"
-    Integrations and data files outside the template that use the old variable name need the new one.
+    The agent updates the Actions in the template that use the old name. Integrations and data files outside the template need the new one.
 
 The reply names the data source, the matched columns, and the renamed or new variables. It flags type mismatches, such as a number column on a text variable, without changing them.
 

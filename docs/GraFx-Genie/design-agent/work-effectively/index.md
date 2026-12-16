@@ -56,7 +56,7 @@ Two turns, two chances to look. One request with four changes works too, but whe
 
 - **Look**: the reply says what changed; check it on the canvas before your next request.
 - **Try**: switch to Run mode to see what end users will see.
-- **Undo**: each change the agent makes is one undo step, however big. ++ctrl+z++ (++cmd+z++ on macOS) reverts it. Then rephrase, rather than asking for a fix on top.
+- **Undo**: everything the agent changes can be undone with ++ctrl+z++ (++cmd+z++ on macOS). Then rephrase, rather than asking for a fix on top.
 
 ## Stop when it goes the wrong way
 

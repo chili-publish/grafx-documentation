@@ -49,7 +49,7 @@ How the agent handles size and missing images:
 
 ## 2. Iterate in conversation
 
-Each follow-up is a new turn, and you can undo each change separately:
+Each follow-up is a new turn, and you can undo what it changed:
 
 > Add the brand logo top-left.
 
@@ -91,7 +91,7 @@ Switch to Run Mode to step through records. The template now serves two teams:
 Results vary most when you design from scratch: the agent designs, instead of following a layout you drew. To narrow the variation:
 
 - **Describe the structure, not just the content**: "Five promo slots in a 2-column grid in the bottom 60 % of the page, headline in the top 15 %, image behind everything" leaves less to interpret than "a leaflet page".
-- **Put standard page structures in a skill**: with a "Leaflet page structure" [custom skill](/GraFx-Genie/design-agent/skills/) (grid, margins, order of elements), the brief "create a leaflet page for the bakery promotion" lands in the same place every time.
+- **Put standard page structures in a skill**: with a "Leaflet page structure" [custom skill](/GraFx-Genie/design-agent/skills/) (grid, margins, order of elements), the brief "create a leaflet page for the bakery promotion" follows that structure, without describing it in each brief.
 
 ## Related
 

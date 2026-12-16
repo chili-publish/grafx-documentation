@@ -9,8 +9,8 @@
 | --- | --- | --- |
 | Explain a template | Supported | Variables and where each is used, layouts and Actions, in plain words. |
 | Answer how-to questions | Supported | From the GraFx documentation, with a link. A question doesn't change the template. |
-| Undo a change | Supported | One undo step per change, so one request can take several undos. |
-| Replies in your language | Supported | |
+| Undo a change | Supported | Everything the agent changes can be undone with ++ctrl+z++ (++cmd+z++ on macOS). |
+| Replies in your language | Supported | The choice chips that confirm a change are in English; type your answer in your own language. |
 
 See [How the Design Agent works](/GraFx-Genie/design-agent/how-it-works/).
 
@@ -83,7 +83,7 @@ See [How the Design Agent works](/GraFx-Genie/design-agent/how-it-works/).
 | Variable properties | Supported | Required, read-only, label, help text, placeholder, prefix and suffix. |
 | Variable descriptions | Supported | Added to a new variable when its purpose is clear. |
 | Display names for variables and list items | Supported | |
-| Rename variables and variable groups | Supported | Asks first when Actions, display names or data source columns use the name. |
+| Rename variables and variable groups | Supported | Asks first when it renames several things, or when Actions, display names or data source columns use the name. |
 | Merge and duplicate variables | Supported | Merging updates the Actions that read the old variables. |
 | Variable visibility conditions | Supported | On all layouts or some, or only when other variables have given values. |
 | Variable private data | Not supported | Private data belongs to integrations. |
@@ -95,7 +95,7 @@ See [How the Design Agent works](/GraFx-Genie/design-agent/how-it-works/).
 | Create, change and delete Actions | Supported | Checks that every frame, variable and layout an Action names exists. |
 | See which Actions changed | Supported | Listed under the reply: added, changed or deleted. |
 | Show and hide frames with a toggle or a list | Supported | Actions run only in Run mode, so the agent also sets the canvas to what the Action shows for the current values. |
-| Check which Actions refer to a frame or variable | Supported | Asks what to do before a delete or rename that would break an Action. |
+| Check which Actions refer to a frame or variable | Supported | Asks before a delete that would break an Action, and before a rename an Action uses. After the rename, it updates the Action for you. |
 | Merge Actions | Supported | The merged Action keeps every trigger. |
 | Rename Actions | Supported | |
 | Switch a Brand Kit theme from an Action | Supported | |
@@ -133,7 +133,7 @@ See [How the Design Agent works](/GraFx-Genie/design-agent/how-it-works/).
 | --- | --- | --- |
 | Animate a layout | Supported | Only animated layouts animate. Asks before switching a print or static layout; never in a multi-page document. |
 | Change part of an animation | Supported | Only what you name changes. Asks before lengthening the timeline. |
-| Copy an animation from another template | Supported | |
+| Copy animations from another template | Supported | Per layout, onto the frames with the same name. |
 
 ## Data and output
 

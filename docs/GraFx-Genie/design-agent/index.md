@@ -31,10 +31,10 @@ Building a Design System, a template for hundreds of on-brand variants, is mostl
 
 - **Explain and troubleshoot**: ask what a template, Action or variable does, why a frame is hidden, or how a feature works. The agent searches the GraFx documentation and links to the page it used.
 - **Turn a design into a template**: variables, locked frames, toggles and conditions with Actions, image frames linked to GraFx Media or a digital asset management (DAM) system, a data source for batch output.
-- **Adapt a design to other formats**: layouts by name, canvas preset or custom size, a new arrangement per proportion, frames that pin, stretch, grow or copyfit, animation.
+- **Adapt a design to other formats**: layouts by name, layout preset or custom size, a new arrangement per proportion, frames that pin, stretch, grow or copyfit, animation.
 - **Design from scratch**: describe a page, and the agent designs it with the template's Brand Kit. Without a Brand Kit, it first proposes one from your environment.
 - **Follow your rules**: Brand Kit descriptions say when to use which color, image, style or component. Custom skills add your guidelines for the whole environment.
-- **Warn you about dependencies**: before a delete, the agent checks what refers to it, such as an Action. A rename updates the Actions that use the old name.
+- **Warn you about dependencies**: before a delete, the agent checks whether an Action refers to it, and asks what to do. Before a rename an Action uses, it asks too, then updates the Action for you.
 
 ## Three ways to start
 
@@ -44,7 +44,7 @@ The more you give the agent, the more it can do on its own:
 |---|---|---|
 | **1. From scratch** | Any template, or a blank one: the names and properties in the document | Exploring, troubleshooting, quick edits |
 | **2. From a Brand Kit** | A Brand Kit with [descriptions](/GraFx-Genie/design-agent/brand-kit-descriptions/) on its colors, media, text styles and components. Import it, or ask the agent to apply one. | Designs and adaptations that are on-brand by default |
-| **3. From a Brand Kit and custom skills** | Plus [custom skills](/GraFx-Genie/design-agent/skills/) for your campaign formats, naming, image sources and rules | Repeated work: "prepare this for the Spring campaign" gives the same structure every time |
+| **3. From a Brand Kit and custom skills** | Plus [custom skills](/GraFx-Genie/design-agent/skills/) for your campaign formats, naming, image sources and rules | Repeated work: "prepare this for the Spring campaign" follows your formats and rules, without repeating them in each request |
 
 Most teams start at 1 to learn what the agent does, and move to 3 for the work they repeat.
 
@@ -69,7 +69,6 @@ It does not:
 
 - publish, approve or distribute anything;
 - change the assets in your Brand Kit or GraFx Media;
-- bypass the rules you built into a template;
 - reach end users: it is for users with a Template Designer seat, and end users in [GraFx Experience](/GraFx-Experience/) never see it.
 
 ### Known limitations

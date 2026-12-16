@@ -10,9 +10,9 @@ The [Design Agent](/GraFx-Genie/design-agent/) works on any template as is, but 
 | **Layout tree**: names, parent/child structure, sizes, intent (print, digital static, digital animated), the selected layout | Which layout it works on, and which layouts exist. |
 | **Frames**: names, type (text, image, shape, barcode, component), position, size, constraints, per-layout anchoring, auto-grow and copyfitting | Finding "the headline", placing new frames, making layouts responsive. |
 | **Variables**: names, types, groups, [descriptions](/GraFx-Studio/guides/template-variables/define/#description), image folders and connectors | Reusing what exists, and knowing what a variable is for. |
-| **Actions** and their triggers | Explaining and changing logic, and checking what refers to a frame or variable before deleting it. |
+| **Actions** and their triggers | Explaining and changing logic, and checking which Actions refer to a frame or variable before deleting it. |
 | **Media connectors** and **data connectors** in the environment | Linking image variables to a digital asset management (DAM) system, configuring batch output. |
-| **Canvas presets** of the environment | Adding layouts by preset name ("add an A4 portrait layout"). |
+| **Layout presets** of the environment | Adding layouts by preset name ("add an A4 portrait layout"). |
 | **Brand Kits**, **templates** and the **component library** of the environment | Proposing or applying a Brand Kit, and copying from a template or library component you name. |
 | **Pages**, and **animation** on animated layouts | Managing physical pages, and animating frames. |
 

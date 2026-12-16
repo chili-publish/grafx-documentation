@@ -6,7 +6,10 @@ Turn a static A4 promotion for a weekend brunch into a template, using only the 
 - switch a discount badge on and off;
 - produce the same promotion as a social media post.
 
-It takes about 30 minutes. You need a Template Designer seat in an environment with the Design Agent, see [Availability and usage](/GraFx-Genie/design-agent/manage/).
+It takes about 30 minutes. You need:
+
+- **A Template Designer seat**: in an environment with the Design Agent, see [Availability and usage](/GraFx-Genie/design-agent/manage/).
+- **The Roboto font**: the sample uses Roboto Regular, Bold and Black. Roboto is free, under the SIL Open Font License: download it from [Google Fonts](https://fonts.google.com/specimen/Roboto) and [upload](/GraFx-Fonts/guides/upload-fonts/) the static files of those three styles to GraFx Fonts, not the variable font. Without Roboto, the text shows in the default font.
 
 !!! note "Your results can differ"
     The agent writes its own replies and picks its own names, so your chat will not match this page word for word. When a result is not what you expected, undo it with ++ctrl+z++ (++cmd+z++ on macOS) and ask again.
@@ -39,10 +42,9 @@ Names like *Text 3* make every later request harder.
 
 **What you see**:
 
-- A list of proposed names, such as *Headline*, *Price* and *Lifestyle photo*.
-- A question to confirm: renaming several things at once is one of the changes the agent [asks about first](/GraFx-Genie/design-agent/how-it-works/#the-agent-asks-before-it-breaks-something).
+- A question that sums up the renames, with names such as *Headline*, *Price* and *Lifestyle photo*, and the chips *Rename* and *Cancel*.
 
-Confirm with the chip or type "yes", or type names of your own: "call the round shape *Badge*". In the Layers panel, every frame now has a name you can use in the chat.
+Renaming several things at once is one of the changes the agent [asks about first](/GraFx-Genie/design-agent/how-it-works/#the-agent-asks-before-it-breaks-something). Click *Rename* or type "yes", or type names of your own: "call the round shape *Badge*". In the Layers panel, every frame now has a name you can use in the chat.
 
 ## 4. Make the content editable
 
@@ -69,15 +71,9 @@ A toggle is a boolean variable, such as *Show badge*, plus an Action that shows 
 
 ## 6. Undo a change
 
-Undo is your safety net for everything the agent does. Press ++ctrl+z++ (++cmd+z++ on macOS) once.
-
-**What you see**:
-
-- The toggle variable and its Action are gone from the Variables and Actions panels: each change the agent makes is one undo step.
+Undo is your safety net: everything the agent changes can be undone. Press ++ctrl+z++ (++cmd+z++ on macOS) until the toggle variable and its Action are gone from the Variables and Actions panels.
 
 Send the request from step 5 again to bring the toggle back. When a result is off, undo and rephrase rather than asking for a fix on top.
-
-A request that makes several changes, such as making a layout responsive, takes one undo per change.
 
 ## 7. Add a social media layout
 
@@ -125,7 +121,7 @@ Everything you built is a regular part of the template: variables, an Action, a 
 - **Name things**: it makes every later request clearer.
 - **Far-reaching changes**: the agent asks first, such as before renaming several frames.
 - **Actions**: changed Actions are listed under the reply.
-- **Undo**: each change is one undo step.
+- **Undo**: everything the agent changes can be undone.
 
 ## Next steps
 

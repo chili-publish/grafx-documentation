@@ -53,7 +53,7 @@ A question ends the turn, after the agent has done every part that does not depe
 
 ## The agent asks before it breaks something
 
-Before a change that reaches further than it looks, the agent asks and names what is affected. A typed "yes" works as well as a chip.
+Before a change that reaches further than it looks, the agent asks and names what is affected. These choice chips are in English. A typed answer works as well as a chip, in your own language.
 
 | Change | Why the agent asks |
 |---|---|
@@ -97,7 +97,7 @@ Before it designs on a template without a Brand Kit, the agent proposes a kit fr
 ## Stop and undo
 
 - **Stop**: shown while a turn runs. It ends the turn and puts your request back in the text box. What already landed on the canvas stays.
-- **Undo**: each change the agent makes is a **single undo step**, from one frame to a complete design: ++ctrl+z++ (++cmd+z++ on macOS). A turn with more than one change, such as a design and a fix, takes one undo per change, also when you stopped it.
+- **Undo**: everything the agent changes can be undone with ++ctrl+z++ (++cmd+z++ on macOS), also after you stopped a turn. Press it until the template is back where you want it.
 - **Failed step**: a step that fails rolls itself back, so the template is never left half-changed. The agent then tries another way.
 - **Lost connection**: the chat retries, then ends the turn with an error. Undo reverts what landed before that.
 - **Continue**: when a turn needs more steps than one turn allows, a warning offers a **Continue** option.

@@ -187,7 +187,7 @@ See the [design from scratch guide](/GraFx-Genie/design-agent/design-from-scratc
 | You want to | Do |
 |---|---|
 | Stop a running turn | Click **Stop**. Your request returns to the text box. |
-| Undo a change | ++ctrl+z++ / ++cmd+z++, one step per change the agent made. |
+| Undo a change | ++ctrl+z++ / ++cmd+z++. Everything the agent changed can be undone. |
 | Repeat an earlier prompt | ++up++ / ++down++ in the text box. |
 | Start over | **Clear chat history** in the **…** menu. Your template stays as it is. |
 

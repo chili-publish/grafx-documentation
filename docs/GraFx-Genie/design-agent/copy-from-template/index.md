@@ -22,9 +22,9 @@ When several templates in your environment match the name, the agent asks which,
 
 > Copy the frames of the *A4 portrait* layout of *Summer leaflet* onto this layout.
 
-> Copy the fade animation from the *Story* layout of *Summer leaflet* to the *Story* layout.
+> Copy the animations from the *Story* layout of *Summer leaflet* to the *Story* layout.
 
-Copy **variables, layouts, frames, animations and Actions**, by name or all of a kind. What you name brings what it needs:
+Copy **variables, layouts, frames and Actions** by name or all of a kind, and **animations** per layout. What you name brings what it needs:
 
 - **An Action**: the frames and variables it uses.
 - **A text frame**: the variables in its text.
@@ -35,6 +35,7 @@ Copy **variables, layouts, frames, animations and Actions**, by name or all of a
 | Frames | Onto the layout you name, else the selected one. Scaled to fit and centered, with font sizes, strokes and corners. |
 | Images in frames | Keep their asset when this template uses the same media connector. Otherwise the frame is empty. |
 | Image variables | Their connector, else your environment's default media connector. |
+| Animations | Every frame animation on the layout you name. Each goes onto the frame with the same name in this template, or a frame copied in the same request. A frame without a match gets none. |
 | Actions | Work in Run mode, like any Action. The chat lists them under the reply. |
 | Into a component | The agent leaves out what a component can't hold. |
 
@@ -47,7 +48,7 @@ For each variable, layout, frame or Action name this template already has, the a
 
 ## Check the result
 
-The reply lists what came across, what was renamed or scaled, and what didn't, and why. The whole copy is **one undo step**: ++ctrl+z++ (++cmd+z++ on macOS) removes it.
+The reply lists what came across, what was renamed or scaled, and what didn't, and why. It does not list a frame whose animation found no match, so play the animation to check. To remove the copy, undo it with ++ctrl+z++ (++cmd+z++ on macOS).
 
 !!! warning "One source per request"
     The agent opens one other template or component per request. To copy from two, ask for the first, then the second.
