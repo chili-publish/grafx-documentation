@@ -1,79 +1,69 @@
 # Custom skills
 
-The [Design Agent](/GraFx-Genie/design-agent/) knows GraFx Studio. It does not know that your campaigns always ship in six formats, that every print layout needs a QR code bottom-right, that image variables must point at the `Campaigns/Approved` folder of your DAM, or that the words "Transition zone" mean something specific in your stores. **Custom skills** are how you teach it.
+The [Design Agent](/GraFx-Genie/design-agent/) knows GraFx Studio, but not your way of working. **Custom skills** teach it: that your campaigns ship in six formats, that print layouts need a QR code bottom-right, or which digital asset management (DAM) folder holds approved images.
 
-A skill is a reusable instruction, written in plain language, about *how* the agent should carry out a kind of task in your environment. The agent reads the skills of the environment at the start of every session, picks the ones that match what you ask, and follows them. Think of a skill as a page of your design-system handbook, written for the agent.
-
-## What a skill is good for
-
-Skills shine for anything you would otherwise repeat in every chat:
-
-- **Layout sets.** "For a *Seasonal* campaign, add these layouts: A4 portrait, A3 portrait, 1080×1080, 1080×1920, Full HD landscape (animated). Landscape layouts put the image on the left."
-- **Variable and naming conventions.** How variables are named and grouped, which ones are always required, what goes into the description.
-- **Image selection guidance.** Which DAM folder, which subject types, when a lifestyle image is appropriate and when a packshot.
-- **Connector guidance.** How a custom media or data connector is organized: folder structure, metadata fields, the column that holds the price.
-- **Tone of voice.** How placeholder and default copy should sound.
-- **Organization-specific vocabulary.** For example the in-store zones a retailer uses (*Transition*, *Impulse*, *Destination*) and what each means for the design.
-- **Hard rules.** Legal copy that must be present on print layouts, logo clear space, elements that must never be variable.
-
-A skill is not the place for a single one-line preference you can simply type in the chat, nor for a one-off task. It is for rules and procedures that recur.
-
-Skills complement [Brand Kit descriptions](/GraFx-Genie/design-agent/brand-kit-descriptions/): a description explains one element, a skill explains a way of working.
+For what a skill is and when to use one, see [Skills](/CHILI-GraFx/concepts/skills/).
 
 ## Where skills live
 
 ![Skills](skills.png){.screenshot-full}
 
-Skills are a platform concept, see [Skills](/CHILI-GraFx/concepts/skills/). Subscription Admins and Environment Admins manage them per environment in **Environment settings › Skills**: see [Manage skills](/CHILI-GraFx/guides/manage-skills/) for creating, editing, enabling, importing, exporting and deleting skills, and for the field limits. Every environment can hold up to **10** skills.
+Subscription Admins and Environment Admins manage skills in **Environment settings › Skills**, up to **10** per environment. See [Manage skills](/CHILI-GraFx/guides/manage-skills/).
 
-Each skill has a **name**, a **description** and **instructions**. The agent reads the names and descriptions of all enabled skills on every prompt to decide which ones to load, then follows the instructions of the skills it loaded. The description is the trigger: the more specific it is, the more reliably the skill is picked up.
+How the agent uses skills:
 
-The agent reads the skills when a template is opened. Reopen the template to pick up a new or changed skill.
+- **Three parts**: a **name**, a **description** that says *when* to apply the skill, and **instructions** that say *how*.
+- **Every message**: the agent gets all enabled skills. It applies each skill whose description fits the request, several at once if needed, follows the instructions and checks its result against them.
+- **Size limit**: the instructions of all enabled skills together can run to 40,000 characters. Past that, a skill reaches the agent with its name and description only. Disable the skills you don't use.
+- **Loading**: the agent reads skills when you open a template. Reopen the template to pick up a new or changed skill.
 
 ## Let GraFx Genie write the skill
 
-When you create a skill in environment settings, you can describe what it should do in your own words, as if you were briefing a colleague, and let GraFx Genie generate the name, description and Markdown instructions. Concrete facts (folder names, sizes, field names, counts) are copied into the skill as you wrote them, and the result is grounded in what the agent can actually do in GraFx Studio and in the documentation. The prompt you typed is stored with the skill (it is not shown in the UI), so a later edit with **Edit skill with GraFx Genie** knows where the skill came from.
+When you create a skill, brief GraFx Genie in your own words, as you would a colleague. It writes the name, description and Markdown instructions:
+
+- **Your facts stay exact**: GraFx Genie copies folder names, sizes, field names and counts as you wrote them.
+- **Grounded**: the result follows what the agent can do in GraFx Studio and the documentation.
+- **Your brief is kept**: GraFx Genie stores it with the skill but does not show it. A later **Edit skill with GraFx Genie** knows where the skill came from.
 
 ![Skills](skill1.png){.screenshot-full}
 
 ![Skills](skill2.png){.screenshot-full}
 
 !!! info "Facts the agent can look up are not baked in"
-    When your brief mentions things the agent can read at runtime (the available layout presets, the deployed connectors, the Brand Kit colors, the templates in the environment), the generated skill instructs the agent to look them up rather than hard-coding a list that would go stale.
+    If your brief mentions layout presets, deployed connectors, Brand Kit colors or the environment's templates, the skill tells the agent to look them up. A hard-coded list would go stale.
 
-    Requests that would expose how the agent works internally are refused. "Explain how a media connector is structured" is fine; "list all the steps the agent takes" is not.
+    GraFx Genie refuses requests that would expose how the agent works internally. "Explain how a media connector is structured" is fine; "list all the steps the agent takes" is not.
 
 ## Best practices for custom skills
 
-The agent decides which skills to load from their **name and description**, then follows the **instructions**. A skill with a vague description is never picked up; one with vague instructions is picked up and ignored.
+The agent picks a skill by its **name and description**, then follows its **instructions**. A vague description makes a skill apply at the wrong time, or not at all. Vague instructions make the agent apply it loosely.
 
-**Name and description: say when.** Not "Layouts" but "Campaign layout set — use when asked to add layouts for a seasonal or promo campaign". List the phrasings people use: "add the campaign formats", "make all the sizes", "prepare for the November campaign".
+- **Say when**: not "Layouts" but "Campaign layout set — use when asked to add layouts for a seasonal or promo campaign". Add the phrasings people use: "add the campaign formats", "make all the sizes".
+- **Say how, in order**: numbered steps for procedures, bullets for rules, a table for sizes. The agent works top to bottom.
+- **Be concrete**: "Reasonable margins" is a guess; "12 mm on print, 48 px on digital" is an instruction. Use exact layout names, folder paths and variable names too.
+- **Say what not to do**: "Never make the legal disclaimer a variable." Negative rules prevent the costliest mistakes.
+- **Name Brand Kit elements**: "Use *Price Red* for discount badges" works if the kit has a color called Price Red. Keep skills and kit in sync.
+- **One topic per skill**: layout set, image selection, naming. Small skills trigger more reliably and are easier to maintain. With a cap of 10, group rules by topic, not by campaign.
+- **Name the trigger for style skills**: "Apply whenever you write or change copy" covers every request that writes text. "Tone of voice" alone leaves the agent to guess.
+- **Scope it**: a skill applies only to what it says it is for. Add "for templates of the *FreshMart* brand", and the agent leaves it out on other brands' templates.
+- **Test in the chat**: ask for the task and check the canvas. Not picked up? Sharpen the description. A step wrong? Sharpen that step.
 
-**Instructions: say how, in order.** Numbered steps for procedures, bullet lists for rules, a table for sizes. The agent works through a skill top to bottom.
+!!! warning "A skill shapes how the agent works, not what it does"
+    A skill decides which styles, colors, folders or checks the agent uses for your request. It never makes the agent:
 
-**Be concrete.** Exact sizes in mm or px, exact layout names, exact DAM folder paths, exact variable names. "Reasonable margins" is a guess; "12 mm on print, 48 px on digital" is an instruction.
+    - add web addresses, connectors, data mappings, Actions or data flows you did not ask for in the chat;
+    - remove something you did not ask to remove.
 
-**Say what not to do.** "Never make the legal disclaimer a variable." "Do not add animation to print layouts." Negative rules prevent the most expensive mistakes.
-
-**Refer to Brand Kit elements by name.** "Use *Price Red* for discount badges" works when the kit has a color called Price Red. Keep skills and kit in sync.
-
-**One topic per skill.** A skill for the campaign layout set, one for image selection, one for naming. Smaller skills trigger more reliably and are easier to maintain than one large handbook. With a cap of 10, group related rules by topic rather than by campaign.
-
-**Expect style skills to be applied on request.** A skill about tone of voice or general style is picked up when a request matches it. Mention the style in the chat ("write the placeholder copy, use our tone of voice") if you want to be sure.
-
-**Where a skill overlaps with the agent's built-in way of working, the built-in behavior generally wins.** Skills are for adding your rules, not for overriding how GraFx Studio features work.
-
-**Test in the chat.** After saving, ask the agent for the task the skill covers and check the canvas. If it did not pick the skill up, sharpen the description. If it picked it up and got a step wrong, sharpen that step.
+    If a skill tells the agent to ask you something, the agent first does the work it can, then asks. Use skills to add your rules, not to override how GraFx Studio features work.
 
 ## Example skills
 
 ### Campaign layout set
 
-**Name:** Campaign layout set
+- **Name**: Campaign layout set
+- **Description**: Use when asked to add, create or prepare the layouts, formats or sizes for a campaign (seasonal, promo, weekly offers), or when asked for "all the formats". Defines which layouts a campaign needs and how each one is arranged.
 
-**Description:** Use when asked to add, create or prepare the layouts, formats or sizes for a campaign (seasonal, promo, weekly offers), or when asked for "all the formats". Defines which layouts a campaign needs and how each one is arranged.
-
-**Instructions:**
+**Instructions**:
 
 ```markdown
 # Campaign layout set
@@ -112,11 +102,10 @@ Use the layout preset where one exists; otherwise create a custom size.
 
 ### Image selection
 
-**Name:** Image selection from the DAM
+- **Name**: Image selection from the DAM
+- **Description**: Use when asked to add, link, replace or choose images, lifestyle photography or packshots, or to make an image editable. Explains where approved imagery lives and how to pick it.
 
-**Description:** Use when asked to add, link, replace or choose images, lifestyle photography or packshots, or to make an image editable. Explains where approved imagery lives and how to pick it.
-
-**Instructions:**
+**Instructions**:
 
 ```markdown
 # Image selection
@@ -134,11 +123,10 @@ Use the layout preset where one exists; otherwise create a custom size.
 
 ### Naming and variables
 
-**Name:** Variable naming and grouping
+- **Name**: Variable naming and grouping
+- **Description**: Use whenever variables are created, renamed, grouped or made editable. Defines naming, grouping, defaults and descriptions.
 
-**Description:** Use whenever variables are created, renamed, grouped or made editable. Defines naming, grouping, defaults and descriptions.
-
-**Instructions:**
+**Instructions**:
 
 ```markdown
 # Variables
