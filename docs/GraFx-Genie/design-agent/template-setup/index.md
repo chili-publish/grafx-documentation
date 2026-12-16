@@ -1,82 +1,90 @@
 # Prepare your template for the Design Agent
 
-The [Design Agent](/GraFx-Genie/design-agent/) works on any template as is. It works better with context, and this page is about giving it that context. The agent does not see your screen. It reads the template the way the GraFx Studio SDK exposes it: the names of layouts, frames and variables, the Brand Kit imported in the template, its colors, text styles, media and components, the data source, the Actions. The better that structure describes itself, the better the agent's work. This page explains what the agent reads, and how to set a template up so it reads well, whether you adapt an existing design or start from a blank page.
+The [Design Agent](/GraFx-Genie/design-agent/) works on any template as is, but it works better with context. It reads the template's structure, not your screen: the better that structure describes itself, the better the agent's work.
 
 ## What the agent reads
 
 | In the template | What the agent uses it for |
 |---|---|
-| **Brand Kit** (colors, fonts, media, paragraph and character styles, components) and their [descriptions](/GraFx-Genie/design-agent/brand-kit-descriptions/) | The palette it designs with. The agent uses Brand Kit elements instead of inventing values, and the descriptions tell it which element fits which purpose. |
-| **Layout tree**: names, parent/child structure, sizes, intent (print, digital static, digital animated), the selected layout | Knowing which layout it is working on, and which layouts exist when you ask it to add or copy one. |
-| **Frames**: names, type (text, image, shape, barcode, component), position, size, constraints, per-layout anchoring, auto-grow and copyfitting | Finding "the headline" or "the lifestyle image", placing new frames sensibly, making layouts responsive. |
-| **Variables**: names, types, groups, [descriptions](/GraFx-Studio/guides/template-variables/define/#description), image folders and connectors | Reusing what exists rather than creating duplicates, and knowing what a variable is for. |
-| **Actions** and their triggers | Explaining the template, changing existing logic, checking what refers to a frame or variable before deleting it. |
-| **Media connectors** and **data connectors** deployed in the environment | Linking image variables to a DAM, configuring batch output. |
-| **Canvas presets** of the environment | Adding layouts by preset name ("add an A4 portrait layout"). |
-| **Pages** and **animation** on animated layouts | Managing physical pages, and animating frames. |
+| **Brand Kit**: colors, fonts, media, paragraph and character styles, components, and their [descriptions](/GraFx-Genie/design-agent/brand-kit-descriptions/) | The palette it designs with, instead of invented values. Descriptions say which element fits which purpose. |
+| **Layout tree**: names, parent/child structure, sizes, intent (print, digital static, digital animated), the selected layout | Which layout it works on, and which layouts exist. |
+| **Frames**: names, type (text, image, shape, barcode, component), position, size, constraints, per-layout anchoring, auto-grow and copyfitting | Finding "the headline", placing new frames, making layouts responsive. |
+| **Variables**: names, types, groups, [descriptions](/GraFx-Studio/guides/template-variables/define/#description), image folders and connectors | Reusing what exists, and knowing what a variable is for. |
+| **Actions** and their triggers | Explaining and changing logic, and checking which Actions refer to a frame or variable before deleting it. |
+| **Media connectors** and **data connectors** in the environment | Linking image variables to a digital asset management (DAM) system, configuring batch output. |
+| **Layout presets** of the environment | Adding layouts by preset name ("add an A4 portrait layout"). |
+| **Brand Kits**, **templates** and the **component library** of the environment | Proposing or applying a Brand Kit, and copying from a template or library component you name. |
+| **Pages**, and **animation** on animated layouts | Managing physical pages, and animating frames. |
 
-On top of the template, the agent is guided by your environment's [custom skills](/GraFx-Genie/design-agent/skills/) and, for how-to questions, by the GraFx documentation.
+The agent also follows your environment's [custom skills](/GraFx-Genie/design-agent/skills/), and answers how-to questions from the GraFx documentation.
 
 ## Import a Brand Kit
 
-The Brand Kit is the agent's single source of truth for everything visual. A template without colors and text styles cannot be designed on: the design pipeline refuses to compose when it has no palette to work from.
+The Brand Kit is the agent's single source of truth for everything visual: text styles by role, and linked kit colors. Before it designs on a template without a kit, the agent proposes one. See [Brand Kit first](/GraFx-Genie/design-agent/how-it-works/#brand-kit-first).
 
-1. Create the Brand Kit in [GraFx Brand Kits](/GraFx-Brand-Kits/guides/create/): colors, fonts, media (logos, lifestyle imagery, badges), paragraph and character styles, and the components the brand uses.
-2. [Import it in the template](/GraFx-Studio/guides/brandkits/#import-a-brand-kit) from the Brand Kit panel in GraFx Studio. Keep auto-sync on, so a kit update reaches the template without re-importing.
-3. Give elements a [description](/GraFx-Genie/design-agent/brand-kit-descriptions/) that says when to use them. "Primary" is a name; "main brand color, use for headlines and the background of price badges" is an instruction.
+1. **Create** the Brand Kit in [GraFx Brand Kits](/GraFx-Brand-Kits/guides/create/), with the colors, fonts, media (logos, lifestyle imagery, badges), styles and components the brand uses.
+2. **Import** it [in the template](/GraFx-Studio/guides/brandkits/#import-a-brand-kit) from the Brand Kit panel, or ask the agent: "apply the *Spring* Brand Kit". Keep auto-sync on, so kit updates reach the template without re-importing.
+3. **Describe** each element: say when to use it. "Primary" is a name; "main brand color, use for headlines and price badge backgrounds" is an instruction. See [Brand Kit descriptions](/GraFx-Genie/design-agent/brand-kit-descriptions/).
 
-The agent takes colors, media, text styles and components from the Brand Kit imported in the template. If the template has local colors and styles as well, those are visible to the agent too, but the Brand Kit is what makes its choices consistent across templates.
+The agent also sees local colors and styles, but only the Brand Kit keeps its choices consistent across templates.
 
 ## Name things the way you would say them
 
-The agent finds frames, layouts and variables by name. A frame called `Rectangle 12` is hard to refer to; `Price badge` is easy. Before you start, or as a first request to the agent itself, rename the elements you will talk about:
+The agent finds frames, layouts and variables by name. `Rectangle 12` is hard to refer to; `Price badge` is easy. Rename what you will talk about:
 
-- Frames: `Headline`, `Subhead`, `Lifestyle image`, `Logo`, `Legal disclaimer`, `Promo badge`.
-- Layouts: `A4 portrait`, `Instagram square`, `Digital signage landscape`.
-- Variables: `Headline`, `Discount badge`, `Lifestyle` — and a short [description](/GraFx-Studio/guides/template-variables/define/#description) when the name alone does not say what it is for. The agent reads variable descriptions, and writes one when it creates a variable.
+- **Frames**: `Headline`, `Subhead`, `Lifestyle image`, `Logo`, `Legal disclaimer`, `Promo badge`.
+- **Layouts**: `A4 portrait`, `Instagram square`, `Digital signage landscape`.
+- **Variables**: `Headline`, `Discount badge`, `Lifestyle`. Add a short [description](/GraFx-Studio/guides/template-variables/define/#description) when the name does not say what the variable is for. The agent reads it, and writes one for a new variable whose purpose it knows.
 
-Two frames or Actions with the same name make the agent ask which one you meant. Unique, descriptive names keep the conversation short.
+Keep names unique: two frames or Actions with the same name make the agent ask which one you meant.
 
 !!! tip "Let the agent name things"
     "Rename the frames to describe what they contain" is a valid first request on a freshly imported design. Review the result in the Layers panel.
 
 ## Structure the layouts
 
-The agent works on the **selected layout** unless you name another one. Select the layout you want to change before you ask, or say it: "on the landscape layouts, move the image to the left".
+The agent works on the **selected layout**, and in a multi-page document the selected page. Select what you want to change before you ask, or name it: "on the landscape layouts, move the image to the left".
 
-- Keep the root layout as the master. Child layouts inherit its size and frames; the root is never deleted by the agent.
-- Set the [layout intent](/GraFx-Studio/concepts/layout-intent/) correctly. Animation is only applied on digital animated layouts, bleed only on print layouts; the agent checks and reports instead of switching intent on its own.
-- [Layout presets](/GraFx-Studio/guides/layouts/#reference-available-layout-preset-sizes) let you add layouts by name. A slightly wrong name ("A4 landscape" where the preset is "A4 Landscape") comes back with a did-you-mean.
+- **Root layout**: keep it as the default layout. Child layouts inherit its size and frames. The agent never deletes the root.
+- **[Layout intent](/GraFx-Studio/concepts/layout-intent/)**: set it correctly. The agent applies animation only on digital animated layouts, and bleed only on print layouts. Asked to animate a print or static layout, it asks before it switches the layout to animated.
+- **[Layout presets](/GraFx-Studio/guides/layouts/#reference-available-layout-preset-sizes)**: add layouts by name. "Add an Instagram story" uses your environment's preset as it is, with its unit, size, bleed and intent.
 
 ## Make frames behave per layout
 
-A design that must work across formats needs anchoring, auto-grow and copyfitting. You can set these yourself, or ask the agent to "make this layout responsive": it takes a snapshot, applies anchors, auto-grow and copyfit where appropriate, resizes the page to a few test sizes to check, restores the original size, and corrects what did not hold. See [Anchoring](/GraFx-Studio/concepts/anchoring/) for the underlying concept.
+A design that must work across formats needs [anchoring](/GraFx-Studio/concepts/anchoring/), auto-grow and copyfitting. Set them yourself, or ask the agent to "make this layout responsive":
 
-Frames with [constraints](/GraFx-Studio/concepts/constraints/) (no move, no resize, no inline text edit) are respected and can be set through the chat, so the legal disclaimer stays where it is.
+- It anchors each frame by its role, and sets auto-grow and copyfitting where they fit.
+- It tests the layout at three other sizes and fixes what does not hold.
+- The layout keeps its size.
 
-## Components
+Frame [constraints](/GraFx-Studio/concepts/constraints/) (no move, no resize, no inline text edit) limit end users in Run mode, not the agent: asked to move or resize a locked frame, it does, as a Template Designer can. Set them through the chat to keep, for example, the legal disclaimer in place for end users.
 
-Components the agent should be able to place must be reachable by name. Add them to the Brand Kit (Brand Kit components carry a description that tells the agent when and how to use them) or keep them in the environment's component library. When a name matches only a platform component that is not in the kit, the agent says so and places it only after you agree. Component fields are mapped to template variables by name, so matching names between component variables and template variables save a mapping step.
+## Make components reachable
+
+The agent places components it can reach by name:
+
+- **In the Brand Kit**: a kit component's description tells the agent when and how to use it.
+- **Only in the component library**: the agent says so, and places the component after you agree.
+
+To map a component's fields, the agent creates a template variable per field, named after the field, or links a field to an existing variable you name.
 
 ## Set up for designing from scratch
 
-The agent can compose a complete page from a description. For that it needs a blank template that is nothing but a brand:
+To design a complete page from a description, the agent needs a blank template that is nothing but a brand:
 
-1. Create a new template in GraFx Studio and import the Brand Kit. Make sure the kit has at least a set of colors, a paragraph style for headlines and one for body copy, the logo as media, and descriptions on all of them.
-2. Set the root layout to the size and intent of the first format you want ("A4 portrait, print"), or let the agent do that: "create a leaflet page, A4 portrait, with 3 mm bleed".
-3. Add the components you want the agent to use (price tags, promo badges, product cards) to the Brand Kit, with descriptions.
-4. Describe the page. The agent gathers the brand context, composes a plan, measures text so it fits, places the frames and reports back. Image frames are filled with a fitting asset from the kit.
-
-The [design from scratch guide](/GraFx-Genie/design-agent/design-from-scratch/) walks through a full example.
+1. **Template and kit**: create a new template in GraFx Studio and import the Brand Kit. The kit needs at least a set of colors, a paragraph style for headlines and one for body copy, and the logo as media, all with descriptions.
+2. **Root layout**: set it to the size and intent of the first format ("A4 portrait, print"), or let the agent do it: "create a leaflet page, A4 portrait, with 3 mm bleed".
+3. **Components**: add the ones the agent should use, such as price tags, promo badges and product cards, to the Brand Kit, with descriptions.
+4. **Describe the page**: the agent designs it with the kit's styles, colors, media and logo. The [design from scratch guide](/GraFx-Genie/design-agent/design-from-scratch/) walks through a full example.
 
 ## Checklist
 
 Before a longer session with the agent:
 
 - Brand Kit imported, auto-sync on
-- Colors, media, text styles and components in the kit have descriptions
-- Frames, layouts and variables have names you would use in a sentence
-- Variables that are not self-explanatory have a description
-- Layout intents are correct (print / digital static / digital animated)
-- The layout you want to change is selected
-- Environment [custom skills](/GraFx-Genie/design-agent/skills/) cover your recurring rules (which layouts a campaign needs, how to pick imagery, naming conventions)
+- Kit colors, media, text styles and components described
+- Frames, layouts and variables named as you would say them
+- Variables that are not self-explanatory described
+- Layout intents correct
+- The layout to change selected, and in a multi-page document the page too
+- [Custom skills](/GraFx-Genie/design-agent/skills/) for your recurring rules, such as campaign layouts, imagery and naming

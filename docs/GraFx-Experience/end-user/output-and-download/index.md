@@ -43,6 +43,8 @@ Enter the number of prints you need for each layout. If you entered multiple del
 
 Review the full order summary and click **Place order** to send it to the production partner.
 
+When your portal orders print through Grip, a confirmation window opens before the order is sent. Check the quantities, delivery options, and costs, then accept to continue. The order is only sent once you accept.
+
 ![The order review screen showing the selected layouts, delivery addresses, quantities per address, and the Place order button](ge16.png){.screenshot-full}
 
 ## Tracking orders
@@ -57,3 +59,7 @@ From this page you can:
 - Cancel individual layouts within an order
 
 The production partner receives a notification when an order is placed and can update the status as the order progresses.
+
+## When a preview or download fails
+
+When a preview or download fails, open the failed item to read why. Use the reason to fix your project, or share it with your admin if you need help. See [Outputs](/GraFx-Experience/admin/outputs/#who-sees-why-something-failed).
