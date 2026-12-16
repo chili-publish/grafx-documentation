@@ -52,7 +52,7 @@ const { authToken, extensionDetails, designTokens } = await sdk.connect({
 - Fields the page doesn't provide are `null`. For example, **Admin Console** pages have no `spaceId` or `pageId`.
 
 !!! tip "React apps"
-    Wrap your app in a provider that connects once, shows the UI only after the handshake, and calls `destroy()` on `pagehide`. See [Building a React extension](https://github.com/chili-publish/experience-extension-sdk/blob/main/docs/react-guide.md).
+    Wrap your app in a provider that connects once, shows the UI only after the handshake, and calls `destroy()` on `pagehide`. See [Building a React extension](https://github.com/chili-publish/grafx-experience-extension-sdk/blob/main/docs/react-guide.md).
 
 ## Step 3: Call the platform API
 
@@ -77,14 +77,14 @@ You host the app yourself, or your customer or a third party hosts it. CHILI Gra
 
 GraFx Experience loads your app from the **Base URL** and adds a `tenantUrl` parameter with the portal's address. The SDK only accepts messages from that address.
 
-When your app changes route, call `emitNavigationChange` so the portal knows. See [Navigation](https://github.com/chili-publish/experience-extension-sdk/blob/main/docs/flows.md#navigation).
+When your app changes route, call `emitNavigationChange` so the portal knows. See [Navigation](https://github.com/chili-publish/grafx-experience-extension-sdk/blob/main/docs/flows.md#navigation).
 
 ## Further reading
 
 | Resource | Covers |
 |---|---|
-| [Building a React extension](https://github.com/chili-publish/experience-extension-sdk/blob/main/docs/react-guide.md) | Provider, handshake, API calls, navigation |
-| [Flows](https://github.com/chili-publish/experience-extension-sdk/blob/main/docs/flows.md) | Handshake, design tokens, `apiCall`, token refresh, page settings, navigation |
-| [Embedding](https://github.com/chili-publish/experience-extension-sdk/blob/main/docs/embedding.md) | How GraFx Experience embeds your app |
-| [SDK API reference](https://chili-publish.github.io/experience-extension-sdk/) | Classes, interfaces, and payloads |
+| [Building a React extension](https://github.com/chili-publish/grafx-experience-extension-sdk/blob/main/docs/react-guide.md) | Provider, handshake, API calls, navigation |
+| [Flows](https://github.com/chili-publish/grafx-experience-extension-sdk/blob/main/docs/flows.md) | Handshake, design tokens, `apiCall`, token refresh, page settings, navigation |
+| [Embedding](https://github.com/chili-publish/grafx-experience-extension-sdk/blob/main/docs/embedding.md) | How GraFx Experience embeds your app |
+| [SDK API reference](https://github.com/chili-publish/grafx-experience-extension-sdk) | Classes, interfaces, and payloads |
 | [npm package](https://www.npmjs.com/package/@kadanza/extension-sdk) | Installation and versions |
