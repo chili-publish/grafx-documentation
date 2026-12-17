@@ -15,21 +15,10 @@ Figma is a great place to design, but it isn't built to produce hundreds of vari
 
 ## How to install the plugin
 
-### Option 1 — Official Figma store
+Get the plugin from the official [Figma Community](https://www.figma.com/community/plugin/1701554830934147532/grafx-studio-exporter) store:
 
-Get the plugin from the official Figma store.
-
-!!! note "Store link"
-    The link will be provided as soon as the plugin is published.
-
-### Option 2 — Zip from storage
-
-Get the plugin from the [GraFx Studio plugin downloads](/GraFx-Studio/convert/downloads/) page.
-
-The download is a `.zip` file — `GraFxStudioExporter_Figma_1.0.0.zip`. Unpack it, then add it to Figma as a local plugin.
-
-!!! note "Version-specific download"
-    Unlike the Adobe plugins, the Figma zip points at a specific version (`1.0.0`). When a new build is released, the download link changes with it. Installing from the Figma store is separate from this zip.
+- Open [GraFx Studio Exporter on Figma Community](https://www.figma.com/community/plugin/1701554830934147532/grafx-studio-exporter), or search for **GraFx Studio Exporter** in Figma's **Plugins** menu
+- Save or run the plugin in Figma so it is available from Figma's quick actions and **Plugins** menu
 
 ## How to convert a document
 
