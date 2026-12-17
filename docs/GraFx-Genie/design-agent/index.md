@@ -14,7 +14,7 @@ You stay in control: the result is the same kind of template you would build by 
 
 Three things to know before you start:
 
-- **If you can do it in the interface, you can ask for it**: layouts, pages, frames, text, variables, Actions, animation, Brand Kit, media, components, data sources and barcodes. See [what the Design Agent supports](/GraFx-Genie/design-agent/capabilities/).
+- **If you can do it in the interface, you can ask for it**: layouts, pages, frames, text, variables, Actions, animation, Brand Kit, media, components, data sources and barcodes. See [what you can ask](/GraFx-Genie/design-agent/commands/).
 - **It only does what you ask**: it does not tidy up, optimize or add things on its own. Ask for a plan if you want suggestions.
 - **Context makes it better**: it works on any template, and [Brand Kit descriptions](/GraFx-Genie/design-agent/brand-kit-descriptions/), [variable descriptions](/GraFx-Studio/guides/template-variables/define/#description) and [custom skills](/GraFx-Genie/design-agent/skills/) bring its first result closer to what you meant.
 
@@ -58,7 +58,6 @@ Most teams start at 1 to learn what the agent does, and move to 3 for the work t
 - [Custom skills](/GraFx-Genie/design-agent/skills/): your own instructions, per environment.
 - Guides: [adapt an existing design](/GraFx-Genie/design-agent/adapt-a-design/), [design from scratch](/GraFx-Genie/design-agent/design-from-scratch/), [set up batch output](/GraFx-Genie/design-agent/data-source/), [let end users pick images from a folder](/GraFx-Genie/design-agent/image-variables/) and [copy from another template](/GraFx-Genie/design-agent/copy-from-template/).
 - [What you can ask](/GraFx-Genie/design-agent/commands/): requests by area.
-- [Capabilities](/GraFx-Genie/design-agent/capabilities/): which GraFx Studio features the agent supports.
 - [Availability and usage](/GraFx-Genie/design-agent/manage/): requirements, opt-out, roles and usage.
 
 ## What the Design Agent is not
@@ -76,7 +75,7 @@ It does not:
 !!! warning "Known limitations"
     - The same prompt can give different results. Check the outcome on the canvas; the template is fully editable.
     - The agent places images from the Brand Kit or a media connector only, not from a web address. Add the image to GraFx Media or your DAM first.
-    - Some settings are out of the agent's reach, such as private data and a manual image crop. The agent tells you, and you make that change by hand. See [what the Design Agent supports](/GraFx-Genie/design-agent/capabilities/).
+    - When a change is out of the agent's reach, it tells you, and you make that change by hand in GraFx Studio.
 
 ## Where to find it
 

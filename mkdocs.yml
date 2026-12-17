@@ -75,7 +75,8 @@ plugins:
         'GraFx-Studio/releasenotes.md': 'release-notes/index.md'
         'releasenotes/index.md': 'release-notes/index.md'
         'release-notes/experimental/index.md': 'release-notes/feature-maturity/index.md'
-        'GraFx-Genie/design-agent/beta-status/index.md': 'GraFx-Genie/design-agent/capabilities/index.md'
+        'GraFx-Genie/design-agent/beta-status/index.md': 'GraFx-Genie/design-agent/commands/index.md'
+        'GraFx-Genie/design-agent/capabilities/index.md': 'GraFx-Genie/design-agent/commands/index.md'
         'GraFx-Experience/concepts/chili-grafx-extension/index.md': 'GraFx-Experience/concepts/chili-grafx/index.md'
         # 'release-notes/index.md': 'platform-updates/index.md'
   - search
@@ -455,7 +456,6 @@ nav:
             - 'Guide: images from a folder':    'GraFx-Genie/design-agent/image-variables/index.md'
             - 'Guide: copy from a template':    'GraFx-Genie/design-agent/copy-from-template/index.md'
             - 'What you can ask':               'GraFx-Genie/design-agent/commands/index.md'
-            - 'Capabilities':                   'GraFx-Genie/design-agent/capabilities/index.md'
             - 'Availability and usage':         'GraFx-Genie/design-agent/manage/index.md'
         - 'Smart Crop':                         'GraFx-Genie/concepts/smart-crop/index.md'
         - 'Actions':                            'GraFx-Genie/concepts/actions/index.md'

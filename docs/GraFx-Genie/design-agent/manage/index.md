@@ -2,7 +2,7 @@
 
 ## Availability
 
-The [Design Agent](/GraFx-Genie/design-agent/) is available to users with a Template Designer seat, in the GraFx Studio template and component workspace. It is part of the product, not a [GraFx Labs](/CHILI-GraFx/concepts/grafx-labs/) experiment. See [what the Design Agent supports](/GraFx-Genie/design-agent/capabilities/).
+The [Design Agent](/GraFx-Genie/design-agent/) is available to users with a Template Designer seat, in the GraFx Studio template and component workspace. It is part of the product, not a [GraFx Labs](/CHILI-GraFx/concepts/grafx-labs/) experiment.
 
 ## Requirements
 
