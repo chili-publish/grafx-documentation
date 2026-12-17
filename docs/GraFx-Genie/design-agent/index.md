@@ -75,7 +75,6 @@ It does not:
 !!! warning "Known limitations"
     - The same prompt can give different results. Check the outcome on the canvas; the template is fully editable.
     - The agent places images from the Brand Kit or a media connector only, not from a web address. Add the image to GraFx Media or your DAM first.
-    - When a change is out of the agent's reach, it tells you, and you make that change by hand in GraFx Studio.
 
 ## Where to find it
 

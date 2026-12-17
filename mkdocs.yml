@@ -75,8 +75,6 @@ plugins:
         'GraFx-Studio/releasenotes.md': 'release-notes/index.md'
         'releasenotes/index.md': 'release-notes/index.md'
         'release-notes/experimental/index.md': 'release-notes/feature-maturity/index.md'
-        'GraFx-Genie/design-agent/beta-status/index.md': 'GraFx-Genie/design-agent/commands/index.md'
-        'GraFx-Genie/design-agent/capabilities/index.md': 'GraFx-Genie/design-agent/commands/index.md'
         'GraFx-Experience/concepts/chili-grafx-extension/index.md': 'GraFx-Experience/concepts/chili-grafx/index.md'
         # 'release-notes/index.md': 'platform-updates/index.md'
   - search
