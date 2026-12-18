@@ -92,7 +92,7 @@ In this scenario, the data originates **outside of CHILI GraFx's infrastructure*
 
 GraFx Experience is the branded, end-user-facing layer built on top of CHILI GraFx. Your organisation chooses to offer GraFx Experience as a front-end solution, allowing non-technical users — customers, sales teams, retailers — to personalise and generate output from pre-built templates.
 
-**GraFx Experience is currently available in one region only — Europe (EU).** This means that data handled within GraFx Experience is processed and stored in the EU, regardless of which region your CHILI GraFx environment is hosted in.
+**GraFx Experience is available in one region only — Europe (EU).** This means that data handled within GraFx Experience is processed and stored in the EU, regardless of which region your CHILI GraFx environment is hosted in.
 
 GraFx Experience and CHILI GraFx are two separate systems — data is not copied or replicated between them. GraFx Experience stores its own data (such as projects and user inputs) in the EU. When an end user triggers output generation, that request is sent to your CHILI GraFx environment (in your chosen region) to produce the result — but your CHILI GraFx environment does not permanently store the data entered in GraFx Experience.
 

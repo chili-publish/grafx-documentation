@@ -15,7 +15,7 @@ Extensions reach beyond the core, to the work around it:
 | **Channels** | More places to send content, such as advertising platforms, print, and in-store |
 | **Measure** | A connection to analytics tools |
 
-Each extension has its own page in the **Extensions** section. Today that is [Plainly](/GraFx-Experience/extensions/plainly/), for personalized video from Adobe After Effects templates.
+Each extension has its own page in the **Extensions** section: [Plainly](/GraFx-Experience/extensions/plainly/), for personalized video from Adobe After Effects templates.
 
 ## Native and custom extensions
 

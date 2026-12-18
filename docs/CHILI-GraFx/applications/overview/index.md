@@ -58,7 +58,7 @@ The AI assistant built into CHILI GraFx. GraFx Genie shows up in several places 
 !!! example "Experimental"
     Features in GraFx Labs are released for validation purposes. They can change or be removed at any time and are not covered by SLOs.
 
-An experimental area inside CHILI GraFx where new AI-driven capabilities are hosted and validated before becoming part of the production platform. Currently includes the Product Image Creator and Product Image Composer, powered by GraFx Genie.
+An experimental area inside CHILI GraFx where new AI-driven capabilities are hosted and validated before becoming part of the production platform. It includes the Product Image Creator and Product Image Composer, powered by GraFx Genie.
 
 [See GraFx Labs documentation](/CHILI-GraFx/concepts/grafx-labs/)
 

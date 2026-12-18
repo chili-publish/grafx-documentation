@@ -2,7 +2,7 @@
 
 !!! note "Requires Connector CLI 1.13.0 or later"
 
-    Support for multiple `*.ts` files in a connector project was added in Connector CLI 1.13.0.
+    A connector project with multiple `*.ts` files needs this version.
 
 ## Layout
 

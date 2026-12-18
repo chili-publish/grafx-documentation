@@ -115,7 +115,7 @@ export interface MediaPage {
 }
 ```
 
-Currently, only the `data` and `links.nextPage` properties are crucial for displaying image options in the built-in GUIs. The `pageSize` has no effect at present.
+Only the `data` and `links.nextPage` properties are crucial for displaying image options in the built-in GUIs. The `pageSize` has no effect.
 
 #### Notes on "query"
 
@@ -167,7 +167,7 @@ The sizes are recommended targets for the longest side, not required dimensions:
 - **Keep the same framing in every rendition.** Each rendition must show the full image with the same aspect ratio. Do not crop, letterbox or pad it. Studio stores crops and smart-crop areas relative to the image, so they land in the wrong place if the editor image (`highres`) and the output image (`fullres`) are framed differently.
 - **Keep files reasonable.** Very large `highres` renditions slow down the browser editor. Smart crop only uses renditions up to 10 MB: it tries `mediumres`, then `highres`, then `thumbnail`.
 
-`original` is also a valid `previewType`, but Studio does not request it today. If an integration calls `download` with `original` through the SDK, return the unmodified source file. Studio passes the bytes to the caller without decoding them, so the format rules below do not apply.
+`original` is also a valid `previewType`, but Studio does not request it. If an integration calls `download` with `original` through the SDK, return the unmodified source file. Studio passes the bytes to the caller without decoding them, so the format rules below do not apply.
 
 !!! note "Remember Custom UIs"
 

@@ -172,7 +172,7 @@ The plugin has been tested and is compatible with Adobe Photoshop 2025, 2026.
 | **Text Objects**       | Font (name and style)                     | ✅                |                                                    |
 |                        | Small Caps                               | ❌                | Converted to lowercase; preflight warning shown    |
 |                        | Text styles (character/inline mix)       | ⚠️                | May miss styles; avoid using both in same object   |
-|                        | Text columns                             | ✅                | Column layout text layers now supported            |
+|                        | Text columns                             | ✅                | Column layout text layers supported                |
 |                        | Bullet lists                             | ⚠️                | Exported; indentation may differ slightly          |
 |                        | Numbered lists                           | ⚠️                | Exported; exact numbered markers may not be preserved |
 | **Paragraph/Character Styles** | Automatic generation of styles   | ✅                | Generated for each text object                     |

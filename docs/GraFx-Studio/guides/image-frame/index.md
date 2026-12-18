@@ -78,7 +78,7 @@ This lets you open up flexibility where it makes sense, while keeping full contr
 
 ## Clipping mask
 
-Every image frame has a **clipping mask** that defines its visible silhouette. By default, the mask is a Rectangle without a stroke — visually identical to a regular image frame — so existing templates keep working unchanged. Changing the shape, adding a corner radius, or enabling a stroke is what produces a visible effect.
+Every image frame has a **clipping mask** that defines its visible silhouette. By default, the mask is a Rectangle without a stroke — visually identical to a regular image frame. Changing the shape, adding a corner radius, or enabling a stroke is what produces a visible effect.
 
 With a single image frame selected, the **Clipping mask** section appears in the property panel.
 

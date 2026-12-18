@@ -1,6 +1,6 @@
 # Available Barcodes
 
-Currently, these barcode types are supported by GraFx Studio.
+These barcode types are supported by GraFx Studio.
 
 | Barcode Type | Available |
 | --- | --- |

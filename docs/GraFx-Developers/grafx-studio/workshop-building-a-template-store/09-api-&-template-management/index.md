@@ -71,7 +71,7 @@ export async function getTemplateMetaData({ token, baseURL, environment, id }) {
 
 !!! note
 
-    Currently, the function returns a 500 error code when a template does not exist instead of the more appropriate 404, making it challenging to discern if the template is missing or if there's a server error.
+    The function returns a 500 error code when a template does not exist instead of the more appropriate 404, making it challenging to discern if the template is missing or if there's a server error.
 
 ## 3. Integrating Template Metadata
 

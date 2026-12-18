@@ -61,7 +61,7 @@ getCapabilities(): Media.MediaConnectorCapabilities {
 
 !!! note "Requirements"
 
-    The GraFx Studio currently requires at least `query` and `detail` to be set to `true` to make connector functional properly.
+    GraFx Studio requires at least `query` and `detail` to be set to `true` for the connector to work properly.
 
 ### Implementing the Query Method
 
@@ -171,7 +171,7 @@ connector-cli publish \
 
 !!! note "Grab the Connector ID"
 
-    Make sure to copy and save the resulting connector ID after publishing. Currently, there is no way to retrieve this ID later without using the Environment API.
+    Make sure to copy and save the resulting connector ID after publishing. You can only retrieve this ID later through the Environment API.
 
 ### Step 3: Enabling the connector
 

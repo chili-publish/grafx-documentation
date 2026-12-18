@@ -69,7 +69,7 @@ See also [CHILI publisher documentation](https://chilipublishdocs.atlassian.net/
 
 ### CHILI publish converters
 
-CHILI publisher, now GraFx Publisher is a smart template editor to allow end-users to interact with your document in a controlled (on-brand) way. GraFx Publisher lives at the end of the workflow, starting from the Smart Template phase.
+GraFx Publisher is a smart template editor to allow end-users to interact with your document in a controlled (on-brand) way. GraFx Publisher lives at the end of the workflow, starting from the Smart Template phase.
 
 Concept > Design > Layout > (corporate) Approval > Smart Template > End-user interaction
 

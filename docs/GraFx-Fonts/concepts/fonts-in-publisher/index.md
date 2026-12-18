@@ -2,7 +2,7 @@
 
 ![CHILI publisher logo](/assets/CHILI_publisher_RGB.svg){.applogo}
 
-With the introduction of GraFx Fonts, a new way of working is introduced to handle fonts in GraFx Publisher and GraFx Studio. Fonts uploaded to the GraFx Fonts application are exclusively available for use in GraFx Studio. We've kept this separation to ensure that existing templates in GraFx Publisher continue to function as expected. 
+GraFx Studio and GraFx Publisher handle fonts separately. Fonts uploaded to the GraFx Fonts application are available in GraFx Studio only. GraFx Publisher templates use the fonts of the GraFx Publisher application.
 
 For information on how to work with fonts in GraFx Publisher, please see [CHILI publisher Fonts Documentation](https://chilipublishdocs.atlassian.net/wiki/spaces/CPDOC/pages/1413922/Fonts) for more information.
 
