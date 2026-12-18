@@ -1,13 +1,13 @@
 # Template versioning
 
-Template versioning allows admins to update a template in GraFx Studio and stage those changes as a draft before making them available to end users. This means you can test a new version of a template while the current version remains in use.
+Template versioning stages every change made to a template in GraFx Studio as a draft before it becomes available to end users. This means you can test a new version of a template while the current version remains in use.
 
 ## How versions work
 
 Every template in GraFx Experience has one or more versions. Each version has one of these statuses:
 
 **Draft**
-A draft version is not yet visible to end users. When a new template is first added, it starts as a draft. It must be published before end users can create projects from it. A template has at most one draft at a time.
+A draft version is not yet visible to end users. It must be published before end users can create projects from it. A template has at most one draft at a time.
 
 **Published**
 A published version is available to end users. Several versions can be published at the same time. **New projects always use the newest published version.** Older published versions are only used by the existing projects that were created from them.
@@ -24,11 +24,13 @@ The version could not be created from the Design System in GraFx Studio. Use **R
 ## The version lifecycle
 
 ```
-New template added → Draft (version 1)
+Template created in GraFx Studio → added to GraFx Experience (Needs configuration)
         ↓
-   Publish draft → Published (version 1) — users can now create projects
+Template saved in GraFx Studio, or Create version → Draft (version 1)
         ↓
-Changes made in GraFx Studio → Create version → Draft (version 2)
+   Publish draft → Published (version 1) — users can create projects once the template is Active
+        ↓
+Template saved in GraFx Studio → Draft (version 2), kept up to date with every save
         ↓
    Test draft → Publish draft → Published (version 2) — new projects use version 2,
                                 existing projects stay on version 1
@@ -44,9 +46,20 @@ The **Versions** tab on the template page shows:
 
 The page header also shows which published version new projects use, and links to the draft when there is one.
 
-## Creating a version from GraFx Studio changes
+## Drafts follow GraFx Studio
 
-When a Design System is updated in GraFx Studio, those changes are not automatically reflected in GraFx Experience. Click **Create version**, in the header's **⋯** menu or on the **Versions** tab, to create a draft from the latest design right away. No name, comment or confirmation is needed.
+GraFx Experience follows the templates of your CHILI GraFx environment:
+
+- **A template created in the environment** is added to the template list with the status **Needs configuration**. See [Template status](/GraFx-Experience/concepts/template-status/).
+- **A template saved in GraFx Studio** updates the draft in GraFx Experience, usually within seconds. When the template has no draft, one is created.
+- **Nothing is published for you.** The published version stays as it is until you publish the draft.
+- **A template deleted in CHILI GraFx** stays in GraFx Experience, with its status, versions and projects unchanged.
+
+GraFx Experience also checks the environment for changed templates every night. To run that check yourself, click **Refresh** on the template list.
+
+## Creating a version yourself
+
+Click **Create version**, in the header's **⋯** menu or on the **Versions** tab, to create a draft from the latest design right away. No name, comment or confirmation is needed.
 
 A template has only one draft at a time. While a draft exists, or a version failed to sync, you can't create another version. Use **Resync** on that version to update it with the latest design, or publish the draft first.
 

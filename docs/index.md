@@ -13,6 +13,16 @@
 
     ---
 
+    **Dec 18, 2026**: GraFx Experience 1.26: templates that follow GraFx Studio, fields on users and My account in a dialog
+
+    ![GraFx Experience icon for the GraFx Experience 1.26 release note](/assets/icon-GraFx-Experience.svg){.rn_icon}
+
+    New templates and saves in GraFx Studio reach GraFx Experience on their own, admins can store information about users with fields, and My account opens in a dialog.
+
+    [:octicons-arrow-right-24: Full Release Note](/release-notes/2026/12/18/grafx-experience-126-templates-that-follow-grafx-studio-fields-on-users-and-my-account-in-a-dialog/)
+
+    ---
+
     **Dec 18, 2026**: GraFx Experience 1.25: download from the editor, required fields and templates ready to configure
 
     ![GraFx Experience icon for the GraFx Experience 1.25 release note](/assets/icon-GraFx-Experience.svg){.rn_icon}
@@ -60,16 +70,6 @@
     Integrations can now set a project's variables, layout and page size on the server, and run its Actions, through public Environment API endpoints.
 
     [:octicons-arrow-right-24: Full Release Note](/release-notes/2026/11/25/environment-api-modify-projects-without-opening-the-editor/)
-
-    ---
-
-    **Nov 24, 2026**: GraFx Studio: Pen tool and components in the Brand Kit
-
-    ![GraFx Studio icon for the Pen tool and Brand Kit components release note](/assets/icon-GraFx-Studio.svg){.rn_icon}
-
-    Draw custom shapes and edit image clipping paths with the new Pen tool, and place components straight from the Brand Kit panel.
-
-    [:octicons-arrow-right-24: Full Release Note](/release-notes/2026/11/24/grafx-studio-pen-tool-and-components-in-the-brand-kit/)
 
     ---
 

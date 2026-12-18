@@ -1,8 +1,8 @@
 # Fields
 
-Fields are reusable metadata elements that allow admins to enrich templates, projects, production channels, and outputs with structured information.
+Fields are reusable metadata elements that allow admins to enrich templates, projects, production channels, outputs, and users with structured information.
 
-A field is defined once and can then be assigned to templates, projects, production channels, or outputs. The same field can be used across multiple templates.
+A field is defined once and can then be assigned to templates, projects, production channels, outputs, or users. The same field can be used across multiple templates.
 
 Fields are managed in the **general settings** of GraFx Experience, not in the GraFx admin. This separation allows fields to be used beyond GraFx content, for example in other editors and tools in the platform, making it possible to define permissions and metadata consistently across content types.
 
@@ -41,6 +41,25 @@ A field can be applied to one or more of the following:
 | Project | Controls visibility in the projects overview and enables project-level filtering |
 | Production channel | Controls which user groups can access a production channel |
 | Production output | Controls which user groups can view specific production outputs |
+| User | Stores information about each user of the portal, such as a job function or a primary market |
+
+## Required fields
+
+A field can be marked **Required** on templates. Every template then needs a value for it before it can be set to Active, so metadata that filters or access control depend on is never forgotten. Templates that are already active stay active; admins see which values are missing the next time they open the template.
+
+See [Make a field required on templates](/GraFx-Experience/guides/manage-fields/#make-a-field-required-on-templates).
+
+## Fields on users
+
+A field used on **User** stores a value for every user of the portal. Admins set the values on the user's page in the **Admin Console**.
+
+A value on a user is information only. It doesn't give or limit access, and a user group field on a user doesn't change the groups that user belongs to.
+
+See [Capture information about users](/GraFx-Experience/guides/manage-fields/#capture-information-about-users).
+
+## Help text
+
+Every field can have a help text. It is shown under the field wherever a value is entered: on the template page, in the create project dialog, on the production channel form, in the checkout, and on the user's page. Translate it the same way as the field name.
 
 ## Required fields
 

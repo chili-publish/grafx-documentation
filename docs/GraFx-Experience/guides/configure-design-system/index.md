@@ -11,9 +11,9 @@ This guide explains how to make a GraFx Studio Design System available in GraFx 
 
 In the GraFx admin, go to **Templates**.
 
-Every template of your CHILI GraFx environment is added to this list automatically with the status **Needs configuration**. The name is taken from CHILI GraFx, and a reference is created from it. A template with this status is hidden from users; it only shows up in the admin list. Filter the list on **Needs configuration** to see what is still waiting for setup, and open the template you want to configure.
+Every template of your CHILI GraFx environment is added to this list with the status **Needs configuration**, usually within seconds after it is created. The name is taken from CHILI GraFx, and a reference is created from it. A template with this status is hidden from users; it only shows up in the admin list. Filter the list on **Needs configuration** to see what is still waiting for setup, and open the template you want to configure.
 
-If the template is not in the list, click **Add template**. A picker opens with the templates in your CHILI GraFx environment. Each one shows a preview, its name, its folder and when it was last modified. Templates that are already added stay visible in the picker, but you can't select them a second time.
+If the template is not in the list yet, click **Refresh**. GraFx Experience then fetches the new and changed templates of your environment.
 
 ## Step 2: Fill in the general settings
 
@@ -75,7 +75,7 @@ Fields that are [required on templates](/GraFx-Experience/guides/manage-fields/#
 
 ## Step 6: Publish the template version
 
-Open the **Versions** tab. The first version of a new template is a draft.
+Open the **Versions** tab. The first version of a new template is a draft. It is created when the template is saved in GraFx Studio. If the tab has no draft, click **Create version**.
 
 While the previews of the draft's layouts are being prepared, **Publish** is disabled and the tab shows the progress. When all previews are ready, click **Publish** to make the template available to end users. Until a version is published, the template doesn't appear in the portal, even if its status is **Active**.
 
@@ -95,10 +95,10 @@ Open GraFx Experience as an end user and go to the campaigns page. Confirm the t
 
 ## Updating a template after changes in GraFx Studio
 
-When a Design System is updated in GraFx Studio, GraFx Experience does not automatically pick up those changes. To update the template:
+When a Design System is saved in GraFx Studio, GraFx Experience updates the template's draft, or creates one when there is none. The published version does not change. To release the change:
 
-1. Open the template in the GraFx admin.
-2. Click **Create version**, in the header's **⋯** menu or on the **Versions** tab. The draft is created right away from the latest design in GraFx Studio. If the template already has a draft, or a version that failed to sync, use **Resync** on that version instead.
+1. Open the template in the GraFx admin and go to the **Versions** tab.
+2. Check that the draft holds the latest design. If it doesn't, click **Refresh** on the template list. If the version shows that it failed to sync, use **Resync** on that version.
 3. Test the draft if needed.
 4. Click **Publish** to make the new version available for new projects.
 

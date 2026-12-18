@@ -23,7 +23,7 @@ A template is a record in the GraFx admin that points to a Design System in GraF
 Reusable metadata elements that can be attached to templates, projects, production channels, and outputs. Fields serve two purposes: categorizing content for search and filtering, and controlling which user groups can access which templates. See [Fields](/GraFx-Experience/concepts/fields/) for details.
 
 **Template versioning**
-Templates support a draft and published version cycle. After a change in GraFx Studio, an admin creates a new version, which is staged as a draft before being published to users. See [Template versioning](/GraFx-Experience/concepts/template-versioning/) for details.
+Templates support a draft and published version cycle. A change saved in GraFx Studio is staged as a draft, which an admin publishes to users. See [Template versioning](/GraFx-Experience/concepts/template-versioning/) for details.
 
 **Production channels**
 Define where output goes after a user finishes personalizing a template — a download, a print partner, or a digital endpoint. See [Production channels](/GraFx-Experience/concepts/production-channels/) for details.
