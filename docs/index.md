@@ -13,6 +13,16 @@
 
     ---
 
+    **Dec 18, 2026**: GraFx Experience 1.25: download from the editor, required fields and templates ready to configure
+
+    ![GraFx Experience icon for the GraFx Experience 1.25 release note](/assets/icon-GraFx-Experience.svg){.rn_icon}
+
+    Users download a project or a single layout straight from the editor, admins can make fields required on templates, and every template of the CHILI GraFx environment is listed, ready to configure.
+
+    [:octicons-arrow-right-24: Full Release Note](/release-notes/2026/12/18/grafx-experience-125-download-from-the-editor-required-fields-and-templates-ready-to-configure/)
+
+    ---
+
     **Dec 15, 2026**: GraFx Genie: a rebuilt Design Agent
 
     ![GraFx Genie icon for the rebuilt Design Agent release note](/assets/icon-Grafx-Genie.svg){.rn_icon}
@@ -40,16 +50,6 @@
     A new developer guide shows how to let end users upload images through your own media connector, the same way they upload to GraFx Media.
 
     [:octicons-arrow-right-24: Full Release Note](/release-notes/2026/12/03/grafx-studio-uploads-in-custom-media-connectors/)
-
-    ---
-
-    **Nov 25, 2026**: GraFx Experience 1.25: download from the editor, required fields and templates ready to configure
-
-    ![GraFx Experience icon for the GraFx Experience 1.25 release note](/assets/icon-GraFx-Experience.svg){.rn_icon}
-
-    Users download a project or a single layout straight from the editor, admins can make fields required on templates, and every template of the CHILI GraFx environment is listed, ready to configure.
-
-    [:octicons-arrow-right-24: Full Release Note](/release-notes/2026/11/25/grafx-experience-125-download-from-the-editor-required-fields-and-templates-ready-to-configure/)
 
     ---
 
