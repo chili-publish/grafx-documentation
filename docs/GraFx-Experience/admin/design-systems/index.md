@@ -34,7 +34,7 @@ Each row represents one Design System and includes:
 
 The **⋯** menu on each row offers **Open**, **Edit in GraFx Studio**, and **Set active** or **Set inactive**.
 
-Every template of the connected CHILI GraFx environment is added to the list with the status **Needs configuration**, also templates created after the connection was made. These templates are hidden from users until an admin configures, publishes and activates them. See [Configure a Design System](/GraFx-Experience/guides/configure-design-system/).
+Every template of your CHILI GraFx environment is added to the list with the status **Needs configuration**, usually within seconds after it is created. These templates are hidden from users until an admin configures, publishes and activates them. See [Configure a Design System](/GraFx-Experience/guides/configure-design-system/).
 
 The list follows the environment on its own. Click **Refresh** to fetch new and changed templates right away. See [Drafts follow GraFx Studio](/GraFx-Experience/concepts/template-versioning/#drafts-follow-grafx-studio).
 

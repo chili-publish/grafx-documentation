@@ -33,7 +33,7 @@ A **Failed** status means the file wasn't generated. Common causes are:
 - A layout that isn't valid
 - A temporary connection problem with CHILI GraFx
 
-Open the failed item to read the error details that CHILI GraFx reported. Use them to correct the Design System in GraFx Studio or the output settings. See [Connect to CHILI GraFx](/GraFx-Experience/guides/connect-to-chili-grafx/).
+Open the failed item to read the error details that CHILI GraFx reported. Use them to correct the Design System in GraFx Studio or the output settings.
 
 ## Who sees why something failed
 

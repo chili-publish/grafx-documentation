@@ -5,7 +5,6 @@ This guide explains how to make a GraFx Studio Design System available in GraFx 
 ## Before you start
 
 - The Design System must exist in GraFx Studio.
-- GraFx Experience must be connected to your CHILI GraFx environment. See [Connect to CHILI GraFx](/GraFx-Experience/guides/connect-to-chili-grafx/).
 - You need access to the GraFx admin: **Admin Console** > **Extensions** > **Installed** > **GraFx**.
 
 ## Step 1: Open the template
@@ -15,8 +14,6 @@ In the GraFx admin, go to **Templates**.
 Every template of your CHILI GraFx environment is added to this list with the status **Needs configuration**, usually within seconds after it is created. The name is taken from CHILI GraFx, and a reference is created from it. A template with this status is hidden from users; it only shows up in the admin list. Filter the list on **Needs configuration** to see what is still waiting for setup, and open the template you want to configure.
 
 If the template is not in the list yet, click **Refresh**. GraFx Experience then fetches the new and changed templates of your environment.
-
-You never need to copy or paste a template ID.
 
 ## Step 2: Fill in the general settings
 
@@ -45,7 +42,7 @@ In the **General** section, fill in:
 
 Fields support filtering and access control on the campaigns page. They are defined centrally in **Fields**. See [Manage fields](/GraFx-Experience/guides/manage-fields/).
 
-The **Field values** section lists every field that is enabled for templates, each with a control that matches its type. There is no separate step to add a field to the template.
+The **Field values** section lists every field that is enabled for templates, each with a control that matches its type.
 
 - Use **Select** fields to categorize the template (e.g. Template Type = Social Media).
 - Use **User Group** fields to restrict which user groups can see this template. If no user group field has a value, the template is visible to all users.
@@ -74,7 +71,7 @@ Users who don't match any row get the default GraFx Studio user interface and **
 
 Changes on the **General** tab are kept until you save or discard them, also when you switch tabs. As soon as something changes, a save bar appears. Click **Save** to store all changes at once, or **Discard** to go back to the saved state. The save bar tells you when **Reference** or **Name** is missing.
 
-Fields that are [required on templates](/GraFx-Experience/guides/manage-fields/#make-a-field-required-on-templates) are labelled **Required**. You can save the template without them, but you can't activate it until they have a value.
+Fields that are [required on templates](/GraFx-Experience/guides/manage-fields/#make-a-field-required-on-templates) are labelled **Required**. You can save a template that is not active without them, but you can't activate it until they have a value. An active template can't be saved when a required value is removed.
 
 ## Step 6: Publish the template version
 
@@ -101,7 +98,7 @@ Open GraFx Experience as an end user and go to the campaigns page. Confirm the t
 When a Design System is saved in GraFx Studio, GraFx Experience updates the template's draft, or creates one when there is none. The published version does not change. To release the change:
 
 1. Open the template in the GraFx admin and go to the **Versions** tab.
-2. Check that the draft holds the latest design. If it doesn't, click **Refresh** on the template list.
+2. Check that the draft holds the latest design. If it doesn't, click **Refresh** on the template list. If the version shows that it failed to sync, use **Resync** on that version.
 3. Test the draft if needed.
 4. Click **Publish** to make the new version available for new projects.
 

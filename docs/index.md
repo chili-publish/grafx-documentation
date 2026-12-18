@@ -23,6 +23,16 @@
 
     ---
 
+    **Dec 18, 2026**: GraFx Experience 1.25: download from the editor, required fields and templates ready to configure
+
+    ![GraFx Experience icon for the GraFx Experience 1.25 release note](/assets/icon-GraFx-Experience.svg){.rn_icon}
+
+    Users download a project or a single layout straight from the editor, admins can make fields required on templates, and every template of the CHILI GraFx environment is listed, ready to configure.
+
+    [:octicons-arrow-right-24: Full Release Note](/release-notes/2026/12/18/grafx-experience-125-download-from-the-editor-required-fields-and-templates-ready-to-configure/)
+
+    ---
+
     **Dec 15, 2026**: GraFx Genie: a rebuilt Design Agent
 
     ![GraFx Genie icon for the rebuilt Design Agent release note](/assets/icon-Grafx-Genie.svg){.rn_icon}
@@ -60,16 +70,6 @@
     Integrations can now set a project's variables, layout and page size on the server, and run its Actions, through public Environment API endpoints.
 
     [:octicons-arrow-right-24: Full Release Note](/release-notes/2026/11/25/environment-api-modify-projects-without-opening-the-editor/)
-
-    ---
-
-    **Nov 25, 2026**: GraFx Experience 1.25: download from the editor, required fields and templates ready to configure
-
-    ![GraFx Experience icon for the GraFx Experience 1.25 release note](/assets/icon-GraFx-Experience.svg){.rn_icon}
-
-    Users download a project or a single layout straight from the editor, admins can make fields required on templates, and every template of the CHILI GraFx environment is listed as soon as the environment is connected.
-
-    [:octicons-arrow-right-24: Full Release Note](/release-notes/2026/11/25/grafx-experience-125-download-from-the-editor-required-fields-and-templates-ready-to-configure/)
 
     ---
 
