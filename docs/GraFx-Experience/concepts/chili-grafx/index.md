@@ -36,8 +36,23 @@ Every file GraFx Experience generates, from template previews to production file
 
 Each template also has a status that decides whether users can see it. See [Template status](/GraFx-Experience/concepts/template-status/).
 
-## Connecting to CHILI GraFx
+## Settings are read live from CHILI GraFx
 
-GraFx Experience authenticates to your CHILI GraFx environment using a Client ID and Client Secret. These are created in **Integrations** inside CHILI GraFx.
+GraFx Experience reads the following from your CHILI GraFx environment each time it needs them, so a change in CHILI GraFx applies without any action in GraFx Experience:
 
-See the [Integrations concept](/CHILI-GraFx/concepts/integrations/) for details on how to generate credentials, and [Connect to CHILI GraFx](/GraFx-Experience/guides/connect-to-chili-grafx/) for step-by-step setup instructions.
+- **GraFx Studio version** — the next editing session that opens runs on the version set in the [environment settings](/CHILI-GraFx/guides/manage-environment-version/). A session that is already open keeps its version.
+- **User interfaces and output settings** — the next settings view, preview or output uses the changed value.
+
+If CHILI GraFx can't be reached, GraFx Experience uses the last values it read successfully, and the editor shows a warning. When no earlier values exist, the editor loads the latest GraFx Studio version.
+
+## Preview output settings
+
+Template and project previews are generated with an output setting per layout intent. Choose them in the GraFx admin:
+
+| Setting | Used for previews of |
+|---|---|
+| Digital static output setting | Digital static layouts |
+| Digital animated output setting | Digital animated layouts |
+| Print output setting | Print layouts |
+
+When nothing is selected, previews use the standard JPG setting. To follow preview generation, see [Outputs](/GraFx-Experience/admin/outputs/).

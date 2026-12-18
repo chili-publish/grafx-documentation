@@ -5,7 +5,6 @@ This guide explains how to make a GraFx Studio Design System available in GraFx 
 ## Before you start
 
 - The Design System must exist in GraFx Studio.
-- GraFx Experience must be connected to your CHILI GraFx environment. See [Connect to CHILI GraFx](/GraFx-Experience/guides/connect-to-chili-grafx/).
 - You need access to the GraFx admin: **Admin Console** > **Extensions** > **Installed** > **GraFx**.
 
 ## Step 1: Open the template

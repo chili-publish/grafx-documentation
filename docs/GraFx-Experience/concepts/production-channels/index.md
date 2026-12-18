@@ -34,6 +34,6 @@ When the template behind a project uses an [output data source](/GraFx-Studio/co
 
 ## Output previews
 
-Separate from production outputs, GraFx Experience also generates **preview files** for templates and projects. These are preview images or PDFs used to check the visual result before sending to production. Preview settings (file type, output options) are configured per layout intent in the GraFx admin. See [Preview output settings](/GraFx-Experience/guides/connect-to-chili-grafx/#preview-output-settings).
+Separate from production outputs, GraFx Experience also generates **preview files** for templates and projects. These are preview images or PDFs used to check the visual result before sending to production. Preview settings (file type, output options) are configured per layout intent in the GraFx admin. See [Preview output settings](/GraFx-Experience/concepts/chili-grafx/#preview-output-settings).
 
 See [Set up a production channel](/GraFx-Experience/guides/set-up-production-channel/) for step-by-step configuration instructions.

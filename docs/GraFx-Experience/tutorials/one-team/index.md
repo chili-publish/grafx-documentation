@@ -27,7 +27,7 @@ Your marketing team of twelve people creates campaign material for one brand. Tw
 ## Before you start
 
 - You have the **Admin** or **Account Owner** role.
-- GraFx Experience is connected to CHILI GraFx, and at least one template is active and published. See [Configure a Design System](/GraFx-Experience/guides/configure-design-system/).
+- At least one template is active and published. See [Configure a Design System](/GraFx-Experience/guides/configure-design-system/).
 - You have a second email address for a test user. You can't sign in as another user, so you check the result with a test account.
 
 ## Step 1: Open the space to everyone
