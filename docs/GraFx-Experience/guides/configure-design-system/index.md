@@ -74,7 +74,7 @@ Users who don't match any row get the default GraFx Studio user interface and **
 
 Changes on the **General** tab are kept until you save or discard them, also when you switch tabs. As soon as something changes, a save bar appears. Click **Save** to store all changes at once, or **Discard** to go back to the saved state. The save bar tells you when **Reference** or **Name** is missing.
 
-Fields that are [required on templates](/GraFx-Experience/guides/manage-fields/#make-a-field-required-on-templates) are labelled **Required**. You can save the template without them, but you can't activate it until they have a value.
+Fields that are [required on templates](/GraFx-Experience/guides/manage-fields/#make-a-field-required-on-templates) are labelled **Required**. You can save a template that is not active without them, but you can't activate it until they have a value. An active template can't be saved when a required value is removed.
 
 ## Step 6: Publish the template version
 

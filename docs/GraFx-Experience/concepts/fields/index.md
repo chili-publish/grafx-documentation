@@ -44,7 +44,7 @@ A field can be applied to one or more of the following:
 
 ## Required fields
 
-A field can be marked **Required** on templates. Every template then needs a value for it before it can be set to Active, so metadata that filters or access control depend on is never forgotten. Templates that are already active stay active; admins see which values are missing the next time they open the template.
+A field can be marked **Required** on templates. Every template then needs a value for it before it can be set to Active, so templates don't go live without the metadata that filters or access control depend on. Templates that are already active stay active, also without a value. Admins see which values are missing the next time they open the template, so review active templates after you make a field required. A template where no User Group field has a value is visible to all users.
 
 See [Make a field required on templates](/GraFx-Experience/guides/manage-fields/#make-a-field-required-on-templates).
 
