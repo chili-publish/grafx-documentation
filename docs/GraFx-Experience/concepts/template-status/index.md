@@ -2,13 +2,16 @@
 
 Every template in GraFx Experience has a status. The status decides whether end users can see the template and work with it. It works together with [template versioning](/GraFx-Experience/concepts/template-versioning/): a template must be **Active** and have a published version before users can start projects from it.
 
-## The three statuses
+## The four statuses
 
 | Status | What it means |
 |---|---|
+| **Needs configuration** | The template was added from your CHILI GraFx environment and is not set up yet. Admins see it in the template list; end users don't |
 | **Active** | The template is available. End users can browse it and start projects once a version is published |
 | **Inactive** | The template is hidden from end users. Use it for templates that aren't ready yet, or to retire a template without deleting it |
 | **Expired** | The template has no published version left, because every version was expired. End users can't produce new output from it |
+
+A template gets **Needs configuration** on its own, when GraFx Experience adds it from your CHILI GraFx environment. See [Drafts follow GraFx Studio](/GraFx-Experience/concepts/template-versioning/#drafts-follow-grafx-studio).
 
 You set **Active** or **Inactive** yourself: when you add or edit a template, or with **Set active** and **Set inactive** in the **⋯** menu of the templates list. See [Design Systems in GraFx Experience](/GraFx-Experience/admin/design-systems/#templates-list).
 
@@ -26,4 +29,4 @@ When you reach the limit, set templates you no longer use to **Inactive** before
 
 ## Find templates by status
 
-In the templates list of the GraFx admin, filter on **Status** to see only **Active**, **Inactive**, or **Expired** templates. Combine the filter with search, which looks at the name, the reference, and the GraFx Studio ID.
+In the templates list of the GraFx admin, filter on **Status** to see only **Needs configuration**, **Active**, **Inactive**, or **Expired** templates. Combine the filter with search, which looks at the name, the reference, and the GraFx Studio ID.

@@ -32,7 +32,7 @@ The page holds the connection details for your CHILI GraFx environment. Required
 
 Click **Save Authentication**. When you save, GraFx Experience checks the environment against your CHILI GraFx subscription. If the Environment ID is not valid, an error message is shown and the previous values are kept.
 
-Once connected, every template of the environment is added to the **Templates** list in the GraFx admin with the status **Needs configuration**. Users don't see these templates until you configure and activate them. See [Configure a Design System](/GraFx-Experience/guides/configure-design-system/).
+Once connected, every template of the environment is added to the **Templates** list in the GraFx admin with the status **Needs configuration**. Templates created in the environment later are added the same way. Users don't see these templates until you configure and activate them. See [Configure a Design System](/GraFx-Experience/guides/configure-design-system/).
 
 ## Step 3: Verify the connection
 

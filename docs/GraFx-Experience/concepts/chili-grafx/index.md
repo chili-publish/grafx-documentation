@@ -17,13 +17,13 @@ Admins manage this in the **GraFx admin**: in the **Admin Console**, open **Exte
 ![The GraFx admin showing the main navigation with Templates, Fields, Production Channels, and Settings](ge4.png){.screenshot-full}
 
 **Templates**
-A template is a record in the GraFx admin that points to a Design System in GraFx Studio. It holds metadata (name, description, status, main visual) and configuration (field values, workflow settings). When GraFx Experience is connected to a CHILI GraFx environment, every template of that environment is added automatically with the status **Needs configuration**, hidden from users until an admin configures and activates it. The two stay linked without copying IDs. Templates appear to end users as campaigns in the portal.
+A template is a record in the GraFx admin that points to a Design System in GraFx Studio. It holds metadata (name, description, status, main visual) and configuration (field values, workflow settings). Every template of the connected CHILI GraFx environment is added automatically with the status **Needs configuration**, hidden from users until an admin configures and activates it. The two stay linked without copying IDs. Templates appear to end users as campaigns in the portal.
 
 **Fields**
 Reusable metadata elements that can be attached to templates, projects, production channels, and outputs. Fields serve two purposes: categorizing content for search and filtering, and controlling which user groups can access which templates. See [Fields](/GraFx-Experience/concepts/fields/) for details.
 
 **Template versioning**
-Templates support a draft and published version cycle. After a change in GraFx Studio, an admin creates a new version, which is staged as a draft before being published to users. See [Template versioning](/GraFx-Experience/concepts/template-versioning/) for details.
+Templates support a draft and published version cycle. A change saved in GraFx Studio is staged as a draft, which an admin publishes to users. See [Template versioning](/GraFx-Experience/concepts/template-versioning/) for details.
 
 **Production channels**
 Define where output goes after a user finishes personalizing a template — a download, a print partner, or a digital endpoint. See [Production channels](/GraFx-Experience/concepts/production-channels/) for details.
