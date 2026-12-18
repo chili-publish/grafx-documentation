@@ -4,7 +4,7 @@
 
 This is primarily relevant in a **print environment**. Understanding when and why to use multiple pages depends on the **intent** of your design project.
 
-[^1]: As of writing, a maximum of 50 pages is supported.
+[^1]: A document can have up to 50 pages.
 
 ## When to Use Multi-Page Documents
 

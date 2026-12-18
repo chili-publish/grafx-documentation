@@ -4,12 +4,12 @@ CHILI GraFx uses artificial intelligence to support creative automation workflow
 
 ## Where AI is used
 
-AI is applied selectively and always in support of existing platform capabilities. Today, AI powers four distinct capabilities:
+AI is applied selectively and always in support of existing platform capabilities. AI powers four distinct capabilities:
 
 - **GraFx Genie Actions** — generates template logic (code) from your input, helping you build smart, automated templates faster. See [Actions](/GraFx-Studio/guides/actions/create/).
 - **GraFx Genie Design Agent** — a conversational assistant in the GraFx Studio workspace that applies template changes you describe (layouts, variables, Actions, animations, designs built from your Brand Kit). Every change is a regular, editable and undoable template operation. It can be switched off per environment. See [Design Agent](/GraFx-Genie/design-agent/).
 - **GraFx Genie Vision** — analyses uploaded images to detect the subject and the Point of Interest, producing the metadata that powers [Smart Crop](/GraFx-Media/concepts/genie-smart-crop/).
-- **GraFx Labs** — an experimental space that currently exposes AI-powered image generation and manipulation. See [GraFx Labs](/CHILI-GraFx/concepts/grafx-labs/).
+- **GraFx Labs** — an experimental space that exposes AI-powered image generation and manipulation. See [GraFx Labs](/CHILI-GraFx/concepts/grafx-labs/).
 
 AI augments these workflows without removing user control.
 

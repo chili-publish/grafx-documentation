@@ -1,6 +1,6 @@
 # Connectors Introduction
 
-Connectors are a flexible framework that seamlessly integrates GraFx Studio capabilities with third-party systems, enabling efficient workflow automation and data exchange. Currently, the data model focuses on importing external data into GraFx Studio.
+Connectors are a flexible framework that seamlessly integrates GraFx Studio capabilities with third-party systems, enabling efficient workflow automation and data exchange. The data model focuses on importing external data into GraFx Studio.
 
 This comprehensive guide is designed for developers interested in building their own connectors, providing essential information and best practices.
 
@@ -38,7 +38,7 @@ The following types of services are particularly well-suited for connector integ
 
 ## Types of Connectors
 
-GraFx Studio currently supports two types of connectors:
+GraFx Studio supports two types of connectors:
 
 ### Media Connectors
 
@@ -69,7 +69,7 @@ If you're interested in building a connector:
 ### Common Questions
 
 #### Q: Can Connectors be used to export data from GraFx Studio to external systems?
-A: Currently, connectors are designed for importing data into GraFx Studio. The ability to export data is not available at this time.
+A: No. Connectors are designed for importing data into GraFx Studio. They do not export data.
 
 #### Q: How do I publish my Connector?
 A: See [Publish my Connector](/GraFx-Developers/connectors/publish-my-connector/)

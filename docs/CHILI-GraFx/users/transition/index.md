@@ -1,19 +1,14 @@
-# User management transition
+# GraFx Publisher API users
 
 ## Introduction
 
-We are transitioning "User management" from the current Applications (like GraFx Publisher) to the CHILI GraFx Platform.
+User management for the CHILI GraFx applications (like GraFx Studio, GraFx Media, ...) is handled in the CHILI GraFx platform.
 
-User management for the new Applications (like GraFx Studio, GraFx Media, ...) are all handled in the CHILI GraFx platform.
-
-The CHILI GraFx platform is the place to create users. Human users (people) and API users. 
+The CHILI GraFx platform is the place to create users: human users (people) and API users. API users for the platform are created as [integrations](/CHILI-GraFx/concepts/integrations/).
 
 Except API users for GraFx Publisher.
 
 **API users for GraFx Publisher (only)** need to be created following the information below.
-
-!!! Important
-	Creating API users for the platform or your environment, will be available soon in CHILI GraFx.
 
 
 ## API users vs Human users
@@ -71,8 +66,8 @@ Continue with "User groups" and create a group. We called it "end user". Then se
 
 Please note these groups are specific for CHILI GraFx Publisher and work for API users for Publisher.
 
-### Note for Chili-Publish Online customers
+### Environment Administrator group
 
-We have removed the OLD checkbox "Environment Administrator" from the Publisher interface.
+The Publisher interface has no "Environment Administrator" checkbox.
 
 If your API users need to have all of the permissions in the environment, you can create a group (you can call it "Environment Administrator"), set all of the privileges to that group, and use this group as you would use the checkbox.

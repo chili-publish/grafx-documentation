@@ -29,7 +29,7 @@ Below is the abstract process of conversion. For specific conversions see:
 ### Export from desktop tools
 
 Using a GraFx Studio Exporter plugin, you can export your document into a CHILI GraFx `.zip` format that contains all the necessary assets, document structure, and settings  
-Currently, GraFx Studio Exporter plugins are available for:
+GraFx Studio Exporter plugins are available for:
 
 - Adobe® InDesign® (multiple pages, alternate layouts)  
 - Adobe® Photoshop® (multiple artboards)  

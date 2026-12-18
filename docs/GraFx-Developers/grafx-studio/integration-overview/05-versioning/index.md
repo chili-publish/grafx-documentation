@@ -156,7 +156,7 @@ To always load the most recent version of Studio UI (matching an environment set
 
 **Regarding Stylesheet Versions**
 
-In older code integrating Studio UI, you may come across a Studio UI URL that links to a stylesheet, like `https://studio-cdn.chiligrafx.com/studio-ui/latest/main.css`. Versioning **does not** apply to this resource. This is no longer used as Studio UI now uses CSS in JS. You can freely leave this always pulling `latest` or remove the reference entirely in your own code.
+Studio UI uses CSS in JS and does not load a stylesheet. If your integration links to a Studio UI stylesheet, like `https://studio-cdn.chiligrafx.com/studio-ui/latest/main.css`, you can remove that reference. Versioning **does not** apply to this resource.
 
 ### Using the Studio SDK Directly
 
@@ -236,7 +236,7 @@ The `/settings` endpoint also returns an `applicationsConfig` object describing 
 }
 ```
 
-`applicationsConfig` drives application availability in the UI; it does not affect versioning or restrict access to API features. The set of applications and features is currently fixed.
+`applicationsConfig` drives application availability in the UI; it does not affect versioning or restrict access to API features. The set of applications and features is fixed.
 
 Use this value to:
 
@@ -582,7 +582,7 @@ We understand that automated notifications would significantly improve version m
 
 ### Regarding the "One-Year Grace Period," what happens to an environment if it is still pinned to a version that expires? Is it automatically forced to "latest"?
 
-The behavior for expired versions is currently undefined. We cannot guarantee what will happen when a pinned version reaches end-of-life.
+The behavior for expired versions is undefined. We cannot guarantee what will happen when a pinned version reaches end-of-life.
 
 **Best Practice:** Treat the one-year grace period as a deadline, not a suggestion. Establish a regular update cadence that ensures you upgrade well before your current version expires:
 

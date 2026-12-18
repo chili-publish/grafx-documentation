@@ -221,7 +221,7 @@ The table below describes how Adobe® InDesign® features are converted, includi
 ### Feature support table
 
 Features marked with a green checkmark ✅ are fully supported.  
-If a feature isn’t mentioned, it’s not supported — for now.  
+If a feature isn’t mentioned, it’s not supported.  
 Some unsupported features are listed for clarity where it matters most.
 
 | **Category**           | **Feature**                              | **Support Level** | **Notes**                                           |
@@ -317,7 +317,6 @@ Some unsupported features are listed for clarity where it matters most.
 ### Legend
 
 - ✅ **Supported** – Fully supported  
-- ✴️ **Not yet** – Planned to be released soon  
 - ❌ **Unsupported** – Not supported in current version  
 
 ## Tips for successful conversion

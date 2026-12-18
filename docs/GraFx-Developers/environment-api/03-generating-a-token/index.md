@@ -194,4 +194,4 @@ Where:
 
 !!! warning
 
-    Keep tokens confidential. Currently, leaked tokens cannot be deactivated or replaced. Avoid unintended sharing.
+    Keep tokens confidential. Leaked tokens cannot be deactivated or replaced. Avoid unintended sharing.

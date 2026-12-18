@@ -41,7 +41,7 @@ This addition introduces a new boolean option named "wide" that users can toggle
 
 !!! info "Supported Types"
 
-    Currently, only string (text) and boolean values are supported for settings.
+    Only string (text) and boolean values are supported for settings.
 
 ### Step 2: Update the `download` Method
 

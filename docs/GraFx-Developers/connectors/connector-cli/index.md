@@ -26,7 +26,7 @@ This will give you an overview of the available commands
 
 !!! note "Requires Connector CLI 1.13.0 or later"
 
-    Support for multiple `*.ts` files in a connector project was added in Connector CLI 1.13.0.
+    A connector project with multiple `*.ts` files needs this version.
 
 Connector projects use `connector.ts` as the entry point and may include additional local `.ts` helper modules. The CLI bundles them into a single `out/connector.js`. See [Project structure](/GraFx-Developers/connectors/connector-cli/project-structure/) for the full layout.
 
@@ -57,7 +57,7 @@ Recompiles when any project `.ts` file changes. If a save introduces a compile e
 
 !!! note "Requires Connector CLI 1.14.0 or later"
 
-    Browser compile-error overlay, optional browser launch (`--open`, similar to other local development tools), and `--host` were introduced in Connector CLI 1.14.0.
+    The browser compile-error overlay, the optional browser launch (`--open`, similar to other local development tools), and `--host` need this version.
 
 The `debug` command starts a local debug server with a browser-based debugger, where you can invoke your connector's methods and inspect what they return — without publishing anything to an environment first.
 
@@ -104,7 +104,7 @@ The debugger provides these globals from the connector runtime, so code that dep
 
 !!! note "Requires Connector CLI 1.12.1 or later"
 
-    `sleep(ms)` in the debugger, the execution metrics panel, and ID normalization were introduced in Connector CLI 1.12.1. From that version onwards the debug application also always runs in watch mode.
+    `sleep(ms)` in the debugger, the execution metrics panel, and ID normalization need this version. In this version and later, the debug application always runs in watch mode.
 
 ## Connectors in the platform UI
 

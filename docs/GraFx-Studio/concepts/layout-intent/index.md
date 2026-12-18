@@ -1,6 +1,6 @@
 # Layout Intent
 
-Intents enhance the functionality of layouts. Each layout now includes an "Intent" property with three possible values: 
+Intents enhance the functionality of layouts. Each layout has an "Intent" property with three possible values: 
 
 - Print 
 - Digital static

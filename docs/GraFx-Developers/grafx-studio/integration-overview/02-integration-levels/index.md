@@ -70,9 +70,9 @@ This level eliminates the need for GraFx.com for both end-users and designers, w
 
 ## Common Integration Challenges
 
-Regardless of the chosen integration level, there are some common challenges due to the platform's evolving nature. These include:
+Regardless of the chosen integration level, there are some common challenges:
 
-- **Project Sharing Limitations:** Currently, it's not possible to share projects with other users, including template designers and support staff. Solutions are planned, but until then integrations should provide support access.
-- **Custom Connectors in Development:** As custom connectors are still being refined, availability and stability may vary.
+- **Project Sharing Limitations:** Projects cannot be shared with other users, including template designers and support staff. Integrations should provide support access.
+- **Custom Connectors:** Availability and stability can vary per custom connector.
 - **User Isolation:** Tokens used for front-end integration cannot access projects managed by a different back-end token.
 

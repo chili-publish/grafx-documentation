@@ -58,7 +58,7 @@ Click the **Eye** icon on the page, or **"..."** > **Hide Page**
 
 !!! warning "Digital"
 
-    - Layouts with a **digital intent** use the first **visible page** instead of always using page 1.  
+    - Layouts with a **digital intent** use the first **visible page**.  
       If you hide page 1, it affects all digital layouts.
 
 ## Duplicate Pages

@@ -4,7 +4,7 @@
 
 A gradient is a smooth transition between two or more colors used to fill an object. 
 
-GraFx Studio currently supports linear gradients in addition to solid color fills.
+GraFx Studio supports linear gradients in addition to solid color fills.
 
 Stops: points along the gradient where a specific color is applied. New gradients start with 2 stops.
 

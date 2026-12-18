@@ -31,7 +31,7 @@ Then send the downloaded JSON to the Template Information Service with the `allV
 
 !!! warning
 
-    Currently, only text (shortText), list, and image variables are supported.
+    Only text (shortText), list, and image variables are supported.
 
 To update variables when generating output, modify your API request with a `variables` property. The example below uses the PDF endpoint; the `variables` property works the same way on the endpoints for the other output formats.
 

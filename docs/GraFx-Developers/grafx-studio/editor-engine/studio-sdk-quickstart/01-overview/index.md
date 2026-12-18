@@ -10,7 +10,7 @@ To deploy your project in a live environment, ensure you have:
 - **Bundler:** Bundlers package your code into a single file, essential for StudioSDK which is an exteranl project. Common choices include [webpack](https://webpack.js.org/), [esbuild](https://esbuild.github.io/), and [parcel](https://parceljs.org/).
 - **Web Server:** Required to deliver your files over HTTP to avoid errors.
 
-However, for production purposes, we currently suggest using [node](https://nodejs.org/en).
+However, for production purposes, we suggest using [node](https://nodejs.org/en).
 
 ## Guide Requirements
 
