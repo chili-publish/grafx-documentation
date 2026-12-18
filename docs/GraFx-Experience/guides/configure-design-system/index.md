@@ -1,18 +1,18 @@
 # Configure a Design System
 
-This guide explains how to make a GraFx Studio Design System available in GraFx Experience by adding and configuring it as a template in the CHILI GraFx extension.
+This guide explains how to make a GraFx Studio Design System available in GraFx Experience by adding and configuring it as a template in the GraFx admin.
 
 ## Before you start
 
 - The Design System must exist in GraFx Studio.
-- The extension must be connected to your CHILI GraFx environment. See [Connect the extension to CHILI GraFx](../connect-to-chili-grafx/).
-- You need access to the CHILI GraFx extension admin console in GraFx Experience.
+- GraFx Experience must be connected to your CHILI GraFx environment. See [Connect to CHILI GraFx](/GraFx-Experience/guides/connect-to-chili-grafx/).
+- You need access to the GraFx admin: **Admin Console** > **Extensions** > **Installed** > **GraFx**.
 
 ## Step 1: Open the template
 
-In the CHILI GraFx extension admin console, go to **Templates**.
+In the GraFx admin, go to **Templates**.
 
-When the extension is connected to your CHILI GraFx environment, every template of that environment is added to this list with the status **Needs configuration**. The name is taken from CHILI GraFx, and a reference is created from it. A template with this status is hidden from users; it only shows up in the admin list. Filter the list on **Needs configuration** to see what is still waiting for setup, and open the template you want to configure.
+When GraFx Experience is connected to your CHILI GraFx environment, every template of that environment is added to this list with the status **Needs configuration**. The name is taken from CHILI GraFx, and a reference is created from it. A template with this status is hidden from users; it only shows up in the admin list. Filter the list on **Needs configuration** to see what is still waiting for setup, and open the template you want to configure.
 
 If the template is not in the list, click **Add template**. A picker opens with the templates in your connected CHILI GraFx environment. Each one shows a preview, its name, its folder and when it was last modified. Templates that are already added stay visible in the picker, but you can't select them a second time.
 
@@ -43,7 +43,7 @@ In the **General** section, fill in:
 
 ## Step 3: Set field values
 
-Fields support filtering and access control on the campaigns page. They are defined centrally in **Fields** in the extension. See [Manage fields](../manage-fields/).
+Fields support filtering and access control on the campaigns page. They are defined centrally in **Fields**. See [Manage fields](/GraFx-Experience/guides/manage-fields/).
 
 The **Field values** section lists every field that is enabled for templates, each with a control that matches its type. There is no separate step to add a field to the template.
 
@@ -74,7 +74,7 @@ Users who don't match any row get the default GraFx Studio user interface and **
 
 Changes on the **General** tab are kept until you save or discard them, also when you switch tabs. As soon as something changes, a save bar appears. Click **Save** to store all changes at once, or **Discard** to go back to the saved state. The save bar tells you when **Reference** or **Name** is missing.
 
-Fields that are [required on templates](../manage-fields/#make-a-field-required-on-templates) are labelled **Required**. You can save the template without them, but you can't activate it until they have a value.
+Fields that are [required on templates](/GraFx-Experience/guides/manage-fields/#make-a-field-required-on-templates) are labelled **Required**. You can save the template without them, but you can't activate it until they have a value.
 
 ## Step 6: Publish the template version
 
@@ -84,13 +84,13 @@ While the previews of the draft's layouts are being prepared, **Publish** is dis
 
 Version actions such as **Publish** run immediately. They don't require you to save first, and any unsaved changes on the **General** tab stay in the save bar.
 
-See [Template versioning](../../concepts/template-versioning/) for the full version lifecycle.
+See [Template versioning](/GraFx-Experience/concepts/template-versioning/) for the full version lifecycle.
 
 ## Step 7: Activate the template
 
 A template that was added automatically has the status **Needs configuration**. When it is configured and has a published version, set its status to **Active**, on the template page or with **Set active** in the **⋯** menu of the template list. Users then see it as a campaign.
 
-A template can't be activated while a [required field](../manage-fields/#make-a-field-required-on-templates) has no value. The error names the missing fields.
+A template can't be activated while a [required field](/GraFx-Experience/guides/manage-fields/#make-a-field-required-on-templates) has no value. The error names the missing fields.
 
 ## Step 8: Verify
 
@@ -98,9 +98,9 @@ Open GraFx Experience as an end user and go to the campaigns page. Confirm the t
 
 ## Updating a template after changes in GraFx Studio
 
-When a Design System is updated in GraFx Studio, the extension does not automatically pick up those changes. To update the template:
+When a Design System is updated in GraFx Studio, GraFx Experience does not automatically pick up those changes. To update the template:
 
-1. Open the template in the extension admin console.
+1. Open the template in the GraFx admin.
 2. Click **Create version**, in the header's **⋯** menu or on the **Versions** tab. The draft is created right away from the latest design in GraFx Studio. If the template already has a draft, or a version that failed to sync, use **Resync** on that version instead.
 3. Test the draft if needed.
 4. Click **Publish** to make the new version available for new projects.

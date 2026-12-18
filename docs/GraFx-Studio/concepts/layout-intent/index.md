@@ -19,16 +19,16 @@ This property provides contextual guidance for both Template Designers and end u
 
 Intents are part of the [Inheritance model](/GraFx-Studio/concepts/layouts/#inheritance).
 
-An Intent defined for a master layout automatically applies to all sub-layouts. If needed, Intent can be individually adjusted for each sub-layout, overriding the inherited default.
+An Intent defined for the default layout automatically applies to all sub-layouts. If needed, Intent can be individually adjusted for each sub-layout, overriding the inherited default.
 
-Imagine a Layout setup: an Ad Master layout (Digital static), and a Flyer sub-layout intended for Print.
+Imagine a Layout setup: a default layout (Digital static), and a Flyer sub-layout intended for Print.
 
-![Layouts panel with the Ad Master layout and its Flyer sub-layout](layouts.png){.screenshot}
+![Layouts panel with the default layout and its Flyer sub-layout](layouts.png){.screenshot}
 
 Since the Print layout overrides the intent, the overridden values are colored.
 The size did not color, since it's converted from Pixels, and will reflect the same size (converting using 72dpi).
 
-![Flyer sub-layout inheriting from Ad Master, with Intent Print and Unit Millimeters overridden in yellow](inheritance.png){.screenshot}
+![Flyer sub-layout inheriting from the default layout, with Intent Print and Unit Millimeters overridden in yellow](inheritance.png){.screenshot}
 
 ## Print
 

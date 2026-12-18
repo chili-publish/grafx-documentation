@@ -45,7 +45,7 @@ The **Downloads** tab shows all output files you have requested. When a file is 
 
 A download that produces several files at once appears as a single entry with the total number of files it contains. Use **Download all** to get every file in that entry as one ZIP file. An entry with only one file downloads that file directly, without a ZIP.
 
-Downloads you start from the editor are listed here too. See [Download from the editor](../edit-project/#download-from-the-editor).
+Downloads you start from the editor are listed here too. See [Download from the editor](/GraFx-Experience/end-user/edit-project/#download-from-the-editor).
 
 ## Lists
 
@@ -60,6 +60,6 @@ To create a new list, click the **+** button next to the Lists section in the si
 From any project card, you can:
 
 - **Edit** — reopen the project in the editing experience to make changes
-- **Print / Download** — produce output (see [Download and order output](../output-and-download/))
+- **Print / Download** — produce output (see [Download and order output](/GraFx-Experience/end-user/output-and-download/))
 - **Add to list** — organize the project into a list
 - **Context menu (...)** — access additional options such as duplicate or rename

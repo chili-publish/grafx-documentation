@@ -1,6 +1,6 @@
 # Extend GraFx Experience
 
-With the **GraFx Extension Framework**, you can add your own functionality to GraFx Experience. This section is for developers who build extensions: web apps that run inside the portal or the **Admin Console** and work with platform data.
+With the [GraFx Extension Framework](/GraFx-Experience/concepts/extensions/), you can add your own functionality to GraFx Experience. This section is for developers who build extensions: web apps that run inside the portal or the **Admin Console** and work with platform data.
 
 See also: [The concept of extensions](/GraFx-Experience/concepts/extensions/)
 
@@ -17,7 +17,7 @@ With an extension, you can:
 ## Hosting your extension
 
 !!! info "You choose where your extension runs"
-    You host the extension app yourself, or your customer or a third party hosts it. For now, CHILI GraFx does not host extension apps.
+    You host the extension app yourself, or your customer or a third party hosts it. CHILI GraFx does not host extension apps.
 
 GraFx Experience only needs a URL, not your code. Deploy the app where it suits you, and enter its HTTPS address as the **Base URL** of your [local extension](/GraFx-Developers/grafx-experience/create-local-extension/#capabilities).
 

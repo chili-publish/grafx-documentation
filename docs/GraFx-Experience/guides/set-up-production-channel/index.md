@@ -1,24 +1,24 @@
 # Set up a production channel
 
-This guide explains how to create a production channel in the CHILI GraFx extension and make it available to end users.
+This guide explains how to create a production channel in the GraFx admin and make it available to end users.
 
-See [Production channels](../../concepts/production-channels/) for a conceptual explanation of what production channels are.
+See [Production channels](/GraFx-Experience/concepts/production-channels/) for a conceptual explanation of what production channels are.
 
 ## Before you start
 
-- You need access to the CHILI GraFx extension admin console in GraFx Experience.
+- You need access to the GraFx admin (**Admin Console** > **Extensions** > **Installed** > **GraFx**).
 - User groups must be set up if you want to restrict channel access.
 
 ## Step 1: Create a production channel
 
-In the extension admin console, go to **Production Channels** and click **New production channel**. Fill in:
+In the GraFx admin, go to **Production channels** and click **Create**. Fill in:
 
 | Field | Description |
 |---|---|
 | Name | The channel name as shown to end users (e.g. "Printer West", "Digital Distribution") |
 | Type | Select **Print** or **Digital** |
 | Contact phone | Phone number of the production contact |
-| Contact email | Email address of the production contact |
+| Print manager email addresses | Up to five email addresses of the production contacts, separated by commas |
 | Available for user groups | Which user groups can see and use this channel |
 | Production outputs available for user group | Which outputs from this channel are visible to specific groups |
 
@@ -40,7 +40,7 @@ In **Settings → Production output settings**, you can configure how production
 | Default PDF output setting | The [output setting](/GraFx-Studio/concepts/output-settings/) from your CHILI GraFx environment used for production output PDFs. Options configured in that setting, such as outlined text or crop marks, are applied to every PDF sent to a production partner. If none is selected, production PDFs are generated with the environment's default PDF settings. |
 | Default PDF VDP output setting | The PDF output setting used when the project's template has an [output data source](/GraFx-Studio/concepts/connectors-data/#two-ways-to-use-a-data-connector). Select a PDF output setting that has **Data source** enabled, so a batch of PDFs is produced, one per record. |
 
-The dropdowns list the PDF output settings of the connected CHILI GraFx environment. They are read live, so a setting you just created appears the next time the settings view loads. See [Settings are read live from CHILI GraFx](../connect-to-chili-grafx/#settings-are-read-live-from-chili-grafx).
+The dropdowns list the PDF output settings of the connected CHILI GraFx environment. They are read live, so a setting you just created appears the next time the settings view loads. See [Settings are read live from CHILI GraFx](/GraFx-Experience/guides/connect-to-chili-grafx/#settings-are-read-live-from-chili-grafx).
 
 !!! note
     Project downloads already use the output settings configured on the template. The default output settings above only affect **production outputs** — files generated when a user sends a project to a production channel.

@@ -10,14 +10,14 @@ The variations typically follow one of these dimensions: **brand**, **channel**,
 
 ## Brand, sub-brand, campaign, and flavor
 
-A company rarely has just one face. A master brand often coexists with sub-brands, product lines, or flavors that share most of the identity but differ in a few defining elements.
+A company rarely has just one face. A parent brand often coexists with sub-brands, product lines, or flavors that share most of the identity but differ in a few defining elements.
 
-Model this with the master brand as the default theme, and one theme per sub-brand or flavor:
+Model this with the parent brand as the default theme, and one theme per sub-brand or flavor:
 
 - A beverage brand where each flavor has its own accent color and packaging imagery, while typography and logo placement stay identical.
 - A corporate brand with sub-brands that override the primary color and logo but inherit all text styles.
 
-Only the differences live in each theme — everything else follows the master brand automatically.
+Only the differences live in each theme — everything else follows the parent brand automatically.
 
 ![Digital Brand Default](theme10.png){.screenshot-full}
 

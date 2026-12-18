@@ -77,7 +77,7 @@ To remove a manual crop and return to automated behavior, switch the fit mode to
 
 ![The fit mode dropdown set to Manual crop, ready to be switched back to an automated mode](crop10.png){.screenshot}
 
-This resets the manual crop and reverts to any inherited crop settings from the master layout.
+This resets the manual crop and reverts to any inherited crop settings from the parent layout.
 
 ### Reset Manual Crop Override
 
