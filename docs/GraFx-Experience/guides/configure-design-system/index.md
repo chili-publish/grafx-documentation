@@ -5,18 +5,15 @@ This guide explains how to make a GraFx Studio Design System available in GraFx 
 ## Before you start
 
 - The Design System must exist in GraFx Studio.
-- GraFx Experience must be connected to your CHILI GraFx environment. See [Connect to CHILI GraFx](/GraFx-Experience/guides/connect-to-chili-grafx/).
 - You need access to the GraFx admin: **Admin Console** > **Extensions** > **Installed** > **GraFx**.
 
-## Step 1: Add the template
+## Step 1: Open the template
 
-In the GraFx admin, go to **Templates** and click **Add template**.
+In the GraFx admin, go to **Templates**.
 
-A picker opens with the templates in your connected CHILI GraFx environment. Each one shows a preview, its name, its folder and when it was last modified. Use search and sort to find the right one.
+Every template of your CHILI GraFx environment is added to this list automatically with the status **Needs configuration**. The name is taken from CHILI GraFx, and a reference is created from it. A template with this status is hidden from users; it only shows up in the admin list. Filter the list on **Needs configuration** to see what is still waiting for setup, and open the template you want to configure.
 
-Templates that are already added to GraFx Experience stay visible in the picker, but you can't select them a second time.
-
-Select the template. The template page opens in create mode, prefilled with the template you picked. You don't need to copy or paste a template ID.
+If the template is not in the list, click **Add template**. A picker opens with the templates in your CHILI GraFx environment. Each one shows a preview, its name, its folder and when it was last modified. Templates that are already added stay visible in the picker, but you can't select them a second time.
 
 ## Step 2: Fill in the general settings
 
@@ -45,7 +42,7 @@ In the **General** section, fill in:
 
 Fields support filtering and access control on the campaigns page. They are defined centrally in **Fields**. See [Manage fields](/GraFx-Experience/guides/manage-fields/).
 
-The **Field values** section lists every field that is enabled for templates, each with a control that matches its type. There is no separate step to add a field to the template.
+The **Field values** section lists every field that is enabled for templates, each with a control that matches its type.
 
 - Use **Select** fields to categorize the template (e.g. Template Type = Social Media).
 - Use **User Group** fields to restrict which user groups can see this template. If no user group field has a value, the template is visible to all users.
@@ -74,6 +71,8 @@ Users who don't match any row get the default GraFx Studio user interface and **
 
 Changes on the **General** tab are kept until you save or discard them, also when you switch tabs. As soon as something changes, a save bar appears. Click **Save** to store all changes at once, or **Discard** to go back to the saved state. The save bar tells you when **Reference** or **Name** is missing.
 
+Fields that are [required on templates](/GraFx-Experience/guides/manage-fields/#make-a-field-required-on-templates) are labelled **Required**. You can save a template that is not active without them, but you can't activate it until they have a value. An active template can't be saved when a required value is removed.
+
 ## Step 6: Publish the template version
 
 Open the **Versions** tab. The first version of a new template is a draft.
@@ -82,9 +81,15 @@ While the previews of the draft's layouts are being prepared, **Publish** is dis
 
 Version actions such as **Publish** run immediately. They don't require you to save first, and any unsaved changes on the **General** tab stay in the save bar.
 
-See [Template versioning](../../concepts/template-versioning/) for the full version lifecycle.
+See [Template versioning](/GraFx-Experience/concepts/template-versioning/) for the full version lifecycle.
 
-## Step 7: Verify
+## Step 7: Activate the template
+
+A template that was added automatically has the status **Needs configuration**. When it is configured and has a published version, set its status to **Active**, on the template page or with **Set active** in the **⋯** menu of the template list. Users then see it as a campaign.
+
+A template can't be activated while a [required field](/GraFx-Experience/guides/manage-fields/#make-a-field-required-on-templates) has no value. The error names the missing fields.
+
+## Step 8: Verify
 
 Open GraFx Experience as an end user and go to the campaigns page. Confirm the template appears with the correct name, main visual and field values, and that access is restricted as expected.
 

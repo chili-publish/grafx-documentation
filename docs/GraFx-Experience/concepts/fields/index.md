@@ -42,6 +42,12 @@ A field can be applied to one or more of the following:
 | Production channel | Controls which user groups can access a production channel |
 | Production output | Controls which user groups can view specific production outputs |
 
+## Required fields
+
+A field can be marked **Required** on templates. Every template then needs a value for it before it can be set to Active, so templates don't go live without the metadata that filters or access control depend on. Templates that are already active stay active, also without a value. Admins see which values are missing the next time they open the template, so review active templates after you make a field required. A template where no User Group field has a value is visible to all users.
+
+See [Make a field required on templates](/GraFx-Experience/guides/manage-fields/#make-a-field-required-on-templates).
+
 ## Relationship to templates
 
 Fields are defined centrally and then assigned to individual templates. When a field is assigned to a template, an admin sets its value for that template. The same field (e.g. "Template Type") can have different values on different templates.

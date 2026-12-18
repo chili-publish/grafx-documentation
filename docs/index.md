@@ -13,6 +13,16 @@
 
     ---
 
+    **Dec 18, 2026**: GraFx Experience 1.25: download from the editor, required fields and templates ready to configure
+
+    ![GraFx Experience icon for the GraFx Experience 1.25 release note](/assets/icon-GraFx-Experience.svg){.rn_icon}
+
+    Users download a project or a single layout straight from the editor, admins can make fields required on templates, and every template of the CHILI GraFx environment is listed, ready to configure.
+
+    [:octicons-arrow-right-24: Full Release Note](/release-notes/2026/12/18/grafx-experience-125-download-from-the-editor-required-fields-and-templates-ready-to-configure/)
+
+    ---
+
     **Dec 15, 2026**: GraFx Genie: a rebuilt Design Agent
 
     ![GraFx Genie icon for the rebuilt Design Agent release note](/assets/icon-Grafx-Genie.svg){.rn_icon}
@@ -60,16 +70,6 @@
     Draw custom shapes and edit image clipping paths with the new Pen tool, and place components straight from the Brand Kit panel.
 
     [:octicons-arrow-right-24: Full Release Note](/release-notes/2026/11/24/grafx-studio-pen-tool-and-components-in-the-brand-kit/)
-
-    ---
-
-    **Nov 18, 2026**: GraFx Experience 1.24: redesigned template page and live settings from CHILI GraFx
-
-    ![GraFx Experience icon for the GraFx Experience 1.24 release note](/assets/icon-GraFx-Experience.svg){.rn_icon}
-
-    Admins add and edit a template on one page, picked from the CHILI GraFx environment, and the next editing session, preview or output picks up Studio version and output setting changes without a manual refresh.
-
-    [:octicons-arrow-right-24: Full Release Note](/release-notes/2026/11/18/grafx-experience-124-redesigned-template-page-and-live-settings-from-chili-grafx/)
 
     ---
 

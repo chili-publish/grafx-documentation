@@ -2,6 +2,10 @@
 
 Tenant admins control how the portal looks before and after users log in: the logo in the main navigation, the icon in the browser tab, the images on the login page, and the visuals of each space.
 
+## Default look
+
+New tenants start with the look of CHILI GraFx: the same primary color, font and corner rounding. Tenants that already changed their color, font or rounding keep their own settings.
+
 ## Where branding images are set
 
 | Image | Where to set it | Where it appears |
@@ -22,7 +26,7 @@ During onboarding of a new tenant, the logo entered in the branding step is appl
 All branding images are selected from your local device. Where they are stored depends on how your tenant was set up:
 
 - **Tenants with the legacy Assets module** keep working as before: space images, Layouts page images and file settings are stored in Assets; tenant logo, favicon and login images are stored in GraFx Experience.
-- **New GraFx tenants without Assets** upload every branding image to **GraFx Media** in the connected CHILI GraFx environment, through the environment's default media connector. GraFx Experience keeps a copy for display, so the portal does not depend on the connector at render time.
+- **New GraFx tenants without Assets** upload every branding image to **GraFx Media** in your CHILI GraFx environment, through the environment's default media connector. GraFx Experience keeps a copy for display, so the portal does not depend on the connector at render time.
 
 For images uploaded to GraFx Media, replacing or removing a branding image only clears the reference in GraFx Experience. The file in GraFx Media is never deleted, so it stays available to other pages or templates that use it. Images stored in Assets or in GraFx Experience keep their existing behavior when they are replaced or removed.
 
