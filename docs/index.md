@@ -47,7 +47,7 @@
 
     ![GraFx Experience icon for the GraFx Experience 1.25 release note](/assets/icon-GraFx-Experience.svg){.rn_icon}
 
-    Users download a project or a single layout straight from the editor, admins can make fields required on templates, and every template of the CHILI GraFx environment is listed as soon as the environment is connected.
+    Users download a project or a single layout straight from the editor, admins can make fields required on templates, and every template of the CHILI GraFx environment is listed, ready to configure.
 
     [:octicons-arrow-right-24: Full Release Note](/release-notes/2026/11/25/grafx-experience-125-download-from-the-editor-required-fields-and-templates-ready-to-configure/)
 

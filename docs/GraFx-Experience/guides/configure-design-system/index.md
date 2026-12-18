@@ -12,11 +12,9 @@ This guide explains how to make a GraFx Studio Design System available in GraFx 
 
 In the GraFx admin, go to **Templates**.
 
-When GraFx Experience is connected to your CHILI GraFx environment, every template of that environment is added to this list with the status **Needs configuration**. The name is taken from CHILI GraFx, and a reference is created from it. A template with this status is hidden from users; it only shows up in the admin list. Filter the list on **Needs configuration** to see what is still waiting for setup, and open the template you want to configure.
+Every template of your CHILI GraFx environment is added to this list automatically with the status **Needs configuration**. The name is taken from CHILI GraFx, and a reference is created from it. A template with this status is hidden from users; it only shows up in the admin list. Filter the list on **Needs configuration** to see what is still waiting for setup, and open the template you want to configure.
 
-If the template is not in the list, click **Add template**. A picker opens with the templates in your connected CHILI GraFx environment. Each one shows a preview, its name, its folder and when it was last modified. Templates that are already added stay visible in the picker, but you can't select them a second time.
-
-You never need to copy or paste a template ID.
+If the template is not in the list, click **Add template**. A picker opens with the templates in your CHILI GraFx environment. Each one shows a preview, its name, its folder and when it was last modified. Templates that are already added stay visible in the picker, but you can't select them a second time.
 
 ## Step 2: Fill in the general settings
 
@@ -45,7 +43,7 @@ In the **General** section, fill in:
 
 Fields support filtering and access control on the campaigns page. They are defined centrally in **Fields**. See [Manage fields](/GraFx-Experience/guides/manage-fields/).
 
-The **Field values** section lists every field that is enabled for templates, each with a control that matches its type. There is no separate step to add a field to the template.
+The **Field values** section lists every field that is enabled for templates, each with a control that matches its type.
 
 - Use **Select** fields to categorize the template (e.g. Template Type = Social Media).
 - Use **User Group** fields to restrict which user groups can see this template. If no user group field has a value, the template is visible to all users.

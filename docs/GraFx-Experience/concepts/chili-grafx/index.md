@@ -17,7 +17,7 @@ Admins manage this in the **GraFx admin**: in the **Admin Console**, open **Exte
 ![The GraFx admin showing the main navigation with Templates, Fields, Production Channels, and Settings](ge4.png){.screenshot-full}
 
 **Templates**
-A template is a record in the GraFx admin that points to a Design System in GraFx Studio. It holds metadata (name, description, status, main visual) and configuration (field values, workflow settings). When GraFx Experience is connected to a CHILI GraFx environment, every template of that environment is added automatically with the status **Needs configuration**, hidden from users until an admin configures and activates it. The two stay linked without copying IDs. Templates appear to end users as campaigns in the portal.
+A template is a record in the GraFx admin that points to a Design System in GraFx Studio. It holds metadata (name, description, status, main visual) and configuration (field values, workflow settings). Every template of your CHILI GraFx environment is added automatically with the status **Needs configuration**, hidden from users until an admin configures and activates it. Templates appear to end users as campaigns in the portal.
 
 **Fields**
 Reusable metadata elements that can be attached to templates, projects, production channels, and outputs. Fields serve two purposes: categorizing content for search and filtering, and controlling which user groups can access which templates. See [Fields](/GraFx-Experience/concepts/fields/) for details.
