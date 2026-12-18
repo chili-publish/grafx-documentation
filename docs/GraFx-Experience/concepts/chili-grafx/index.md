@@ -17,13 +17,13 @@ Admins manage this in the **GraFx admin**: in the **Admin Console**, open **Exte
 ![The GraFx admin showing the main navigation with Templates, Fields, Production Channels, and Settings](ge4.png){.screenshot-full}
 
 **Templates**
-A template is a record in the GraFx admin that points to a Design System in GraFx Studio. It holds metadata (name, description, status, main visual) and configuration (field values, workflow settings). Admins add a template by picking the Design System from the templates in the connected CHILI GraFx environment, so the two stay linked without copying IDs. Templates appear to end users as campaigns in the portal.
+A template is a record in the GraFx admin that points to a Design System in GraFx Studio. It holds metadata (name, description, status, main visual) and configuration (field values, workflow settings). Every template of your CHILI GraFx environment is added automatically with the status **Needs configuration**, hidden from users until an admin configures and activates it. Templates appear to end users as campaigns in the portal.
 
 **Fields**
 Reusable metadata elements that can be attached to templates, projects, production channels, and outputs. Fields serve two purposes: categorizing content for search and filtering, and controlling which user groups can access which templates. See [Fields](/GraFx-Experience/concepts/fields/) for details.
 
 **Template versioning**
-Templates support a draft and published version cycle. After a change in GraFx Studio, an admin creates a new version, which is staged as a draft before being published to users. See [Template versioning](/GraFx-Experience/concepts/template-versioning/) for details.
+Templates support a draft and published version cycle. A change saved in GraFx Studio is staged as a draft, which an admin publishes to users. See [Template versioning](/GraFx-Experience/concepts/template-versioning/) for details.
 
 **Production channels**
 Define where output goes after a user finishes personalizing a template — a download, a print partner, or a digital endpoint. See [Production channels](/GraFx-Experience/concepts/production-channels/) for details.
@@ -36,8 +36,23 @@ Every file GraFx Experience generates, from template previews to production file
 
 Each template also has a status that decides whether users can see it. See [Template status](/GraFx-Experience/concepts/template-status/).
 
-## Connecting to CHILI GraFx
+## Settings are read live from CHILI GraFx
 
-GraFx Experience authenticates to your CHILI GraFx environment using a Client ID and Client Secret. These are created in **Integrations** inside CHILI GraFx.
+GraFx Experience reads the following from your CHILI GraFx environment each time it needs them, so a change in CHILI GraFx applies without any action in GraFx Experience:
 
-See the [Integrations concept](/CHILI-GraFx/concepts/integrations/) for details on how to generate credentials, and [Connect to CHILI GraFx](/GraFx-Experience/guides/connect-to-chili-grafx/) for step-by-step setup instructions.
+- **GraFx Studio version** — the next editing session that opens runs on the version set in the [environment settings](/CHILI-GraFx/guides/manage-environment-version/). A session that is already open keeps its version.
+- **User interfaces and output settings** — the next settings view, preview or output uses the changed value.
+
+If CHILI GraFx can't be reached, GraFx Experience uses the last values it read successfully, and the editor shows a warning. When no earlier values exist, the editor loads the latest GraFx Studio version.
+
+## Preview output settings
+
+Template and project previews are generated with an output setting per layout intent. Choose them in the GraFx admin:
+
+| Setting | Used for previews of |
+|---|---|
+| Digital static output setting | Digital static layouts |
+| Digital animated output setting | Digital animated layouts |
+| Print output setting | Print layouts |
+
+When nothing is selected, previews use the standard JPG setting. To follow preview generation, see [Outputs](/GraFx-Experience/admin/outputs/).

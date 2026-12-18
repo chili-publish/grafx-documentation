@@ -67,6 +67,7 @@ Open a user from **All users** to see their profile: status, the date they joine
 | **Status** | Set **Active user** or **Suspended user**. A suspended user can't sign in until you make the account active again |
 | **Role** | Choose **User**, **Admin**, or **Account Owner**. There is exactly one Account Owner per portal |
 | **Assigned groups** | See every group the user belongs to, and change them with **Add or remove groups** |
+| **Fields** | Set the values of the fields that are used on users. See [Capture information about users](/GraFx-Experience/guides/manage-fields/#capture-information-about-users) |
 
 To remove a user permanently, click the delete icon next to the status.
 

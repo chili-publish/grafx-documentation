@@ -77,6 +77,7 @@ plugins:
         'release-notes/experimental/index.md': 'release-notes/feature-maturity/index.md'
         'GraFx-Genie/design-agent/beta-status/index.md': 'GraFx-Genie/design-agent/capabilities/index.md'
         'GraFx-Experience/concepts/chili-grafx-extension/index.md': 'GraFx-Experience/concepts/chili-grafx/index.md'
+        'GraFx-Experience/guides/connect-to-chili-grafx/index.md': 'GraFx-Experience/concepts/chili-grafx/index.md'
         # 'release-notes/index.md': 'platform-updates/index.md'
   - search
   # Click a screenshot to open it full screen. Every image is wrapped unless it
@@ -400,7 +401,6 @@ nav:
             - 'Template status':                    'GraFx-Experience/concepts/template-status/index.md'
             - 'Production channels':                'GraFx-Experience/concepts/production-channels/index.md'
         - 'How to':
-            - 'Connect to CHILI GraFx':             'GraFx-Experience/guides/connect-to-chili-grafx/index.md'
             - 'Connect a DAM':                      'GraFx-Experience/guides/connect-a-dam/index.md'
             - 'Configure a Design System':          'GraFx-Experience/guides/configure-design-system/index.md'
             - 'Manage fields':                      'GraFx-Experience/guides/manage-fields/index.md'

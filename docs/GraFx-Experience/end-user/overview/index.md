@@ -45,23 +45,24 @@ In the upper right of the portal you find:
 |---|---|
 | **Language** (globe icon) | Switches the language of the portal |
 | **Support** (? icon) | Opens help or a support chat |
-| **Profile menu** (your avatar) | Opens **My profile**, support, and release notes, and lets you log out |
+| **Profile menu** (your avatar) | Opens **My account**, support, and release notes, and lets you log out |
 
 !!! note "Use a desktop browser"
     The portal is built for desktop browsers. Use a laptop or desktop computer to create projects and produce output.
 
-## Your profile
+## Your account
 
-Open your avatar in the upper right and select **My profile**:
+Open your avatar in the upper right and select **My account**. Your account opens in a dialog, so you stay on the page you were on:
 
 | Setting | What you can do |
 |---|---|
-| **Profile picture** | Upload or change your avatar |
+| **Profile photo** | Upload, change or delete your photo |
+| **First name** and **Last name** | Change how your name is shown |
+| **Email** | Shown for reference. It can't be changed here |
 | **Preferred language** | Choose the language of the portal and of the emails you receive. The globe icon changes the language temporarily |
-| **First name** and **Last name** | Shown for reference. Ask your admin if they need to change |
-| **Security settings** | Manage how you sign in, such as your password |
-| **My organizations** | See the organizations you belong to, and switch between them |
 | **Delete my account** | Remove your account permanently. This can't be undone. To leave only one organization, ask your admin instead |
+
+Your password is managed on the **Security** page, and **My organizations** lists the organizations you belong to.
 
 ## In this section
 
