@@ -12,6 +12,5 @@ Open it with the **GraFx Genie** button at the bottom of the left sidebar of the
 - [How the Design Agent works](/GraFx-Genie/design-agent/how-it-works/): what happens in a turn.
 - [Tutorial: your first template](/GraFx-Genie/design-agent/tutorial/): a hands-on start.
 - [What you can ask](/GraFx-Genie/design-agent/commands/): requests by area.
-- [Capabilities](/GraFx-Genie/design-agent/capabilities/): supported GraFx Studio features.
 - [Prepare your template](/GraFx-Genie/design-agent/template-setup/), [Brand Kit descriptions](/GraFx-Genie/design-agent/brand-kit-descriptions/) and [custom skills](/GraFx-Genie/design-agent/skills/): setup for good results.
 - Guides: [adapt a design](/GraFx-Genie/design-agent/adapt-a-design/) and [design from scratch](/GraFx-Genie/design-agent/design-from-scratch/).

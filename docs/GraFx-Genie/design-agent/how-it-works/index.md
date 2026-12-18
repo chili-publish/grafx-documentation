@@ -17,7 +17,7 @@ flowchart LR
 ```
 
 1. **It reads the live template**: layouts, the frames on the selected layout, variables, styles, Actions and the Brand Kit. Your own edits count too, so you can mix the chat and hand edits freely.
-2. **It changes the template**: using the same operations as the GraFx Studio workspace, with a few [exceptions](/GraFx-Genie/design-agent/capabilities/).
+2. **It changes the template**: using the same operations as the GraFx Studio workspace.
 3. **It checks its own work** as it goes: text that fits its frame, text that reads on its background, and room between elements and to the edges. It reads the result back, looks at the layout after a visual change, and checks it against your request. It fixes what is missing or wrong.
 4. **It replies**: see [What the reply tells you](#what-the-reply-tells-you).
 

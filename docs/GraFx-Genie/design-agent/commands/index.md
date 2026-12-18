@@ -1,6 +1,6 @@
 # What you can ask the Design Agent
 
-Ask the [Design Agent](/GraFx-Genie/design-agent/) in plain language; there is no command syntax. For what it supports, see [Capabilities](/GraFx-Genie/design-agent/capabilities/).
+Ask the [Design Agent](/GraFx-Genie/design-agent/) in plain language; there is no command syntax.
 
 Two habits help every request:
 
