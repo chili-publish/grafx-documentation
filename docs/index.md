@@ -13,6 +13,16 @@
 
     ---
 
+    **Dec 21, 2026**: Environment API: Experimental template import endpoints removed
+
+    ![CHILI GraFx icon for the Environment API 18.0.0 release note](/assets/icon-CHILI-GraFx.svg){.rn_icon}
+
+    Environment API 18.0.0 removes the two experimental template import endpoints. The v1 template import endpoints are unchanged.
+
+    [:octicons-arrow-right-24: Full Release Note](/release-notes/2026/12/21/environment-api-experimental-template-import-endpoints-removed/)
+  
+    ---
+  
     **Dec 21, 2026**: GraFx Studio: Figma plugin 1.6.0 with editable custom shapes
 
     ![GraFx Studio icon for the Figma plugin 1.6.0 release note](/assets/icon-GraFx-Studio.svg){.rn_icon}
