@@ -177,6 +177,20 @@ GraFx Studio groups the template variables by component instance in the variable
 
 ---
 
+## Type compatibility
+
+A component variable can be mapped to a template variable of these types. Data source variables can be mapped to every type.
+
+| Component variable | Template variable types |
+|---|---|
+| Short text | Short text, List, Number, Date |
+| Long text | Long text, Short text, List, Number, Date |
+| Rich text | Long text, Short text, List, Number, Date |
+| Image | Image, Short text, List |
+| Boolean | Boolean |
+| Number | Number |
+| Date | Date |
+
 ## Constraint compatibility
 
 Component variables can carry constraints — a number variable might be restricted to a specific range, a date variable might define a start date, end date, or excluded days. When you map a component variable to a template variable, these constraints apply at every point where a value enters the system.

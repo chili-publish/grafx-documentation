@@ -62,7 +62,7 @@ Output settings vary depending on the file format.
 
 See [Generic Settings](#generic-settings-all-formats)
 
-![The whole PDF panel: Bar width reduction, Outline text, Data source, Crop marks, Error handling and Watermark](os12.png){.screenshot-full}
+![The whole PDF panel: Bar width reduction, Outline text, Output data source, Crop marks, Error handling, Watermark, PDF output conversion, Color management, Image cropping, and Image resolution and compression](os12.png){.screenshot-full}
 
 ### Bar Width Reduction
 
@@ -96,6 +96,17 @@ Define offset and weight (thickness).
 
 ![Crop marks switched on, with Offset set to 3 Millimeters and Weight to 0.25 Points](os16.png){.screenshot}
 
+### Output layers as optional content groups
+
+Writes each included [layer](/GraFx-Studio/concepts/layers/) of the document as a named layer (optional content group) in the PDF. Off by default: the PDF is then flat.
+
+See [PDF layers](/GraFx-Studio/concepts/layers/#pdf-layers) for which layers are written, and whether they start switched on or off.
+
+In the API and in settings files, this setting is `outputLayersAsOptionalContentGroups`.
+
+!!! note
+    PDF 1.4 does not support layers. Converting the output to PDF 1.4 gives a flat PDF.
+
 ### PDF Output Conversion
 
 ![PDF Output version](os20.png){.screenshot}
@@ -109,9 +120,9 @@ Select the version required by your production partner.
 
 ### Color Management
 
-![Convert CMYK colors](os21.png){.screenshot}
+![Color management with Convert all CMYK colors to selected CMYK profile switched on, the Intended and Target CMYK profile lists, and the RGB switch disabled](os21.png){.screenshot}
 
-Enable **Convert CMYK colors** to activate color transformation during export.
+Enable **Convert all CMYK colors to selected CMYK profile** to activate color transformation during export.
 
 This applies to every CMYK color in the template, including the pixel data of placed CMYK images. Spot colors are not converted — they stay separate inks.
 
@@ -120,22 +131,22 @@ When enabled, you must define:
 - **Intended CMYK profile** (required)  
 - **Target CMYK profile** (required)
 
-#### Intended CMYK profile (required, if "Convert CMYK colors" is checked)
+#### Intended CMYK profile (required when CMYK conversion is on)
 
 Defines the original print condition the document is assumed to be prepared for.
 
 This setting tells the system how existing CMYK values should be interpreted.
 
-#### Target CMYK profile (required, if "Convert CMYK colors" is checked)
+#### Target CMYK profile (required when CMYK conversion is on)
 
 Defines the destination print condition to which colors are converted.
 
 !!! warning
     If the intended and target profiles do not reflect the actual production workflow, visible color shifts may occur.
 
-#### Convert RGB colors to CMYK colors
+#### Convert all RGB colors to selected CMYK profile
 
-Enable **Convert RGB colors to CMYK colors** to also convert RGB content — such as photos and colors defined in RGB — to the target CMYK profile during export.
+Enable **Convert all RGB colors to selected CMYK profile** to also convert RGB content — such as photos and colors defined in RGB — to the target CMYK profile during export.
 
 RGB conversion is a complementary step to CMYK conversion:
 
@@ -173,6 +184,52 @@ Content inside a placed PDF is converted in the same way as content you place di
 For a deeper explanation of color management concepts, see:
 
 - [Color Management in CHILI GraFx](/GraFx-Studio/concepts/color-management/)
+
+### Image Cropping
+
+Turn on **Remove cropped-out image data** to crop each image to the part that is visible in the PDF. The PDF gets smaller, and content you cropped out of an image, such as a person or a confidential detail, can't be extracted from the file.
+
+- Off by default.
+- Only image data is removed. Text and vector content outside the page stay as they are.
+- Cropped images may be recompressed during export.
+- Cropping adds processing time to each export.
+
+### Image Resolution and Compression
+
+Images are embedded at their original pixel dimensions by default. To make PDFs smaller, for example for on-screen use, choose an **Image quality**:
+
+![The Image quality list open on Original, High quality, Small file size and Custom, each with a one-line description](image-quality.png){.screenshot}
+
+| Image quality | Use | Color and grayscale images | Monochrome images |
+|---|---|---|---|
+| **Original** (default) | Keep images as they are. No extra processing time. | Unchanged | Unchanged |
+| **High quality** | Print | Above 450 ppi: downsampled to 300 ppi, JPEG Maximum | Above 1800 ppi: downsampled to 1200 ppi, CCITT Group 4 |
+| **Small file size** | Digital output | Color above 150 ppi: downsampled to 100 ppi; grayscale above 225 ppi: downsampled to 150 ppi; JPEG Low | Above 450 ppi: downsampled to 300 ppi, CCITT Group 4 |
+| **Custom** | Your own values | See below | See below |
+
+High quality and Small file size show their values in a read-only table. Downsampling uses bicubic interpolation.
+
+How downsampling works:
+
+- Resolution is measured per placement, from the size an image is drawn on the page.
+- Only images above the threshold (**Above**) are downsampled, to the **Downsample to** resolution. Images below it keep their original resolution.
+- Images are never upsampled.
+- Only downsampled images are recompressed. The others stay as they are.
+- Downsampling and compression add processing time to each export.
+
+#### Custom
+
+**Custom** has a group of settings for each image type: **Color images**, **Grayscale images** and **Monochrome images**. Custom starts from the values of the preset you had selected, or from High quality when you come from Original.
+
+| Setting | Options |
+|---|---|
+| **Downsampling** | Bicubic, Average, Subsampling or Off. Off keeps the resolution, hides Downsample to and Above, and applies the chosen compression to every image of that type. |
+| **Downsample to** | Target resolution in ppi, a whole number. |
+| **Above** | Threshold in ppi, a whole number, equal to or higher than Downsample to. |
+| **Compression** | Color and grayscale: JPEG, ZIP or Retain existing. Monochrome: CCITT Group 4, ZIP or Retain existing. |
+| **Quality** | JPEG only: Minimum, Low, Medium, High or Maximum. |
+
+When you reopen an output setting, values that match a preset open as that preset. Any other combination opens as Custom.
 
 ---
 

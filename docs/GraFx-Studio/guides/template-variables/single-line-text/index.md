@@ -44,7 +44,7 @@ The same limit is applied when the value comes in from a data source, ensuring c
 - When switching types, the value of the variable will be cleared.
 - Prefix and suffix settings are also available for multi-line text variables.
 - "Prevent line break" will prevent text wrap in the text frame.  
-This means an overflow warning will show.
+Text that doesn't fit shows a Text overflow error.
 
 ![Prevent line break setting](prevent_wrap.gif){.screenshot-full}
 

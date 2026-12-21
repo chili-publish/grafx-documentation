@@ -89,3 +89,11 @@ Action B is triggered by event 2
 Action C is triggered by event 1
 
 When event 1 is fired, the order of execution will be A → C → B.
+
+## Enable or disable an Action
+
+Choose **Enable** or **Disable** in an action's menu in the Actions panel. A disabled action keeps its triggers and script but doesn't run, and is marked **Disabled** in the list. Actions are enabled by default.
+
+![The menu of an action in the Actions panel: Edit, Rename, Duplicate, Disable and Delete](action-menu.png){.screenshot}
+
+![The action list with Show Selected Layout greyed out and marked Disabled](action-disabled.png){.screenshot}

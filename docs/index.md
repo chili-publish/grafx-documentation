@@ -13,6 +13,16 @@
 
     ---
 
+    **Dec 21, 2026**: GraFx Studio 1.50: Layers
+
+    ![GraFx Studio icon for the GraFx Studio 1.50 Layers release note](/assets/icon-GraFx-Studio.svg){.rn_icon}
+
+    Group frames on layers to stack, lock, show and hide them together per layout, and carry them into your PDF output as PDF layers.
+
+    [:octicons-arrow-right-24: Full Release Note](/release-notes/2026/12/21/grafx-studio-150-layers/)
+
+    ---
+
     **Dec 21, 2026**: Environment API: Experimental template import endpoints removed
 
     ![CHILI GraFx icon for the Environment API 18.0.0 release note](/assets/icon-CHILI-GraFx.svg){.rn_icon}
@@ -20,9 +30,9 @@
     Environment API 18.0.0 removes the two experimental template import endpoints. The v1 template import endpoints are unchanged.
 
     [:octicons-arrow-right-24: Full Release Note](/release-notes/2026/12/21/environment-api-experimental-template-import-endpoints-removed/)
-  
+
     ---
-  
+
     **Dec 21, 2026**: GraFx Studio: Figma plugin 1.6.0 with editable custom shapes
 
     ![GraFx Studio icon for the Figma plugin 1.6.0 release note](/assets/icon-GraFx-Studio.svg){.rn_icon}
@@ -60,26 +70,6 @@
     The rebuilt Design Agent designs faster, handles far more requests, and checks its own work as it goes.
 
     [:octicons-arrow-right-24: Full Release Note](/release-notes/2026/12/15/grafx-genie-a-rebuilt-design-agent/)
-
-    ---
-
-    **Dec 11, 2026**: GraFx Publisher: Adobe® InDesign® plugin 8.1.0.0
-
-    ![GraFx Publisher icon for the Adobe InDesign plugin 8.1.0.0 release note](/assets/icon-GraFx-Publisher.svg){.rn_icon}
-
-    A security release of the Adobe® InDesign® plugin with updated third-party components, for Adobe® InDesign® 2026.
-
-    [:octicons-arrow-right-24: Full Release Note](/release-notes/2026/12/11/grafx-publisher-adobe-indesign-plugin-8100/)
-
-    ---
-
-    **Dec 03, 2026**: GraFx Studio: Uploads in custom media connectors
-
-    ![GraFx Studio icon for the uploads in custom media connectors release note](/assets/icon-GraFx-Studio.svg){.rn_icon}
-
-    A new developer guide shows how to let end users upload images through your own media connector, the same way they upload to GraFx Media.
-
-    [:octicons-arrow-right-24: Full Release Note](/release-notes/2026/12/03/grafx-studio-uploads-in-custom-media-connectors/)
 
     ---
 
