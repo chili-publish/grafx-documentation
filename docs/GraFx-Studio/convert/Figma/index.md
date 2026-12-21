@@ -5,7 +5,7 @@
 The Figma plugin lets you export a frame from Figma and import it into **GraFx Studio** as a template.
 Figma is a great place to design, but it isn't built to produce hundreds of variants across formats and channels — that is what GraFx Studio does. The plugin turns finished Figma design work into a starting point for automation instead of something you rebuild by hand.
 
-**Current version:** 1.0.0
+**Current version:** 1.6.0
 **Supported operating systems:** Windows and macOS
 
 ## Elements of the conversion
@@ -124,8 +124,8 @@ The following shapes are supported:
 - Ellipses
 - Triangles
 - Polygons
+- Custom shapes, such as vectors and stars — exported as shape frames with a custom path, which you can reshape with the [Pen tool](/GraFx-Studio/guides/shape-frame/#edit-a-path) in GraFx Studio
 - Lines — exported as PDF
-- Custom shapes — exported as PDF
 
 Along with:
 
@@ -134,10 +134,11 @@ Along with:
 - Stroke weight
 - Different corner radius per corner
 - Image as a fill, with fill / fit / crop
-- An image used as a fill in a shape acts as a clipping mask
+- An image used as a fill in a shape acts as a clipping mask, including in a custom shape
 
 !!! warning "Known limitations in this version"
     - Only the **center** stroke position is supported
+    - A shape made of more than one path, such as a shape with a hole, is exported as PDF, and so is an image used as a fill in it. Preflight flags these shapes
 
 ## Drop shadows
 

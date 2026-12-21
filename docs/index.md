@@ -13,6 +13,16 @@
 
     ---
 
+    **Dec 21, 2026**: GraFx Studio: Figma plugin 1.6.0 with editable custom shapes
+
+    ![GraFx Studio icon for the Figma plugin 1.6.0 release note](/assets/icon-GraFx-Studio.svg){.rn_icon}
+
+    Custom shapes from Figma, such as vectors and stars, arrive in GraFx Studio as shapes you can keep editing with the Pen tool.
+
+    [:octicons-arrow-right-24: Full Release Note](/release-notes/2026/12/21/grafx-studio-figma-plugin-160-with-editable-custom-shapes/)
+
+    ---
+
     **Dec 18, 2026**: GraFx Experience 1.26: templates that follow GraFx Studio, fields on users and My account in a dialog
 
     ![GraFx Experience icon for the GraFx Experience 1.26 release note](/assets/icon-GraFx-Experience.svg){.rn_icon}
@@ -60,16 +70,6 @@
     A new developer guide shows how to let end users upload images through your own media connector, the same way they upload to GraFx Media.
 
     [:octicons-arrow-right-24: Full Release Note](/release-notes/2026/12/03/grafx-studio-uploads-in-custom-media-connectors/)
-
-    ---
-
-    **Nov 25, 2026**: Environment API: Modify projects without opening the editor
-
-    ![CHILI GraFx icon for the Environment API project modification release note](/assets/icon-CHILI-GraFx.svg){.rn_icon}
-
-    Integrations can now set a project's variables, layout and page size on the server, and run its Actions, through public Environment API endpoints.
-
-    [:octicons-arrow-right-24: Full Release Note](/release-notes/2026/11/25/environment-api-modify-projects-without-opening-the-editor/)
 
     ---
 
