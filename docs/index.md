@@ -13,6 +13,16 @@
 
     ---
 
+    **Dec 22, 2026**: GraFx Studio 1.50: Layers
+
+    ![GraFx Studio icon for the GraFx Studio 1.50 Layers release note](/assets/icon-GraFx-Studio.svg){.rn_icon}
+
+    Group frames on layers to stack, lock, show and hide them together per layout, and carry them into your PDF output as PDF layers.
+
+    [:octicons-arrow-right-24: Full Release Note](/release-notes/2026/12/22/grafx-studio-150-layers/)
+
+    ---
+
     **Dec 22, 2026**: GraFx Studio: Photoshop® plugin 1.6.0 with editable custom shapes
 
     ![GraFx Studio icon for the Photoshop plugin 1.6.0 release note](/assets/icon-GraFx-Studio.svg){.rn_icon}
@@ -20,16 +30,6 @@
     Custom shapes from Adobe® Photoshop® arrive in GraFx Studio as shapes you can keep editing with the Pen tool, and text and lines convert more accurately.
 
     [:octicons-arrow-right-24: Full Release Note](/release-notes/2026/12/22/grafx-studio-photoshop-plugin-160-with-editable-custom-shapes/)
-
-    ---
-
-    **Dec 21, 2026**: GraFx Studio 1.50: Layers
-
-    ![GraFx Studio icon for the GraFx Studio 1.50 Layers release note](/assets/icon-GraFx-Studio.svg){.rn_icon}
-
-    Group frames on layers to stack, lock, show and hide them together per layout, and carry them into your PDF output as PDF layers.
-
-    [:octicons-arrow-right-24: Full Release Note](/release-notes/2026/12/21/grafx-studio-150-layers/)
 
     ---
 
