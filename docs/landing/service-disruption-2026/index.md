@@ -16,7 +16,7 @@ hide:
 
 !!! warning "Status: Investigating"
 
-    **Last updated: 22 December 2026 at 19:10/ CET**
+    **Last updated: 22 December 2026 at 19:10 CET**
 
 On 22 December 2026, we identified unauthorized access to part of our Publisher platform. As a precaution, we have taken some services offline while we investigate.
 
