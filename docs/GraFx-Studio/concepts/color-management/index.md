@@ -103,7 +103,7 @@ Templates often contain RGB content — photos from a DAM, or brand colors defin
 During PDF export, RGB colors can be converted to the target CMYK profile as a complementary step to the CMYK conversion:
 
 - RGB colors with an embedded profile are converted using that profile.
-- Unmanaged RGB colors (no embedded profile) use the RGB source profile you select, such as sRGB or Adobe RGB (1998).
+- Unmanaged RGB colors (no embedded profile) use the **Intended RGB profile** you select, such as sRGB or Adobe RGB (1998).
 
 This ensures on-screen imagery reproduces predictably under the intended print condition.
 
@@ -197,7 +197,7 @@ In GraFx Studio PDF output settings, you control:
 - PDF version  
 - Intended CMYK profile  
 - Target CMYK profile  
-- Whether RGB colors are converted to CMYK, and which RGB source profile to assume for unmanaged colors  
+- Whether RGB colors are converted to CMYK, and which RGB profile to assume for unmanaged colors  
 
 When these settings match your production workflow, your exported PDFs remain consistent, compliant, and brand-safe.
 

@@ -94,6 +94,9 @@ When the text cursor is inside a bulleted or numbered list item.
 |Open layers/timeline panel|||❇️|
 |Open assets panel|||❇️|
 |Open styles panel|||❇️|
+|Open GraFx Genie and focus its chat input [^3]|/|/|✅|
+
+[^3]: In the template and component workspaces, while you are not typing text. On an AZERTY keyboard, use Shift+:.
 
 ## Zoom
 

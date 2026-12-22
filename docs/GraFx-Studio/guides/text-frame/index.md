@@ -176,13 +176,13 @@ For creative automation, text frames often need to handle datasets with varying 
 
 #### Text Overflow
 
-With no resizing option selected, text that exceeds the frame will trigger a yellow Text overflow indicator below the frame.
+With no resizing option selected, text that exceeds the frame shows a red Text overflow error below the frame.
 
-![The bottom edge of a selected frame on the canvas, with a yellow warning badge beside a refresh button](overflow.png){.screenshot}
+![A selected text frame whose text doesn't fit, with a red error badge below the frame](text-overflow.png){.screenshot}
 
 See also [Output Settings](/GraFx-Studio/guides/output/settings/) to define how Batch output should handle text overflow.
 
-![Error handling settings with Fail output set to On errors and Continue batch output after failure switched off](errorhandling.png){.screenshot}
+![Error handling section of the output settings, with Continue batch output after failure switched off](errorhandling.png){.screenshot}
 
 #### Copyfitting
 

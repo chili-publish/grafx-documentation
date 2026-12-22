@@ -4,6 +4,8 @@ import re
 from datetime import date
 from xml.sax.saxutils import escape
 
+from mkdocs.plugins import event_priority
+
 # Remove GraFx Publisher and unlisted landing pages from search. Pages stay
 # published; they're just kept out of the local search box, marked noindex for
 # Google, and dropped from the sitemap.
@@ -43,6 +45,21 @@ def on_page_markdown(markdown, page, config, files, **kwargs):
     if summary and page.canonical_url:
         _email_summaries[page.canonical_url] = " ".join(str(summary).split())
     return markdown
+
+
+@event_priority(-101)
+def on_page_context(context, page, config, **kwargs):
+    """Make images zoom on the release notes overview pages.
+
+    The blog plugin renders the posts on its overview, archive and category
+    pages itself, so the glightbox plugin never sees them. It adds the posts to
+    the context at priority -100, so this has to run after it.
+    """
+    glightbox = config.plugins.get("glightbox")
+    if glightbox:
+        for post in context.get("posts") or []:
+            post.content = glightbox.on_page_content(post.content, page, config)
+    return context
 
 
 def on_post_page(output, page, config, **kwargs):
