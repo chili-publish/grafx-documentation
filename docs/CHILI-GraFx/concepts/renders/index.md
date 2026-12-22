@@ -73,16 +73,13 @@ The first 50 renders are counted individually, then each subsequent set of 10 ad
 
 The formula is applied per [output task](/GraFx-Studio/concepts/output-tasks/), based on the number of records in that task. How the result is delivered makes no difference: whether the task produces one PDF containing all records or several PDF files each containing a part of them, the render count is identical.
 
-Splitting a single task across several files is a deliberate option, set through the [Output API](/GraFx-Developers/grafx-studio/supplementary-materials/variable-data-printing-with-output-api/) in your integration. The `maxRecordsPerFile` property defines how many records end up in each PDF file:
+Splitting a single task across several files is a deliberate option. Set **Max records per file** in the [PDF output settings](/GraFx-Studio/guides/output/settings/#data-source), or use the [Output API](/GraFx-Developers/grafx-studio/supplementary-materials/variable-data-printing-with-output-api/) in your integration. The `maxRecordsPerFile` property defines how many records end up in each PDF file:
 
 ```json
 "maxRecordsPerFile": 2400
 ```
 
 The task still counts as one, whatever value you use.
-
-!!! info
-	`maxRecordsPerFile` is available via the API only. There is no equivalent setting in the GraFx Studio interface.
 
 !!! Note
 	**Same task, same renders**

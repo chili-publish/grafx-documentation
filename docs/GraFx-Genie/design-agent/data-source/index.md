@@ -44,10 +44,10 @@ The reply names the data source, the matched columns, and the renamed or new var
 
 ## 3. Step through the rows
 
-In **Run** mode, step through the rows to see each one on the canvas. For output of every row, switch on **Data source** in the [output settings](/GraFx-Studio/guides/output/settings/#data-source):
+In **Run** mode, step through the rows to see each one on the canvas. For output of every row, switch on **Use data source** in the [output settings](/GraFx-Studio/guides/output/settings/#data-source):
 
 - **JPG, PNG, GIF and MP4**: one file per row, in a ZIP.
-- **PDF**: one PDF with a page per row. To split the rows over several PDFs, use `maxRecordsPerFile` in the [Output API](/GraFx-Developers/grafx-studio/supplementary-materials/variable-data-printing-with-output-api/); GraFx Studio has no setting for it.
+- **PDF**: one PDF with a page per row. To split the rows over several PDFs, set **Max records per file** in the output setting.
 
 ## Change or remove the data source
 

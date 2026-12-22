@@ -62,7 +62,7 @@ Output settings vary depending on the file format.
 
 See [Generic Settings](#generic-settings-all-formats)
 
-![The whole PDF panel: Bar width reduction, Outline text, Output data source, Crop marks, Error handling, Watermark, PDF output conversion, Color management, Image cropping, and Image resolution and compression](os12.png){.screenshot-full}
+![The whole PDF panel: Bar width reduction, Outline text, Output data source, Crop marks, Error handling, Watermark, PDF output conversion, Optional Content Groups, Color management, Image cropping, and Image resolution and compression](os12.png){.screenshot-full}
 
 ### Bar Width Reduction
 
@@ -80,7 +80,18 @@ This removes font dependencies in the resulting PDF.
 
 When enabled, includes all records from the data source in the output.
 
-![Data source section of the PDF settings, with Use data source switched on](output.png){.screenshot}
+![Output data source section of the PDF settings, with Use data source switched on, Max records per file set to 1 and the File name column field](pdf-data-source.png){.screenshot}
+
+With **Use data source** on, two more settings appear:
+
+| Setting | Effect |
+|---|---|
+| **Max records per file** | Splits the output over several PDFs, each with at most this number of records. Leave it empty for the default of 10,000. |
+| **File name column** | Name of the data source column to name the files after. Each PDF gets the value of its record. Available when **Max records per file** is 1. |
+
+A record without a usable value in that column gets the default file name. When a name occurs more than once, the next files get `(2)`, `(3)` and so on. Characters that aren't allowed in file names are removed.
+
+In the API, these settings are `maxRecordsPerFile` and `dataSourceFileNameProperty`.
 
 ### Error Handling
 
@@ -96,17 +107,6 @@ Define offset and weight (thickness).
 
 ![Crop marks switched on, with Offset set to 3 Millimeters and Weight to 0.25 Points](os16.png){.screenshot}
 
-### Output layers as optional content groups
-
-Writes each included [layer](/GraFx-Studio/concepts/layers/) of the document as a named layer (optional content group) in the PDF. Off by default: the PDF is then flat.
-
-See [PDF layers](/GraFx-Studio/concepts/layers/#pdf-layers) for which layers are written, and whether they start switched on or off.
-
-In the API and in settings files, this setting is `outputLayersAsOptionalContentGroups`.
-
-!!! note
-    PDF 1.4 does not support layers. Converting the output to PDF 1.4 gives a flat PDF.
-
 ### PDF Output Conversion
 
 ![PDF Output version](os20.png){.screenshot}
@@ -117,6 +117,23 @@ Example:
 - PDF 1.4, 1.5, 1.6 or 1.7 (default)
 
 Select the version required by your production partner.
+
+PDF 1.4 can only be selected when [Output layers as optional content groups](#output-layers-as-optional-content-groups) is off.
+
+### Output layers as optional content groups
+
+Writes each included [layer](/GraFx-Studio/concepts/layers/) of the document as a named layer (optional content group) in the PDF, so layers can be switched on and off in a PDF viewer. On by default. With the switch off, the PDF is flat.
+
+![The Optional Content Groups section, with Output layers as optional content groups switched on](optional-content-groups.png){.screenshot}
+
+See [PDF layers](/GraFx-Studio/concepts/layers/#pdf-layers) for which layers are written, and whether they start switched on or off.
+
+Layers need PDF 1.5 or later:
+
+- While the switch is on, **PDF 1.4** can't be selected in **Convert to version**.
+- With **PDF 1.4** selected, the switch is off and disabled, and the PDF is flat.
+
+In the API and in settings files, this setting is `outputLayersAsOptionalContentGroups`. When it is not set, layers are written, except for PDF 1.4.
 
 ### Color Management
 
@@ -152,9 +169,9 @@ RGB conversion is a complementary step to CMYK conversion:
 
 - The switch becomes available once both the **Intended CMYK profile** and **Target CMYK profile** are set. Until then, it is visible but disabled, with a tooltip explaining why.
 - RGB colors with an embedded profile are converted using that embedded profile.
-- For unmanaged RGB colors (no embedded profile), select the assumed source profile in the **RGB source profile** dropdown that appears when the switch is on.
+- For unmanaged RGB colors (no embedded profile), select the assumed source profile in the **Intended RGB profile** list that appears when the switch is on.
 
-Available RGB source profiles:
+Available RGB profiles:
 
 - Adobe RGB (1998)
 - Apple RGB
@@ -187,7 +204,16 @@ For a deeper explanation of color management concepts, see:
 
 ### Image Cropping
 
-Turn on **Remove cropped-out image data** to crop each image to the part that is visible in the PDF. The PDF gets smaller, and content you cropped out of an image, such as a person or a confidential detail, can't be extracted from the file.
+Turn on **Remove cropped-out image data** to remove the parts of images that fall outside the visible area of the PDF. The PDF gets smaller, and content you cropped out of an image, such as a person or a confidential detail, can't be extracted from the file.
+
+![Remove cropped-out image data switched on, with Keep image data set to Inside the page and bleed](image-cropping.png){.screenshot}
+
+**Keep image data** sets which part of each image stays in the PDF:
+
+- **Inside the page and bleed** (default)
+- **Inside the page**
+
+Good to know:
 
 - Off by default.
 - Only image data is removed. Text and vector content outside the page stay as they are.

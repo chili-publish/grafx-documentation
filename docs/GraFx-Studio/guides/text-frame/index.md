@@ -182,7 +182,7 @@ With no resizing option selected, text that exceeds the frame shows a red Text o
 
 See also [Output Settings](/GraFx-Studio/guides/output/settings/) to define how Batch output should handle text overflow.
 
-![Error handling settings with Fail output set to On errors and Continue batch output after failure switched off](errorhandling.png){.screenshot}
+![Error handling section of the output settings, with Continue batch output after failure switched off](errorhandling.png){.screenshot}
 
 #### Copyfitting
 

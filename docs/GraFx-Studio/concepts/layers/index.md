@@ -80,13 +80,13 @@ PNG, JPG, GIF, MP4 and HTML output is always flat. It contains the visible layer
 
 ### PDF layers
 
-With **Output layers as optional content groups** switched on in the [PDF output settings](/GraFx-Studio/guides/output/settings/#output-layers-as-optional-content-groups), each included layer becomes a named layer in the PDF, top layer first:
+The PDF output setting [Output layers as optional content groups](/GraFx-Studio/guides/output/settings/#output-layers-as-optional-content-groups) is on by default. Each included layer becomes a named layer in the PDF, top layer first:
 
 - A visible layer starts switched on in the PDF.
 - A hidden layer set to **Always included** is in the PDF, switched off.
 - **Not included** layers, and layers hidden by a condition, are left out.
 
-With the setting off, the PDF is flat and contains only the layers that are visible and included.
+With the setting off, or with PDF 1.4 output, the PDF is flat and contains only the layers that are visible and included.
 
 ## Layers in the SDK
 
