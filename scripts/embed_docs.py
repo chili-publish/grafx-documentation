@@ -29,6 +29,10 @@ from scripts.records import build_records
 SITE_URL = "https://docs.chiligrafx.com/"
 BATCH = 96
 
+# Unlisted direct-link pages (see hooks.py). Temporary content such as incident
+# updates must not end up in the AI store, where it would go stale.
+EXCLUDE_PREFIXES = ("landing/",)
+
 _FRONTMATTER = re.compile(r"^---\n.*?\n---\n", re.DOTALL)
 
 
@@ -60,9 +64,11 @@ def strip_frontmatter(md: str) -> str:
 
 
 def iter_pages(docs_dir: Path):
-    """Yield (src_uri, markdown) for every .md page under docs/."""
+    """Yield (src_uri, markdown) for .md pages under docs/, minus EXCLUDE_PREFIXES."""
     for path in sorted(docs_dir.rglob("*.md")):
         src_uri = path.relative_to(docs_dir).as_posix()
+        if src_uri.startswith(EXCLUDE_PREFIXES):
+            continue
         text = strip_frontmatter(path.read_text(encoding="utf-8"))
         yield src_uri, text
 
