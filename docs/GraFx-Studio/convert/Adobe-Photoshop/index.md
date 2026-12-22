@@ -62,7 +62,7 @@ You can choose to ignore, and the kerning will default to Metric in GraFx Studio
 
     ![The unpacked ZIP contents: an assets folder of PDFs, document.json and GraFx_Studio_Exporter.log](psd07.png){.screenshot}  
     - A log file with info about the plugin version, the Adobe app version, current date, and plugin warnings or errors caught during the document preflight or export  
-    - The log file is named `GraFx_Studio_Exporter.log`  
+    - The log file is named `GraFx_Studio_Exporter.log` and covers the latest preflight and export only  
     - The zip file name format: `<selected_artboard>_<document_name>(<optional_duplicate_copy_version>).zip`
 
 ### Import into GraFx Studio
@@ -108,6 +108,17 @@ When the document resolution differs from 72 PPI, preflight shows a warning and 
 
 Documents at 72 PPI convert without this warning.
 
+## Shape support
+
+Shapes on their own layer are exported as shape frames, with their fill and stroke:
+
+- **Built-in shapes** — Rectangle, Ellipse, Triangle — arrive as the matching GraFx Studio shape
+- **Custom shapes** — any other shape with a single path — arrive as a shape frame with a custom path, which you can reshape with the [Pen tool](/GraFx-Studio/guides/shape-frame/#edit-a-path)
+
+!!! warning "Known limitations in this version"
+    - A shape made of more than one path, such as merged shapes or a shape with a hole, is exported as PDF. Preflight flags these shapes
+    - Lines are exported as PDF, with a preflight warning
+
 ## Drop Shadow support
 
 Drop shadows authored in Adobe® Photoshop® are supported and converted into GraFx Studio with defined constraints.
@@ -150,7 +161,7 @@ Stroke color and width on clipping masks are preserved, as are corner properties
 !!! info "A preflight warning is shown for every document containing clipping masks"
     A clipping mask in Photoshop® is effectively an object with a fill, which is normally invisible. If the mask extends outside the clipped image, Photoshop® shows that overflowing fill — GraFx Studio does not. The plugin doesn't check whether a mask actually extends outside its frame, so one global warning is shown whenever the document contains at least one clipping mask. If your masks stay within their frames, you can safely ignore it.
 
-Unsupported clipping setups — such as merged or combined shapes, masks on a group of layers, or complex paths — are flagged by preflight.
+A clipping mask made of more than one path, such as merged or combined shapes, is exported as PDF together with its image. Preflight flags these masks, as well as masks on a group of layers.
 
 ## Compatibility
 
@@ -172,16 +183,19 @@ The plugin has been tested and is compatible with Adobe Photoshop 2025, 2026.
 | **Text Objects**       | Font (name and style)                     | ✅                |                                                    |
 |                        | Small Caps                               | ❌                | Converted to lowercase; preflight warning shown    |
 |                        | Text styles (character/inline mix)       | ⚠️                | May miss styles; avoid using both in same object   |
+|                        | Horizontal alignment                     | ✅                | Includes the alignment of the last line in justified text |
+|                        | Fill opacity                             | ✅                | The **Fill** value of the text layer               |
 |                        | Text columns                             | ✅                | Column layout text layers supported                |
 |                        | Bullet lists                             | ⚠️                | Exported; indentation may differ slightly          |
 |                        | Numbered lists                           | ⚠️                | Exported; exact numbered markers may not be preserved |
 | **Paragraph/Character Styles** | Automatic generation of styles   | ✅                | Generated for each text object                     |
 |                        | Preserve original style names            | ❌                | Default names like 'Paragraph Style 1'             |
 | **Shapes**             | Basic shape export                       | ✅                |                                                    |
-|                        | Line shapes                              | ❌                | Exported as vector graphics; preflight warning     |
-|                        | Merged shapes on one layer               | ❌                | Exported as vector graphics; preflight warning     |
+|                        | Custom shapes (single path)              | ✅                | Editable shape frame with a custom path — see [Shape support](#shape-support) |
+|                        | Line shapes                              | ❌                | Exported as PDF; preflight warning                 |
+|                        | Shapes with more than one path, including merged shapes | ❌ | Exported as PDF; preflight warning                 |
 |                        | Clipping mask — built-in shape           | ✅                | Rectangle, Ellipse, Polygon; stroke and corner properties preserved |
-|                        | Clipping mask — custom path              | ✅                | Stroke color and width preserved; complex paths trigger preflight |
+|                        | Clipping mask — custom path              | ✅                | Stroke color and width preserved; masks with more than one path are exported as PDF |
 | **Blending**           | Most blend modes                         | ✅                | Unsupported modes trigger preflight                |
 |                        | Blend modes on vector export             | ⚠️                | Added later in Studio as image property            |
 | **Colors**             | RGB and CMYK modes                       | ✅                |                                                    |
@@ -221,6 +235,6 @@ The plugin has been tested and is compatible with Adobe Photoshop 2025, 2026.
 ## Things to consider
 
 - Color names are not preserved  
-- Unsupported shape types are converted to vector graphics with a preflight warning  
+- Lines and shapes with more than one path are converted to PDF with a preflight warning  
 - Small Caps text is converted to lowercase  
 - Blend modes on vector-exported items are applied later in Studio, not in the exported PDF  

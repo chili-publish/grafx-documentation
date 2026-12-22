@@ -13,6 +13,16 @@
 
     ---
 
+    **Dec 22, 2026**: GraFx Studio: Photoshop® plugin 1.6.0 with editable custom shapes
+
+    ![GraFx Studio icon for the Photoshop plugin 1.6.0 release note](/assets/icon-GraFx-Studio.svg){.rn_icon}
+
+    Custom shapes from Adobe® Photoshop® arrive in GraFx Studio as shapes you can keep editing with the Pen tool, and text and lines convert more accurately.
+
+    [:octicons-arrow-right-24: Full Release Note](/release-notes/2026/12/22/grafx-studio-photoshop-plugin-160-with-editable-custom-shapes/)
+
+    ---
+
     **Dec 21, 2026**: Environment API: Experimental template import endpoints removed
 
     ![CHILI GraFx icon for the Environment API 18.0.0 release note](/assets/icon-CHILI-GraFx.svg){.rn_icon}
@@ -60,26 +70,6 @@
     The rebuilt Design Agent designs faster, handles far more requests, and checks its own work as it goes.
 
     [:octicons-arrow-right-24: Full Release Note](/release-notes/2026/12/15/grafx-genie-a-rebuilt-design-agent/)
-
-    ---
-
-    **Dec 11, 2026**: GraFx Publisher: Adobe® InDesign® plugin 8.1.0.0
-
-    ![GraFx Publisher icon for the Adobe InDesign plugin 8.1.0.0 release note](/assets/icon-GraFx-Publisher.svg){.rn_icon}
-
-    A security release of the Adobe® InDesign® plugin with updated third-party components, for Adobe® InDesign® 2026.
-
-    [:octicons-arrow-right-24: Full Release Note](/release-notes/2026/12/11/grafx-publisher-adobe-indesign-plugin-8100/)
-
-    ---
-
-    **Dec 03, 2026**: GraFx Studio: Uploads in custom media connectors
-
-    ![GraFx Studio icon for the uploads in custom media connectors release note](/assets/icon-GraFx-Studio.svg){.rn_icon}
-
-    A new developer guide shows how to let end users upload images through your own media connector, the same way they upload to GraFx Media.
-
-    [:octicons-arrow-right-24: Full Release Note](/release-notes/2026/12/03/grafx-studio-uploads-in-custom-media-connectors/)
 
     ---
 
