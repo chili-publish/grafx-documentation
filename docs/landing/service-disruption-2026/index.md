@@ -16,7 +16,7 @@ hide:
 
 !!! warning "Status: Investigating"
 
-    **Last updated: 22 December 2026 at 17:23 CET**
+    **Last updated: 22 December 2026 at 18:40 CET**
 
 On 22 December 2026, we identified unauthorized access to part of our Publisher platform. As a precaution, we have taken some services offline while we investigate.
 
@@ -29,7 +29,7 @@ On 22 December 2026, we identified unauthorized access to part of our Publisher 
 ## Timeline
 
 All times are in CET, latest first. This page refreshes automatically every minute.
-
+- **22 December, 18:40:** Root cause of unauthorized access and resolution steps identified. Continued investigation and implementation ongoing.
 - **22 December, 17:22:** Services around GraFx Platform and GraFx Studio taken offline.
 - **22 December, 17:00:** Some services taken offline for further investigation.
 
