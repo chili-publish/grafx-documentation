@@ -14,13 +14,14 @@ hide:
 
 # Service disruption: GraFx Platform
 
-!!! warning "Status: Identified"
+!!! warning "Status: Investigation"
 
-    **Last updated: 22 December 2026 at 20:31 CET**
+    **Last updated: 22 December 2026 at 21:13 CET**
 
-On 22 December 2026, we identified unauthorized access to multiple parts of the GraFx Platform. As a precaution, we have taken services offline while we investigate.
+On 22 December 2026, we identified unauthorized access to multiple parts of the GraFx Platform. As a precaution, we have taken services offline while we investigate. **We do not anticipate service restoration until 23 December 2026 at the earliest.**
 
-**What this means for you:** You will be unable to access the following services:
+**What this means for you:** You will be unable to access the following services:  
+
 - GraFx Platform
 - GraFx Media 
 - GraFx Experience
@@ -34,7 +35,6 @@ Change your passwords. If you use the same password anywhere else, change it the
 ### Action recommended once services are restored 
 Rotate your client secrets and client IDs.  
 
-
 **What happens next:** We will post updates on this page.
 
 **Need help?** Contact [support@chili-publish.com](mailto:support@chili-publish.com)
@@ -44,7 +44,7 @@ Rotate your client secrets and client IDs.
 All times are in CET, latest first. This page refreshes automatically every minute.
 
 - **22 December, 20:31:** Further investigation has determined that unauthorized access was not limited to Publisher, other services under the GraFx Platform were also accessed.
-- **22 Decemebr, 19:46:** Impacted services scope increased to include Kadanza DAM instances
+- **22 December, 19:46:** Impacted services scope increased to include Kadanza DAM instances
 - **22 December, 19:10:** Investigation is ongoing. Root causes of unauthorized access, and appropriate resolution steps, have been identified and implementation is in progress.
 - **22 December, 17:22:** Services around GraFx Platform and GraFx Studio taken offline.
 - **22 December, 17:00:** Some services taken offline for further investigation.
