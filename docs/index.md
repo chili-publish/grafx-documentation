@@ -13,6 +13,16 @@
 
     ---
 
+    **Dec 22, 2026**: GraFx Studio: Photoshop® plugin 1.6.0 with editable custom shapes
+
+    ![GraFx Studio icon for the Photoshop plugin 1.6.0 release note](/assets/icon-GraFx-Studio.svg){.rn_icon}
+
+    Custom shapes from Adobe® Photoshop® arrive in GraFx Studio as shapes you can keep editing with the Pen tool, and text and lines convert more accurately.
+
+    [:octicons-arrow-right-24: Full Release Note](/release-notes/2026/12/22/grafx-studio-photoshop-plugin-160-with-editable-custom-shapes/)
+
+    ---
+
     **Dec 21, 2026**: GraFx Studio 1.50: Layers
 
     ![GraFx Studio icon for the GraFx Studio 1.50 Layers release note](/assets/icon-GraFx-Studio.svg){.rn_icon}
@@ -60,16 +70,6 @@
     Users download a project or a single layout straight from the editor, admins can make fields required on templates, and every template of the CHILI GraFx environment is listed, ready to configure.
 
     [:octicons-arrow-right-24: Full Release Note](/release-notes/2026/12/18/grafx-experience-125-download-from-the-editor-required-fields-and-templates-ready-to-configure/)
-
-    ---
-
-    **Dec 15, 2026**: GraFx Genie: a rebuilt Design Agent
-
-    ![GraFx Genie icon for the rebuilt Design Agent release note](/assets/icon-Grafx-Genie.svg){.rn_icon}
-
-    The rebuilt Design Agent designs faster, handles far more requests, and checks its own work as it goes.
-
-    [:octicons-arrow-right-24: Full Release Note](/release-notes/2026/12/15/grafx-genie-a-rebuilt-design-agent/)
 
     ---
 
