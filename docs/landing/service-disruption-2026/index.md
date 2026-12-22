@@ -14,20 +14,26 @@ hide:
 
 # Service disruption: GraFx Platform
 
-!!! warning "Status: Investigating"
+!!! warning "Status: Identified"
 
-    **Last updated: 22 December 2026 at 19:46 CET**
+    **Last updated: 22 December 2026 at 20:31 CET**
 
-On 22 December 2026, we identified unauthorized access to part of our Publisher platform. As a precaution, we have taken some services offline while we investigate.
+On 22 December 2026, we identified unauthorized access to multiple parts of the GraFx Platform. As a precaution, we have taken services offline while we investigate.
 
-**What this means for you:** You may be unable to access the following services:
+**What this means for you:** You will be unable to access the following services:
 - GraFx Platform
 - GraFx Media 
 - GraFx Experience
 - GraFx Publisher
 - Kadanza DAM instances
   
-We do not currently have an estimated restoration time.
+We do not currently have an estimated restoration time. We will notify you once they are back up.  
+
+### Action recommended now 
+Change your passwords. If you use the same password anywhere else, change it there too.  
+### Action recommended once services are restored 
+Rotate your client secrets and client IDs.  
+
 
 **What happens next:** We will post updates on this page.
 
@@ -37,6 +43,7 @@ We do not currently have an estimated restoration time.
 
 All times are in CET, latest first. This page refreshes automatically every minute.
 
+- **22 December, 20:31:** Further investigation has determined that unauthorized access was not limited to Publisher, other services under the GraFx Platform were also accessed.
 - **22 Decemebr, 19:46:** Impacted services scope increased to include Kadanza DAM instances
 - **22 December, 19:10:** Investigation is ongoing. Root causes of unauthorized access, and appropriate resolution steps, have been identified and implementation is in progress.
 - **22 December, 17:22:** Services around GraFx Platform and GraFx Studio taken offline.
