@@ -16,7 +16,7 @@ hide:
 
 !!! warning "Status: Investigation"
 
-    **Last updated: 22 December 2026 at 22:20 CET**
+    **Last updated: 22 December 2026 at 23:36 CET**
 
 On 22 December 2026, we identified unauthorized access to multiple parts of the GraFx Platform. As a precaution, we have taken services offline while we investigate. **We do not anticipate service restoration until 23 December 2026 at the earliest.**  
 
@@ -45,7 +45,7 @@ Rotate your client secrets and client IDs.
 
 All times are in CET, latest first. This page refreshes automatically every minute.
 
-- **22 December, 22:20:** Our teams are continuing to work on resolving the security incident impacting CHILI services.
+- **22 December, 23:36:** Our teams are continuing to work on resolving the security incident impacting CHILI services.
 - **22 December, 20:31:** Further investigation has determined that unauthorized access was not limited to Publisher, other services under the GraFx Platform were also accessed.
 - **22 December, 19:46:** Impacted services scope increased to include Kadanza DAM instances
 - **22 December, 19:10:** Investigation is ongoing. Root causes of unauthorized access, and appropriate resolution steps, have been identified and implementation is in progress.
