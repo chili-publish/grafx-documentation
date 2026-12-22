@@ -22,7 +22,7 @@ On 22 December 2026, we identified unauthorized access to part of our Publisher 
 
 **What this means for you:** You may be unable to access GraFx Publisher, GraFx Media and GraFx Platform services. We don't have a confirmed restoration time yet.
 
-**What happens next:** We will post updates on this page. If we learn of anything that affects you or requires action on your part, we will contact you directly.
+**What happens next:** We will post updates on this page.
 
 **Need help?** Contact [support@chili-publish.com](mailto:support@chili-publish.com)
 
