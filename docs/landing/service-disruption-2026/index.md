@@ -16,7 +16,7 @@ hide:
 
 !!! warning "Status: Investigation"
 
-    **Last updated: 23 December 2026 at 08:23 CET**
+    **Last updated: 23 December 2026 at 09:37 CET**
 
 On 22 December 2026, we identified unauthorized access to multiple parts of the GraFx Platform. As a precaution, we have taken services offline while we investigate. **Services remain offline, and we do not have a confirmed restoration time yet.**  
 
@@ -25,10 +25,12 @@ We understand the significant impact this has on your operations. We will contin
 **What this means for you:** You will be unable to access the following services:  
 
 - GraFx Platform
+- GraFx Studio
 - GraFx Media 
 - GraFx Experience
 - GraFx Publisher
 - Kadanza DAM instances
+- Support Portal
   
 We do not currently have an estimated restoration time. We will notify you once they are back up.  
 
@@ -45,6 +47,7 @@ Rotate your client secrets and client IDs.
 
 All times are in CET, latest first. This page refreshes automatically every minute.
 
+- **23 December, 09:37:** Impacted services scope updated to include GraFx Studio and the Support Portal.
 - **23 December, 08:23:** Teams worked through the night, and are gathering further evidence of the incident. Services remain offline. We cannot give a restoration time yet. We will restore them only when it is safe to do so. The teams are looking into the plan to reinstate the services. Expect next update at 10:00 CET
 - **23 December, 07:34:** There is no change to service availability since our last update. Services remain offline, and the investigation and restoration work continue. Please continue to follow the recommended actions above.
 - **23 December, 05:25:** Services remain offline. The investigation and the work to restore services safely are still ongoing. We do not have a restoration time to share yet. The recommended actions above have not changed.
