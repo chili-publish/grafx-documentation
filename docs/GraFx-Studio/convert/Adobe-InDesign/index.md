@@ -96,7 +96,7 @@ Choose your alternate layout, and this layout will be in the exporter file
 !!! info "What's in the zip file?"
     ![Contents of the exported zip: an assets folder with PDF fallbacks, a document.json file, a GraFx_Studio_Exporter.log file, and the inner 1_CHILLtronicsAd.zip](convert21.png){.screenshot}  
     - A log file with info about the plugin version, the Adobe app version, current date, and plugin warnings or errors caught during the document preflight or export  
-    - The log file is named `GraFx_Studio_Exporter.log`  
+    - The log file is named `GraFx_Studio_Exporter.log` and covers the latest preflight and export only  
     - The zip file name format: `<selected_page>_<document_name>(<optional_duplicate_copy_version>).zip`
 
 ### Import into GraFx Studio
@@ -142,6 +142,25 @@ If any incompatible elements are found, preflight offers three options:
     - **Not editable** – Static elements cannot be edited within GraFx Studio  
       For example, if text is saved as a PDF asset, you cannot create a text variable to dynamically alter the text content
 
+## Measurement units
+
+The GraFx Studio document uses the measurement unit set on the rulers of your Adobe® InDesign® document. Pixels, millimeters, centimeters, inches and points are supported.
+
+- When the horizontal and vertical rulers use different units, the horizontal unit is used
+- When the horizontal unit is not one of the supported units, the vertical unit is used
+- When neither is supported, the document uses millimeters
+
+## Shape support
+
+Shapes without an image inside are exported as shape frames, with their fill and stroke:
+
+- **Built-in shapes** — rectangle, ellipse, triangle — arrive as the matching GraFx Studio shape
+- **Custom shapes** — any other shape with a single path, such as a polygon or a shape drawn with the Pen tool — arrive as a shape frame with a custom path, which you can reshape with the [Pen tool](/GraFx-Studio/guides/shape-frame/#edit-a-path)
+
+!!! warning "Known limitations in this version"
+    - A shape made of more than one path, such as a compound path or a shape with a hole, is exported as PDF. Preflight flags these shapes
+    - Lines are exported as PDF, without a preflight warning
+
 ## Drop Shadow support
 
 Drop shadows applied at the **object level** in Adobe® InDesign® are supported and converted into GraFx Studio with defined constraints.
@@ -181,13 +200,13 @@ A clipping mask is a shape that crops an image frame so only the part inside the
 ![Image with clipping mask and rounded corners](clip01.png){.screenshot-full}
 
 !!! info "How the exporter detects a clipping mask"
-    Clipping mask handling kicks in when a shape **contains an image**. Shapes without an image inside are exported to Studio as standalone shape assets — they keep their geometry, fill, and stroke, but don't act as a clipping mask. Place an image inside the shape in InDesign® if you want it converted to a clipping mask.
+    Clipping mask handling kicks in when a shape **contains an image**. Shapes without an image inside are exported as [shape frames](#shape-support). Place an image inside the shape in InDesign® if you want it converted to a clipping mask.
 
 - **Built-in shapes** as clipping mask — rectangle, ellipse — with stroke and corner-radius properties preserved
 - **Custom paths** as clipping mask — converted to a path-based clipping mask in Studio, with the path's stroke preserved
 - **Nested shapes containing images** — when an image frame is pasted inside a shape, the **immediate parent shape** is exported as the clipping path, and the image's own clipping is applied on top. If that parent shape is itself nested inside further shapes, those additional parent frames are **ignored** and not exported.
 
-Unsupported clipping setups are flagged by preflight before export.
+A clipping mask made of more than one path is exported as PDF together with its image. Preflight flags these masks before export.
 
 ## Text background support
 
@@ -235,6 +254,7 @@ Some unsupported features are listed for clarity where it matters most.
 |                        | All pages                                | ✅                | See [Export](#export-to-grafx-studio) for limitations |
 |                        | Layouts                                  | ✅                | [Choose the layout](#alt-layouts) you want to export |
 |                        | Bleeds                                   | ✅                | Exported from document settings                    |
+|                        | Measurement units                        | ✅                | px, mm, cm, inch, pt — see [Measurement units](#measurement-units) |
 | **Frames**             | Rotation                                 | ✅                | Includes text, image, ellipse, polygon             |
 |                        | Blend modes                              | ⚠️                | Object-level only; stroke/fill/text may convert    |
 |                        | Mirror / Shear                           | ⚠️                | Shear triggers preflight                           |
@@ -259,6 +279,7 @@ Some unsupported features are listed for clarity where it matters most.
 | **Alignment**          | Left                                     | ✅                |                                                    |
 |                        | Center                                   | ✅                |                                                    |
 |                        | Right                                    | ✅                |                                                    |
+|                        | Justified                                | ✅                | Includes the alignment of the last line            |
 |                        | Top                                      | ✅                |                                                    |
 |                        | Center (vertical)                        | ✅                |                                                    |
 |                        | Bottom                                   | ✅                |                                                    |
@@ -272,10 +293,12 @@ Some unsupported features are listed for clarity where it matters most.
 |                        | Shear                                    | ⚠️                | Preflight warning                                  |
 |                        | High-resolution image support            | ✅                | Tested with 6000×6000 px                           |
 |                        | Clipping mask — built-in shape           | ✅                | Rectangle, ellipse; stroke and corner radius preserved |
-|                        | Clipping mask — custom path              | ✅                | Path stroke preserved; complex paths trigger preflight |
+|                        | Clipping mask — custom path              | ✅                | Path stroke preserved; masks with more than one path are exported as PDF |
 |                        | Clipping mask — nested shape with image  | ✅                | Immediate parent shape used as clipping path; deeper parent frames are ignored |
 | **Primitives**         | Rectangle, ellipse, triangle             | ✅                |                                                    |
 |                        | Polygon                                  | ⚠️                | Stroke weight/size partially supported             |
+|                        | Custom shapes (single path)              | ✅                | Editable shape frame with a custom path — see [Shape support](#shape-support) |
+|                        | Shapes with more than one path           | ❌                | Exported as PDF; preflight warning                 |
 |                        | Stroke weight                            | ✅                |                                                    |
 |                        | Stroke color                             | ✅                | Predefined & custom                                |
 |                        | Fill color                               | ✅                | Predefined & custom                                |
