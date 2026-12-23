@@ -159,7 +159,7 @@ Shapes without an image inside are exported as shape frames, with their fill and
 
 !!! warning "Known limitations in this version"
     - A shape made of more than one path, such as a compound path or a shape with a hole, is exported as PDF. Preflight flags these shapes
-    - Lines are exported as PDF, without a preflight warning
+    - Lines are exported as PDF. Preflight shows the warning "Graphic line shapes are not supported"
 
 ## Drop Shadow support
 
@@ -293,7 +293,8 @@ Some unsupported features are listed for clarity where it matters most.
 |                        | Shear                                    | ⚠️                | Preflight warning                                  |
 |                        | High-resolution image support            | ✅                | Tested with 6000×6000 px                           |
 |                        | Clipping mask — built-in shape           | ✅                | Rectangle, ellipse; stroke and corner radius preserved |
-|                        | Clipping mask — custom path              | ✅                | Path stroke preserved; masks with more than one path are exported as PDF |
+|                        | Clipping mask — custom path (single path) | ✅               | Path stroke preserved                              |
+|                        | Clipping mask — more than one path       | ❌                | Exported as PDF together with its image; preflight warning |
 |                        | Clipping mask — nested shape with image  | ✅                | Immediate parent shape used as clipping path; deeper parent frames are ignored |
 | **Primitives**         | Rectangle, ellipse, triangle             | ✅                |                                                    |
 |                        | Polygon                                  | ⚠️                | Stroke weight/size partially supported             |
@@ -375,4 +376,4 @@ After importing to GraFx Studio, leverage smart template features to add busines
 - Adobe® Variables (like `<document_name>` `<current_date>`) are removed from text  
 - Any item frame in Adobe® InDesign® (text/image) might have properties (background color, stroke, opacity)  
   Frame options are not detected by preflight and will be missed after export  
-- Line shapes are always exported as `.pdf` without a preflight warning  
+- Line shapes are always exported as `.pdf`, with a preflight warning  
