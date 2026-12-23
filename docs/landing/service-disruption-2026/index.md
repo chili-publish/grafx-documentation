@@ -16,7 +16,7 @@ hide:
 
 !!! warning "Status: Investigation"
 
-    **Last updated: 22 December 2026 at 23:55 CET**
+    **Last updated: 23 December 2026 at 01:00 CET**
 
 On 22 December 2026, we identified unauthorized access to multiple parts of the GraFx Platform. As a precaution, we have taken services offline while we investigate. **We do not anticipate service restoration until 23 December 2026 at the earliest.**  
 
@@ -45,6 +45,7 @@ Rotate your client secrets and client IDs.
 
 All times are in CET, latest first. This page refreshes automatically every minute.
 
+- **23 December, 01:00:** Our teams are continuing to work through the night on the investigation and on restoring services safely. We will share further updates on this page as we have them.
 - **22 December, 23:55:** We are still assessing in detail which services and environments are affected. Work on security fixes continues. In a few hours, we expect to have a clearer view of the situation and of when we can restore services.
 - **22 December, 20:31:** Further investigation has determined that unauthorized access was not limited to Publisher, other services under the GraFx Platform were also accessed.
 - **22 December, 19:46:** Impacted services scope increased to include Kadanza DAM instances
