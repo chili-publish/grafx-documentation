@@ -16,7 +16,7 @@ hide:
 
 !!! warning "Status: Investigation"
 
-    **Last updated: 23 December 2026 at 10:25 CET**
+    **Last updated: 23 December 2026 at 10:35 CET**
 
 On 22 December 2026, we identified unauthorized access to multiple parts of the GraFx Platform. As a precaution, we have taken services offline while we investigate. **Services remain offline, and we do not have a confirmed restoration time yet.**  
 
@@ -35,9 +35,9 @@ We understand the significant impact this has on your operations. We will contin
 We do not currently have an estimated restoration time. We will notify you once they are back up.  
 
 ### Action recommended now 
-Change your passwords. If you use the same password anywhere else, change it there too.  
+If you use the same credentials on other systems, change them there now.  
 ### Action recommended once services are restored 
-Rotate your client secrets and client IDs.  
+You will need to reset your credentials. That can include passwords, secrets, and more. We'll share the steps to do so as soon as the platform is back online.  
 
 **What happens next:** We will continue to post regular updates on this page, even when there is no significant change to report.
 
