@@ -47,6 +47,7 @@ Rotate your client secrets and client IDs.
 
 All times are in CET, latest first. This page refreshes automatically every minute.
 
+- **23 December, 09:37:** Impacted services scope updated to include GraFx Studio and the Support Portal.
 - **23 December, 08:23:** Teams worked through the night, and are gathering further evidence of the incident. Services remain offline. We cannot give a restoration time yet. We will restore them only when it is safe to do so. The teams are looking into the plan to reinstate the services. Expect next update at 10:00 CET
 - **23 December, 07:34:** There is no change to service availability since our last update. Services remain offline, and the investigation and restoration work continue. Please continue to follow the recommended actions above.
 - **23 December, 05:25:** Services remain offline. The investigation and the work to restore services safely are still ongoing. We do not have a restoration time to share yet. The recommended actions above have not changed.
