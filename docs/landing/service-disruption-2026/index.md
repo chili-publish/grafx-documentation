@@ -16,9 +16,9 @@ hide:
 
 !!! warning "Status: Investigation"
 
-    **Last updated: 23 December 2026 at 21:30 CET**
+    **Last updated: 24 December 2026 at 01:00 CET**
 
-On 22 December 2026, we identified unauthorized access to multiple parts of the GraFx Platform. As a precaution, we have taken services offline while we investigate. **Services remain offline, and we do not have a confirmed restoration time yet.**  
+On 22 December 2026, we identified unauthorized access to multiple parts of the GraFx Platform. As a precaution, we have taken services offline while we investigate. **Services remain offline. Based on our current assessment, we expect to begin restoring services in stages starting Saturday, 26 December.**  
 
 We understand the significant impact this has on your operations. We will continue to provide updates as the situation develops.  
 
@@ -32,14 +32,25 @@ We understand the significant impact this has on your operations. We will contin
 - Kadanza DAM instances
 - Support Portal
   
-We do not currently have an estimated restoration time. We will notify you once they are back up.  
+## Recovery plan
+
+We are working with external cybersecurity specialists and coordinating with the relevant authorities. Recovery follows four stages:
+
+1. **Initial containment (completed):** Services have been taken offline and logs have been isolated.
+2. **Remediation and secrets rotation (underway):** We have revoked the unauthorized access we identified. We are applying security fixes, strengthening access controls, and rotating platform API keys and credentials across our environments.
+3. **Independent security validation (next step):** External forensic experts and our internal teams will validate the integrity of our environments and the security measures before services are restored.
+4. **Phased restoration:** Services will come back online in stages, with additional monitoring in place.
+
+We expect to begin restoration on **Saturday, 26 December**, with services gradually coming back online over the weekend. This depends on the successful completion of the security validation. We cannot yet confirm when all services will be fully operational.
+
+## Recommended actions
 
 ### Action recommended now 
 If you use the same credentials on other systems, change them there now.  
 ### Action recommended once services are restored 
 You will need to reset your credentials. That can include passwords, secrets, and more. We'll share the steps to do so as soon as the platform is back online.  
 
-**What happens next:** We have informed our customers by email, with more details in their email. We will update this page when more information is available.
+**What happens next:** Expect the next update on 24 December at 09:00 CET (03:00 ET), or sooner if there are material developments. If the investigation identifies new information relevant to your organization, we will contact you directly.
 
 **Need help?** Contact [support@chili-publish.com](mailto:support@chili-publish.com)
 
@@ -47,6 +58,7 @@ You will need to reset your credentials. That can include passwords, secrets, an
 
 All times are in CET, latest first. This page refreshes automatically.
 
+- **24 December, 01:00:** Services remain offline. We have updated this page with our four-stage recovery plan and the expected start of phased restoration on Saturday, 26 December (subject to security validation). The recommended actions have not changed. Expect the next update at 09:00 CET.
 - **23 December, 21:30:** We have informed our customers by email, with more details in their email. Services remain offline, and we do not have a restoration time to share yet. The next update will follow when more information is available.
 - **23 December, 16:15:** Services remain offline. The investigation and the work to restore services safely are still ongoing. We do not have a restoration time to share yet. The recommended actions above have not changed. Our teams are preparing more detailed communication by email. All customers and partners will receive an email, whatever the level of impact on their environment. We will therefore update this page less often. The next update will follow when more information is available.
 - **23 December, 14:00:** There is no change to service availability since our last update. Services remain offline, and the investigation and restoration work continue. We do not have a restoration time to share yet. Expect the next update at 16:00 CET.
