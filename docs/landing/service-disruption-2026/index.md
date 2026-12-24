@@ -16,7 +16,7 @@ hide:
 
 !!! warning "Status: Investigation"
 
-    **Last updated: 24 December 2026 at 13:00 CET**
+    **Last updated: 24 December 2026 at 15:00 CET**
 
 On 22 December 2026, we identified unauthorized access to multiple parts of the GraFx Platform. As a precaution, we have taken services offline while we investigate. **Services remain offline. Based on our current assessment, we expect to begin restoring services in stages starting Saturday, 26 December.**  
 
@@ -50,7 +50,7 @@ If you use the same credentials on other systems, change them there now.
 ### Action recommended once services are restored 
 You will need to reset your credentials. That can include passwords, secrets, and more. We'll share the steps to do so as soon as the platform is back online.  
 
-**What happens next:** Expect the next update on 24 December at 15:00 CET (09:00 ET), or sooner if there are material developments. If the investigation identifies new information relevant to your organization, we will contact you directly.
+**What happens next:** We do not expect to have significant news today or for most of tomorrow, 25 December. We will update this page as soon as there is. If the investigation identifies new information relevant to your organization, we will contact you directly.
 
 **Need help?** Contact [support@chili-publish.com](mailto:support@chili-publish.com)
 
@@ -58,6 +58,7 @@ You will need to reset your credentials. That can include passwords, secrets, an
 
 All times are in CET, latest first. This page refreshes automatically.
 
+- **24 December, 15:00:** Services remain offline. Our teams continue to work on the recovery plan above, and we still aim to begin phased restoration on Saturday, 26 December, subject to security validation. This work continues today and tomorrow, and we do not expect to have significant news to share during most of that time. We will therefore update this page less often, and will post as soon as there is news. The recommended actions have not changed.
 - **24 December, 13:00:** There are no material updates since our last message. Services remain offline, and work on the recovery plan above continues. The recommended actions have not changed. Expect the next update at 15:00 CET.
 - **24 December, 11:00:** Services remain offline, and work on the recovery plan above continues. The recommended actions have not changed. Expect the next update at 13:00 CET.
 - **24 December, 09:00:** Services remain offline. Remediation is underway, and the recovery plan above has not changed. We still expect to begin phased restoration on Saturday, 26 December, subject to security validation. The recommended actions have not changed. Expect the next update at 11:00 CET.
