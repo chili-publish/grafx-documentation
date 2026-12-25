@@ -50,7 +50,7 @@ Some capabilities may be unavailable or limited during the initial restoration. 
 ### Action recommended now 
 If you use the same credentials on other systems, change them there now.  
 ### Action recommended once services are restored 
-Do not assume that existing API keys or integrations will continue to work unchanged. You may need to replace API keys, reset credentials and reconnect integrations. We will contact you with instructions for your environment.  
+Do not assume that existing API keys or integrations will continue to work unchanged. You will need to replace API keys, reset credentials and reconnect integrations. We will contact you with instructions for your environment.  
 
 **What happens next:** We aim to provide a written security update within 24 hours of our 25 December, 16:32 update. We will update this page as restoration progresses. If the investigation identifies new information relevant to your organization, we will contact you directly.
 
