@@ -52,7 +52,7 @@ If you use the same credentials on other systems, change them there now.
 ### Action recommended once services are restored 
 Do not assume that existing API keys or integrations will continue to work unchanged. You will need to replace API keys, reset credentials and reconnect integrations. We will contact you with instructions for your environment.  
 
-**What happens next:** We aim to provide a written security update within 24 hours of our 25 December, 16:32 update. We will update this page as restoration progresses. If the investigation identifies new information relevant to your organization, we will contact you directly.
+**What happens next:** We aim to provide a written security update on 26 December. We will update this page as restoration progresses. If the investigation identifies new information relevant to your organization, we will contact you directly.
 
 **Need help?** Contact [support@chili-publish.com](mailto:support@chili-publish.com)
 
@@ -60,7 +60,7 @@ Do not assume that existing API keys or integrations will continue to work uncha
 
 All times are in CET, latest first. This page refreshes automatically.
 
-- **25 December, 16:32:** We have emailed customers an update on our recovery. Services remain offline, and we are still targeting Saturday, 26 December to begin phased restoration, subject to security validation. Some functionality may be limited at first. We aim to provide a written security update, including the independent third-party assessment, within the next 24 hours. We will contact customers separately with instructions for their environments.
+- **25 December, 16:32:** We have emailed customers an update on our recovery. Services remain offline, and we are still targeting Saturday, 26 December to begin phased restoration, subject to security validation. Some functionality may be limited at first. We aim to provide a written security update, including the independent third-party assessment, on 26 December. We will contact customers separately with instructions for their environments.
 - **25 December, 05:08:** Services remain offline. Our teams are continuing to work on the recovery plan above through the holidays. The timeline has not changed at this time: we still expect to begin phased restoration on Saturday, 26 December, subject to security validation. We will continue to update this page less often during this time, and will post as soon as there is significant news. The recommended actions have not changed.
 - **24 December, 15:00:** Services remain offline. Our teams continue to work on the recovery plan above, and we still aim to begin phased restoration on Saturday, 26 December, subject to security validation. This work continues today and tomorrow, and we do not expect to have significant news to share during most of that time. We will therefore update this page less often, and will post as soon as there is news. The recommended actions have not changed.
 - **24 December, 13:00:** There are no material updates since our last message. Services remain offline, and work on the recovery plan above continues. The recommended actions have not changed. Expect the next update at 15:00 CET.
