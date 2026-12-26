@@ -14,7 +14,7 @@ hide:
 
 # Service disruption: GraFx Platform
 
-!!! warning "Status: Investigation"
+!!! warning "Status: Recovery in progress"
 
     **Last updated: 26 December 2026 at 12:00 CET**
 
