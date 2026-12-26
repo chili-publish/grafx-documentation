@@ -16,7 +16,7 @@ hide:
 
 !!! warning "Status: Investigation"
 
-    **Last updated: 26 December 2026 at 00:20 CET**
+    **Last updated: 26 December 2026 at 12:00 CET**
 
 On 22 December 2026, we identified unauthorized access to multiple parts of the GraFx Platform. As a precaution, we have taken services offline while we investigate. **Services remain offline. Based on our current assessment, we expect to begin restoring services in stages starting Saturday, 26 December.**  
 
@@ -38,7 +38,7 @@ We are working with external cybersecurity specialists and coordinating with the
 
 1. **Initial containment (completed):** Services have been taken offline and logs have been isolated.
 2. **Remediation and secrets rotation (underway):** We have revoked the unauthorized access we identified. We are applying security fixes, strengthening access controls, and rotating platform API keys and credentials across our environments.
-3. **Independent security validation (next step):** External forensic experts and our internal teams will validate the integrity of our environments and the security measures before services are restored.
+3. **Independent security validation (underway):** External experts and our internal teams are validating the integrity of our environments and the security measures before services are restored.
 4. **Phased restoration:** Services will come back online in stages, with additional monitoring in place.
 
 We expect to begin restoration on **Saturday, 26 December**, with services gradually coming back online over the weekend. This depends on the successful completion of the security validation. We cannot yet confirm when all services will be fully operational.
@@ -60,6 +60,7 @@ Do not assume that existing API keys or integrations will continue to work uncha
 
 All times are in CET, latest first. This page refreshes automatically.
 
+- **26 December, 12:00:** Services remain offline. Our teams continue to work on the recovery plan above, and independent security validation is underway. We will begin phased restoration once validation is successfully completed. The recommended actions have not changed.
 - **26 December, 00:20:** There is no change to service availability since our last update. Services remain offline, and work on the recovery plan above continues. Phased restoration will begin only once security validation is successfully completed. We will post here as soon as we have confirmed news. The recommended actions have not changed.
 - **25 December, 16:32:** We have emailed customers an update on our recovery. Services remain offline, and we are still targeting Saturday, 26 December to begin phased restoration, subject to security validation. Some functionality may be limited at first. We aim to provide a written security update, including the independent third-party assessment, on 26 December. We will contact customers separately with instructions for their environments.
 - **25 December, 05:08:** Services remain offline. Our teams are continuing to work on the recovery plan above through the holidays. The timeline has not changed at this time: we still expect to begin phased restoration on Saturday, 26 December, subject to security validation. We will continue to update this page less often during this time, and will post as soon as there is significant news. The recommended actions have not changed.
