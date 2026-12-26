@@ -16,9 +16,9 @@ hide:
 
 !!! warning "Status: Recovery in progress"
 
-    **Last updated: 26 December 2026 at 12:00 CET**
+    **Last updated: 26 December 2026 at 16:15 CET**
 
-On 22 December 2026, we identified unauthorized access to multiple parts of the GraFx Platform. As a precaution, we have taken services offline while we investigate. **Services remain offline. Based on our current assessment, we expect to begin restoring services in stages starting Saturday, 26 December.**  
+On 22 December 2026, we identified unauthorized access to multiple parts of the GraFx Platform. As a precaution, we have taken services offline while we investigate. **Services remain offline. We aim to restore as much as we safely can towards the end of the weekend.**  
 
 We understand the significant impact this has on your operations. We will continue to provide updates as the situation develops.  
 
@@ -41,7 +41,7 @@ We are working with external cybersecurity specialists and coordinating with the
 3. **Independent security validation (underway):** External experts and our internal teams are validating the integrity of our environments and the security measures before services are restored.
 4. **Phased restoration:** Services will come back online in stages, with additional monitoring in place.
 
-We expect to begin restoration on **Saturday, 26 December**, with services gradually coming back online over the weekend. This depends on the successful completion of the security validation. We cannot yet confirm when all services will be fully operational.
+We aim to restore as much as we safely can **towards the end of the weekend**, with services coming back online step by step. The pace depends on the results of the security validation, so some environments may only become available after the weekend. We will contact customers directly as soon as their environment is available.
 
 Some capabilities may be unavailable or limited during the initial restoration. We will share confirmed limitations as each service becomes available.
 
@@ -52,7 +52,7 @@ If you use the same credentials on other systems, change them there now.
 ### Action recommended once services are restored 
 Do not assume that existing API keys or integrations will continue to work unchanged. You will need to replace API keys, reset credentials and reconnect integrations. We will contact you with instructions for your environment.  
 
-**What happens next:** We aim to provide a written security update on 26 December. We will update this page as restoration progresses. If the investigation identifies new information relevant to your organization, we will contact you directly.
+**What happens next:** The written security update will follow once we have the results of the independent security testing. We will update this page as restoration progresses. If the investigation identifies new information relevant to your organization, we will contact you directly.
 
 **Need help?** Contact [support@chili-publish.com](mailto:support@chili-publish.com)
 
@@ -60,6 +60,7 @@ Do not assume that existing API keys or integrations will continue to work uncha
 
 All times are in CET, latest first. This page refreshes automatically.
 
+- **26 December, 16:15:** We have emailed customers an update on our recovery. Services remain offline. We aim to restore as much as we safely can towards the end of the weekend, and some environments may only become available after the weekend. The written security update will follow once we have the results of the independent security testing. The recommended actions have not changed.
 - **26 December, 12:00:** Services remain offline. Our teams continue to work on the recovery plan above, and independent security validation is underway. We will begin phased restoration once validation is successfully completed. The recommended actions have not changed.
 - **26 December, 00:20:** There is no change to service availability since our last update. Services remain offline, and work on the recovery plan above continues. Phased restoration will begin only once security validation is successfully completed. We will post here as soon as we have confirmed news. The recommended actions have not changed.
 - **25 December, 16:32:** We have emailed customers an update on our recovery. Services remain offline, and we are still targeting Saturday, 26 December to begin phased restoration, subject to security validation. Some functionality may be limited at first. We aim to provide a written security update, including the independent third-party assessment, on 26 December. We will contact customers separately with instructions for their environments.
