@@ -16,7 +16,7 @@ hide:
 
 !!! warning "Status: Recovery in progress"
 
-    **Last updated: 26 December 2026 at 16:15 CET**
+    **Last updated: 26 December 2026 at 22:30 CET**
 
 On 22 December 2026, we identified unauthorized access to multiple parts of the GraFx Platform. As a precaution, we have taken services offline while we investigate. **Services remain offline. We aim to restore as much as we safely can towards the end of the weekend.**  
 
@@ -60,6 +60,7 @@ Do not assume that existing API keys or integrations will continue to work uncha
 
 All times are in CET, latest first. This page refreshes automatically.
 
+- **26 December, 22:30:** Services remain offline, and no environments have been restored so far. Our teams are working hard to complete the remaining security work, and independent security testing continues. We will only bring services back online when it is safe to do so. The recommended actions have not changed.
 - **26 December, 16:15:** We have emailed customers an update on our recovery. Services remain offline. We aim to restore as much as we safely can towards the end of the weekend, and some environments may only become available after the weekend. The written security update will follow once we have the results of the independent security testing. The recommended actions have not changed.
 - **26 December, 12:00:** Services remain offline. Our teams continue to work on the recovery plan above, and independent security validation is underway. We will begin phased restoration once validation is successfully completed. The recommended actions have not changed.
 - **26 December, 00:20:** There is no change to service availability since our last update. Services remain offline, and work on the recovery plan above continues. Phased restoration will begin only once security validation is successfully completed. We will post here as soon as we have confirmed news. The recommended actions have not changed.
