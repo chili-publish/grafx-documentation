@@ -134,7 +134,7 @@ To find your connectors, open the settings of your environment and select the **
 
 1. On the **Configuration** tab, compare the runtime options, such as the base URL, with the correct values from the owner of the external system. Then update the allowed domains with the list you prepared, including any redirect addresses, and click **Save**. If you published the connector with the Connector CLI, you can't edit it there: publish it again instead. The rules have changed: see [Check the allowed domains of your connectors](#check-the-allowed-domains-of-your-connectors). We scanned the connector settings, but also review them yourself.
 2. If you haven't done so yet, create new credentials in the external system. In some systems, the old credentials stop working immediately.
-3. On the **Authentication** tab, enter the new credentials for **both server and browser authentication**. GraFx uses server authentication to generate output, and browser authentication in the editor. If both share one setup, you only need to enter the credentials once.
+3. On the **Authentication** tab, enter the new credentials for **both server and browser authentication**. GraFx uses server authentication to generate output, and browser authentication in the editor. If both share one setup, you only need to enter the credentials once. If you published the connector with the Connector CLI, you can't edit it there: use the `set-auth` command instead. See **Custom connectors** below these steps.
 4. Compare the token and authorization endpoints with the correct values from the owner.
 5. If the connector has a **Test authentication** button, use it to check the new credentials. Then save.
 6. Open a template that uses the connector, and generate output from it. This tests both types of authentication.
@@ -172,7 +172,7 @@ To find your connectors, open the settings of your environment and select the **
 
 ??? note "Custom connectors"
 
-    You can replace the credentials with the `set-auth` command of the Connector CLI. Run it once for `browser` and once for `server`. See [Authorization for connectors](/GraFx-Developers/connectors/authorization-for-connectors/).
+    If you published the connector with the Connector CLI, replace the credentials with the `set-auth` command. Run it once for `browser` and once for `server`. See [Authorization for connectors](/GraFx-Developers/connectors/authorization-for-connectors/).
 
     The authorization data file contains your credentials in plain text. Don't commit it to a repository, and delete it when you are done.
 
