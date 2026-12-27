@@ -21,6 +21,7 @@ This page covers the connections from GraFx Studio to your external systems, suc
     - [Change your connector credentials in your external systems](#change-your-connector-credentials-in-your-external-systems)
     - If you use Acquia DAM, CSV, Google Sheets, Kadanza DAM, Lytho, Sitecore Content Hub, or a custom connector: [Revoke refresh tokens](#revoke-refresh-tokens-if-your-users-sign-in-themselves)
     - [Find your connector credentials](#find-your-connector-credentials)
+    - [Check the allowed domains of your connectors](#check-the-allowed-domains-of-your-connectors)
     - If you restrict access by IP address: [Update your firewall or allowlist](#update-your-firewall-or-allowlist)
 - [When your environment is available](#when-your-environment-is-available)
     - [Replace your connector credentials](#replace-your-connector-credentials)
@@ -69,6 +70,32 @@ List the external systems your connectors use, such as a DAM or PIM. For each on
 - Do the old credentials stop working as soon as new ones are created?
 - Which of your GraFx environments use them?
 - What are the correct base URL, allowed domains, and token and authorization endpoints? The endpoints are the addresses that the connector uses to sign in.
+
+### Check the allowed domains of your connectors
+
+!!! warning "The rules for allowed domains have changed"
+
+    A connector that worked before can stop until you update its allowed domains.
+
+Each connector has a list of **allowed domains**: the addresses that it can use. These rules now apply to connectors with a login, to uploads, and to every data connector that supplies the data of an output:
+
+| Entry | What it allows |
+|---|---|
+| `dam.example.com` | Only this address |
+| `example.com` | Only this address. It does **not** include `dam.example.com` |
+| `*.example.com` | All subdomains, such as `dam.example.com`. It does **not** include `example.com` |
+| An empty entry, or a form such as `*example.com` or `api.*.com` | Nothing |
+
+**Redirects:** some systems send a request on to another address, for example to the storage or CDN (content delivery network) that holds the images. GraFx follows such a redirect only when the new address is also in the allowed domains.
+
+1. Ask the owner of each external system: "Which addresses does the connector call, and does your system redirect to other addresses, such as a storage or CDN address?"
+2. Write down every address. Use the exact address, or `*.example.com` if there are several subdomains.
+3. When your environment is available, open the connector, go to the **Configuration** tab, and update **Allowed domain** under **Proxy settings**. Add one entry for each address. For a custom connector that you published with the Connector CLI, publish it again with the same `--connectorId` and the complete list in `--proxyOption.allowedDomains`.
+4. Open a template that uses the connector and check that the images or data load. Then generate output from it. Do both, because a connector, such as a data connector without a login, can work in the editor and still fail in output.
+
+GraFx follows up to 5 redirects, and only for requests that read data. It does not follow a redirect from `https` to `http`. If your system does this, enter the final `https` address in the connector.
+
+A connector can only use the GraFx environment that it belongs to. If you use a connector to get files from another one of your environments, contact [support@chili-publish.com](mailto:support@chili-publish.com).
 
 ### Update your firewall or allowlist
 
@@ -154,6 +181,7 @@ Test before you restart automated jobs or invite users back.
 ### Connectors in the editor
 
 - Each connector shows assets or data from its external system. If it doesn't, check that your [firewall or allowlist](#update-your-firewall-or-allowlist) accepts our new IP addresses.
+- If you see the error "The requested domain is not allowed for this connector" or "The external server redirected to a domain that is not allowed for this connector", [check the allowed domains](#check-the-allowed-domains-of-your-connectors).
 - Connectors work in every environment that uses them.
 
 ### Connectors in output
