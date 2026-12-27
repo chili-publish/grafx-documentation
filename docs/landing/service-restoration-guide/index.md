@@ -7,13 +7,13 @@ hide:
 
 # Service restoration guide: GraFx Platform
 
-!!! info "Services are offline"
+!!! warning "Status: Phased restoration in progress"
 
     **Last updated: 27 December 2026**
 
-    For the current status, see the [service disruption page](/landing/service-disruption-2026/). We will keep you informed as services return and provide environment-specific instructions where needed.
+    We are progressively bringing customer environments back online. Not all environments or functionality will be available at the same time, and some features may be limited at first. For the current status, see the [service disruption page](/landing/service-disruption-2026/).
 
-These pages help you prepare to reconnect when your environment is available.
+These pages describe how to prepare and reconnect. They also answer frequently asked questions and list the [known limitations](#known-limitations). We will provide environment-specific instructions where needed.
 
 **Start with [Prepare now](#prepare-now).** [Change your credentials](#change-your-credentials-and-secrets) first. You can do the remaining steps when your environment is available.
 
@@ -37,6 +37,14 @@ More than one row can apply to you. If you coordinate the work, send each page t
 | **You use GraFx Media or GraFx Experience** | You don't need to review anything in these products. |
 | **You use Kadanza DAM** | You don't need to do anything in Kadanza DAM itself. If you use the Kadanza DAM connector in GraFx Studio, [replace its credentials](studio-connectors/index.md#replace-your-connector-credentials). |
 
+## Known limitations
+
+- **GraFx Publisher:** [The SOAP API is not available](publisher/index.md#move-from-soap-to-rest). Use the REST API.
+- **GraFx Publisher:** [You can't build download URLs yourself](publisher/index.md#check-how-your-integrations-get-download-urls). Get them from the task response.
+- **GraFx Publisher:** [3D and folding features](publisher/index.md#3d-and-folding-features) are not functioning properly.
+- **GraFx Studio:** [Versions below 1.46 are not supported](studio-integrations/index.md#prepare-your-integration-for-grafx-studio-146-or-later).
+- **Support Portal:** The login is not accessible. Email [support@chili-publish.com](mailto:support@chili-publish.com).
+
 ## Your data
 
 All data has been restored. We have run scans and verified it.
@@ -47,7 +55,7 @@ If you use GraFx Publisher documents with JavaScript actions, also [review those
 
 ## Prepare now
 
-You can complete these steps while services are offline.
+You can complete these steps before your environment is available.
 
 ### Change your credentials and secrets
 
@@ -92,14 +100,15 @@ The [Studio integrations](studio-integrations/index.md), [Studio connectors](stu
 
 ### Pause automated jobs
 
-Pause scheduled jobs, queues, and automatic retries that call GraFx. This prevents failed logins, and too many requests at once when services return. Keep a list of the work you need to run again.
+Pause scheduled jobs, queues, and automatic retries that call GraFx. This prevents failed logins, and too many requests at once when your environment is available. Keep a list of the work you need to run again.
 
 ### Plan the work
 
 - **Choose who does what.** You need an Environment Admin for environment settings, and someone who can update and deploy your own systems.
 - **Check that you can deploy.** If your organization doesn't allow changes during the holidays, ask for an exception now.
+- **Involve your security and privacy teams** in reviewing these actions.
 - **Decide what comes first.** Put your most important workflows at the top of the list.
-- **Tell your users.** Let them know that some capabilities may be limited at first. GraFx Platform users don't need to reset their password.
+- **Tell your users.** Let them know that some features may be limited at first, and to watch for suspicious login attempts and phishing messages, including messages that claim to come from CHILI publish. GraFx Platform users don't need to reset their password.
 
 ## When your environment is available
 
@@ -124,7 +133,7 @@ If you use single sign-on with OIDC, test that your users can sign in. If they c
 
 ## Need help?
 
-If you have any follow-up questions, need assistance, or are not sure whether a step applies to you, please contact support at [support@chili-publish.com](mailto:support@chili-publish.com).
+If you have questions, or are not sure whether a step applies to you, email [support@chili-publish.com](mailto:support@chili-publish.com). This creates a support ticket. The login to the [Support Portal](https://mysupport.chili-publish.com/) is not accessible.
 
 Include your environment name, the step you are on, and any error message. Never send passwords, client secrets, or API keys by email.
 
