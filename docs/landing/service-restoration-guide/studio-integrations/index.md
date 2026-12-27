@@ -90,8 +90,6 @@ Older engine versions are no longer supported. A request that names one gets the
 3. If you need a fixed version, use one of these: `2.29.6`, `2.30.2`, `2.31.2`, `2.32.1`, `2.33.1`, or a newer one. Send only the number. Text such as `latest` is refused.
 4. When your environment is available, compare some documents. A newer engine can render a document slightly differently.
 
-If an output that you started before the service disruption still shows that it is in progress, start it again.
-
 ## When your environment is available
 
 Wait until your environment is available, then work through these steps in order.
@@ -159,6 +157,7 @@ Test before you restart automated jobs or invite users back.
 - Templates open correctly.
 - Your systems can request an access token and call the API.
 - You can generate output in each format you use.
+- If an output that you started before the service disruption still shows that it is in progress, start it again.
 
 ### Portals and embedded editors
 

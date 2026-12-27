@@ -91,9 +91,9 @@ Each connector has a list of **allowed domains**: the addresses that it can use.
 1. Ask the owner of each external system: "Which addresses does the connector call, and does your system redirect to other addresses, such as a storage or CDN address?"
 2. Write down every address. Use the exact address, or `*.example.com` if there are several subdomains.
 3. When your environment is available, open the connector, go to the **Configuration** tab, and update **Allowed domain** under **Proxy settings**. Add one entry for each address. For a custom connector that you published with the Connector CLI, publish it again with the same `--connectorId` and the complete list in `--proxyOption.allowedDomains`.
-4. Open a template that uses the connector and check that the images or data load. Then generate output from it. Do both, because a connector, such as a data connector without a login, can work in the editor and still fail in output.
+4. If the connector has credentials, [replace them](#replace-your-connector-credentials) first. Open a template that uses the connector and check that the images or data load. Then generate output from it. Do both, because a connector, such as a data connector without a login, can work in the editor and still fail in output.
 
-GraFx follows up to 5 redirects, and only for requests that read data. It does not follow a redirect from `https` to `http`. If your system does this, enter the final `https` address in the connector.
+GraFx follows up to 5 redirects, and only for requests that read data. It does not follow a redirect from `https` to `http`. If your system does this, enter the final `https` address in the connector. If there is no `https` address, ask the owner of the external system to provide one.
 
 A connector can only use the GraFx environment that it belongs to. If you use a connector to get files from another one of your environments, contact [support@chili-publish.com](mailto:support@chili-publish.com).
 
