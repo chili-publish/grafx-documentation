@@ -37,7 +37,7 @@ We understand the significant impact this has on your operations. We will contin
 We are working with external cybersecurity specialists and coordinating with the relevant authorities. Recovery follows four stages:
 
 1. **Initial containment (completed):** Services have been taken offline and logs have been isolated.
-2. **Remediation and secrets rotation (underway):** We have revoked the unauthorized access we identified. We are applying security fixes, strengthening access controls, and rotating platform API keys and credentials across our environments.
+2. **Remediation and secrets rotation (completed):** We have revoked the unauthorized access we identified, applied security fixes, strengthened access controls, and rotated platform API keys and credentials across our environments.
 3. **Independent security validation (final validation underway):** External experts and our internal teams are completing the validation of our environments and the security measures before services are restored.
 4. **Phased restoration:** Services will come back online in stages, with additional monitoring in place.
 
