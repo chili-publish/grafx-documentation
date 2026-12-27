@@ -11,13 +11,13 @@ hide:
 
     **Last updated: 27 December 2026**
 
-    For the current status, see the [service disruption page](/landing/service-disruption-2026/). We will contact you directly as soon as your environment is available.
+    For the current status, see the [service disruption page](/landing/service-disruption-2026/). We will keep you informed as services return and provide environment-specific instructions where needed.
 
 These pages help you prepare to reconnect when your environment is available.
 
 **Start with [Prepare now](#prepare-now).** [Change your credentials](#change-your-credentials-and-secrets) first. You can do the remaining steps when your environment is available.
 
-If the instructions we send you for your environment differ from these pages, follow the instructions we send you.
+If you receive environment-specific instructions that differ from these pages, follow those instructions.
 
 <div id="page-filter"></div>
 
@@ -103,7 +103,7 @@ Pause scheduled jobs, queues, and automatic retries that call GraFx. This preven
 
 ## When your environment is available
 
-Wait until we confirm that your environment is available.
+Wait until your environment is available.
 
 ### Test your single sign-on
 

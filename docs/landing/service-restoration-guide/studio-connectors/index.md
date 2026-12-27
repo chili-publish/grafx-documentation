@@ -9,7 +9,7 @@ hide:
 
 [Start page](../index.md) · [GraFx Studio integrations](../studio-integrations/index.md) · **GraFx Studio connectors** · [GraFx Publisher](../publisher/index.md)
 
-First, complete the **Prepare now** steps on the [start page](../index.md#prepare-now). Then do the **Prepare now** steps on this page. Do both as soon as possible. You can do the other steps when we confirm that your environment is available.
+First, complete the **Prepare now** steps on the [start page](../index.md#prepare-now). Then do the **Prepare now** steps on this page. Do both as soon as possible. You can do the other steps when your environment is available.
 
 For the current status, see the [service disruption page](/landing/service-disruption-2026/).
 
@@ -85,7 +85,7 @@ This affects you if your connectors use a system that you protect by IP address,
 
 ## When your environment is available
 
-Wait until we confirm that your environment is available, then work through these steps in order.
+Wait until your environment is available, then work through these steps in order.
 
 If your environment uses a GraFx Studio version below 1.46, [update it](../studio-integrations/index.md#update-your-environment-to-grafx-studio-146-or-later) first.
 
@@ -103,7 +103,7 @@ If your environment uses a GraFx Studio version below 1.46, [update it](../studi
 
 To find your connectors, open the settings of your environment and select the **Connectors** tab. See [Connector Hub](/GraFx-Studio/guides/connector-hub/). For each connector, follow these steps. If a connector has no credentials, such as a CSV connector that uses a public URL, you only need to do steps 1 and 6.
 
-1. On the **Configuration** tab, compare the runtime options, such as the base URL, and the allowed domains with the correct values from the owner of the external system. We scanned the connector settings, but we strongly recommend that you review them yourself.
+1. On the **Configuration** tab, compare the runtime options, such as the base URL, and the allowed domains with the correct values from the owner of the external system. We scanned the connector settings, but also review them yourself.
 2. If you haven't done so yet, create new credentials in the external system. In some systems, the old credentials stop working immediately.
 3. On the **Authentication** tab, enter the new credentials for **both server and browser authentication**. GraFx uses server authentication to generate output, and browser authentication in the editor. If both share one setup, you only need to enter the credentials once.
 4. Compare the token and authorization endpoints with the correct values from the owner.
@@ -112,7 +112,7 @@ To find your connectors, open the settings of your environment and select the **
 7. In every other environment that uses the same credentials, repeat steps 1 and 3 to 6 with the new credentials.
 8. If you haven't done so yet, revoke the old credentials in the external system once every environment uses the new ones. If browser authentication is set to **OAuth 2.0 Authorization Code**, also [revoke the refresh tokens](#revoke-refresh-tokens-if-your-users-sign-in-themselves).
 
-**Found something you don't recognize?** Take a screenshot, then contact [support@chili-publish.com](mailto:support@chili-publish.com). We will help you check it.
+**If you find something you don't recognize,** take a screenshot, then contact [support@chili-publish.com](mailto:support@chili-publish.com). We will help you check it.
 
 ??? note "Setup guides and videos"
 
