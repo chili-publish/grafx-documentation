@@ -87,7 +87,7 @@ Older engine versions are no longer supported. A request that names one gets the
 
 1. Search your code for `engineVersion`.
 2. We recommend that you remove it. GraFx then uses the engine version that belongs to your environment.
-3. If you need a fixed version, use the engine version that matches your SDK version (1.46 or later). To find it, see [Reading Available Versions](/GraFx-Developers/grafx-studio/integration-overview/05-versioning/#reading-available-versions). Send only the number. Text such as `latest` is refused.
+3. If you need a fixed version, use the engine version that matches your SDK version (1.46 or later). You can only look it up when your environment is available: see [Reading Available Versions](/GraFx-Developers/grafx-studio/integration-overview/05-versioning/#reading-available-versions). Send only the number. Text such as `latest` is refused.
 4. When your environment is available, compare some documents. A newer engine can render a document slightly differently.
 
 ## When your environment is available
