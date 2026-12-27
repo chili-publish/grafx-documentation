@@ -20,9 +20,9 @@ hide:
 
 **We are progressively bringing customer environments back online.** Not all environments or functionality will be available at the same time, and some features may be limited at first. We will share restoration progress on this page first.
 
-!!! tip "Service restoration guide"
+!!! tip "Service restoration guide: steps, known limitations, and FAQ"
 
-    Follow the steps in the guide before you resume normal operations.
+    Follow the steps in the guide before you resume normal operations. The guide also answers frequently asked questions and describes known limitations. For example, [the SOAP API for GraFx Publisher is not available](/landing/service-restoration-guide/publisher/#move-from-soap-to-rest).
 
     **[Open the service restoration guide](/landing/service-restoration-guide/)**
 

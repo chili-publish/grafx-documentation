@@ -54,7 +54,7 @@ You can only [reset the passwords of your BackOffice users](#reset-or-delete-bac
 
 !!! warning "The SOAP API is not available"
 
-    Integrations that use the SOAP API will not work when services return. SOAP has been deprecated since 2022. We know this means extra work for your developers at a difficult time. To reconnect these integrations, move them to our REST API.
+    Integrations that use the SOAP API will not work when your environment is available. SOAP has been deprecated since 2022. To reconnect these integrations, move them to our REST API.
 
 **Not sure whether you use SOAP?** Ask your integration teams to search their code and settings for `main.asmx`. All SOAP requests go to that address. If they don't find it, you can skip this section.
 
@@ -74,7 +74,7 @@ Skip this section if your integrations don't download output, such as PDFs, from
 
 !!! warning "You can no longer build the download URL yourself"
 
-    Always get the download URL from the response of the completed task. Integrations that build a `download_tempFile.aspx` URL themselves will not work when services return.
+    Always get the download URL from the response of the completed task. Integrations that build a `download_tempFile.aspx` URL themselves will not work when your environment is available.
 
 **What changed:** the `relativeURL` in the task response now contains an expiry time (`expires`) and a signature (`signature`). GraFx Publisher creates these values for each file, so your integration can't create them.
 
@@ -120,7 +120,7 @@ List the portals and applications that embed the GraFx Publisher editor, and who
 
 ### 3D and folding features
 
-3D and folding features in GraFx Publisher are not functioning properly at this moment. If you don't use them, this doesn't affect you.
+3D and folding features in GraFx Publisher are not functioning properly. If you don't use them, this doesn't affect you.
 
 ### Update your firewall or allowlist
 
@@ -385,7 +385,7 @@ Then restart your automated jobs in small batches, starting with the most import
 
 ## Need help?
 
-If you have any follow-up questions, need assistance, or are not sure whether a step applies to you, please contact support at [support@chili-publish.com](mailto:support@chili-publish.com).
+If you have questions, or are not sure whether a step applies to you, email [support@chili-publish.com](mailto:support@chili-publish.com). This creates a support ticket. The login to the [Support Portal](https://mysupport.chili-publish.com/) is not accessible.
 
 Include your environment name, the step you are on, and any error message. Never send passwords, client secrets, or API keys by email.
 
