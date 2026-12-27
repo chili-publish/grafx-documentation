@@ -83,6 +83,10 @@ When your application is ready to produce final output:
    - `POST /api/v1/environment/{environment}/output/gif`
    - `POST /api/v1/environment/{environment}/output/mp4`
 
+!!! note "Engine version"
+
+    We recommend that you leave out `engineVersion`. GraFx then uses the engine version that belongs to your environment. If you name a version, send only the number, and use `2.29.6`, `2.30.2`, `2.31.2`, `2.32.1`, `2.33.1`, or a newer one. Other values get the error 400 "Engine version '...' is not supported".
+
 ---
 
 ## Workflow 2: Self-Managed Documents
@@ -146,3 +150,7 @@ When your application is ready to produce final output:
    - `POST /api/v1/environment/{environment}/output/png`
    - `POST /api/v1/environment/{environment}/output/gif`
    - `POST /api/v1/environment/{environment}/output/mp4`
+
+!!! note "Engine version"
+
+    We recommend that you leave out `engineVersion`. GraFx then uses the engine version that belongs to your environment. If you name a version, send only the number, and use `2.29.6`, `2.30.2`, `2.31.2`, `2.32.1`, `2.33.1`, or a newer one. Other values get the error 400 "Engine version '...' is not supported".

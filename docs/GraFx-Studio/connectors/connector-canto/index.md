@@ -56,6 +56,10 @@ For example
 *.canto.global
 ```
 
+!!! note "Does your system redirect to another address?"
+
+    If images don't load, ask your system administrator whether the system redirects to a storage or CDN address. Add that address to the allowed domains too. See [Allowed domains](/GraFx-Studio/guides/connector-hub/#allowed-domains).
+
 ### Authentication
 
 ![Authentication tab set to OAuth 2.0 Client Credentials, with the Canto token endpoint filled in](sch02.png){.screenshot-full}

@@ -464,6 +464,10 @@ We support each minor version for up to **one year** after its release. This pro
 
 After one year, older versions may be removed and unsupported, and we cannot guarantee continued functionality or support.
 
+!!! warning "Exception: versions below 1.46"
+
+    GraFx Studio versions below 1.46 are no longer supported, even if they were released less than a year ago. In an environment on such a version, new previews, imports, and outputs that don't name an engine version get the error 400. An Environment Admin must select 1.46 or newer.
+
 ### Template and Document Compatibility
 
 Templates and Projects created in a newer version cannot be opened in older versions. This is a fundamental architectural constraint, not a policy choice. Plan your version strategy with this limitation in mind.

@@ -72,6 +72,39 @@ This works for every media connector, including the built-in GraFx Media connect
 
 ![The three-dot menu beside an available connector, offering Set as default](ch08.png){.screenshot}
 
+## Allowed Domains
+
+The allowed domains of a connector are the addresses that it can use. They apply to connectors with a login, to uploads, and to every data connector that supplies the data of an output. You find them on the **Configuration** tab of the connector, under **Proxy settings**. Add one entry for each address, without `https://`.
+
+| Entry | What it allows |
+|---|---|
+| `dam.example.com` | Only this address |
+| `*.example.com` | All subdomains, such as `dam.example.com`, but not `example.com` itself |
+| `*` | Every external address. Use exact addresses instead when you can |
+
+An empty entry, or another form such as `*example.com` or `api.*.com`, allows nothing. To allow both `example.com` and its subdomains, enter `example.com` and `*.example.com`.
+
+### Redirects
+
+Some systems send a request on to another address, for example to a storage or CDN address. GraFx follows the redirect when the new address is also in the allowed domains.
+
+- GraFx follows up to 5 redirects in a row, and only for requests that read data.
+- A redirect from `https` to `http` is not followed. Enter the final `https` address in the connector.
+- GraFx doesn't send the login of the connector to a different address. If the new address needs the login, enter that address in the connector.
+
+### Other GraFx Environments
+
+A connector can only use the GraFx environment that it belongs to, also when `*` is allowed.
+
+### Error Messages
+
+| Message | What to do |
+|---|---|
+| "The requested domain is not allowed for this connector." | Add the exact address that the connector calls |
+| "The external server redirected to a domain that is not allowed for this connector." | Ask the owner of the external system which address it redirects to, and add that address |
+| "The external server answered with a redirect that is not supported." | Enter the final `https` address in the connector |
+| "The external server answered with more than 5 redirects." | Enter an address that is closer to the final one |
+
 ## Connector Version Updates
 
 When a new version of an installed connector is available, a notification badge appears on the connector in both the connector list and the connector settings. This lets you see at a glance which connectors have an update ready without checking each one individually.

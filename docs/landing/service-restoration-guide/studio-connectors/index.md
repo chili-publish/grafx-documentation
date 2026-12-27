@@ -147,6 +147,8 @@ To find your connectors, open the settings of your environment and select the **
 
     The authorization data file contains your credentials in plain text. Don't commit it to a repository, and delete it when you are done.
 
+    If your custom connector uses the authentication type **Chili**, see [Authentication type Chili](/GraFx-Developers/connectors/authorization-for-connectors/#authentication-type-chili) for what it can call.
+
 ## Check that everything works
 
 Test before you restart automated jobs or invite users back.

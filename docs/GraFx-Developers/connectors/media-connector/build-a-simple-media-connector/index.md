@@ -169,6 +169,8 @@ connector-cli publish \
 - `-n <name>`: The name of your connector as it will appear in the GraFx Studio.
 - `--proxyOption.allowedDomains "picsum.photos"`: Specifies allowed domains for all requests that we're making from the connector.
 
+    Use the exact address, or `*.example.com` for all subdomains. If you add authorization to this connector later, also add `fastly.picsum.photos`, because picsum.photos redirects its images to that address. See [Allowed domains](/GraFx-Studio/guides/connector-hub/#allowed-domains).
+
 !!! note "Grab the Connector ID"
 
     Make sure to copy and save the resulting connector ID after publishing. You can only retrieve this ID later through the Environment API.

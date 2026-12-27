@@ -39,6 +39,8 @@ This protects against a template or integration accidentally — or intentionall
 
 Wildcards are supported. Use `*.example.com` to allow all subdomains of a domain — for example, if your files are spread across multiple subdomains like `cdn.example.com` and `assets.example.com`, a single wildcard entry covers all of them.
 
+A wildcard doesn't include the domain itself: `*.example.com` allows `cdn.example.com`, but not `example.com`. If the address of your CSV file redirects to another address, add that address too. See [Allowed domains](/GraFx-Studio/guides/connector-hub/#allowed-domains).
+
 !!! tip
     Keep the list as specific as possible. Use an exact hostname (e.g. `cdn.example.com`) when your files always come from one place. Use a wildcard (e.g. `*.example.com`) only when you genuinely need to cover multiple subdomains.
 
