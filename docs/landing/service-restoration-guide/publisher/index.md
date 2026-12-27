@@ -9,7 +9,7 @@ hide:
 
 [Start page](../index.md) · [GraFx Studio integrations](../studio-integrations/index.md) · [GraFx Studio connectors](../studio-connectors/index.md) · **GraFx Publisher**
 
-First, complete the **Prepare now** steps on the [start page](../index.md#prepare-now). Then do the **Prepare now** steps on this page. Do both as soon as possible. You can do the other steps when we confirm that your environment is available.
+First, complete the **Prepare now** steps on the [start page](../index.md#prepare-now). Then do the **Prepare now** steps on this page. Do both as soon as possible. You can do the other steps when your environment is available.
 
 For the current status, see the [service disruption page](/landing/service-disruption-2026/).
 
@@ -100,7 +100,7 @@ This affects you if GraFx Publisher connects to a system that you protect by IP 
 
 ## When your environment is available
 
-Wait until we confirm that your environment is available, then work through these steps in order. Do them in **each of your environments**, including sandbox environments.
+Wait until your environment is available, then work through these steps in order. Do them in **each of your environments**, including sandbox environments.
 
 ### Reset or delete BackOffice users
 
@@ -173,7 +173,7 @@ The settings in the **External Systems** column connect GraFx Publisher to other
 
 **Check every URL.** The URLs could have been changed during the unauthorized access. Compare each one with the correct URL from the owner of the external system. Don't assume that a URL is correct because it looks familiar.
 
-**Found something you don't recognize?** Take a screenshot, then contact [support@chili-publish.com](mailto:support@chili-publish.com). We will help you check it. Do this before you correct it.
+**If you find something you don't recognize,** take a screenshot, then contact [support@chili-publish.com](mailto:support@chili-publish.com). We will help you check it. Do this before you correct it.
 
 #### Review your DataSources
 
@@ -316,7 +316,7 @@ Documents in GraFx Publisher can contain actions that run JavaScript. If your do
 2. Open each document and read the code of its actions.
 3. Look for URLs and for code that sends or loads data. Check that you know every external site it uses.
 
-**Found something you don't recognize?** Take a screenshot, then contact [support@chili-publish.com](mailto:support@chili-publish.com). We will help you check it. Do this before you change it.
+**If you find something you don't recognize,** take a screenshot, then contact [support@chili-publish.com](mailto:support@chili-publish.com). We will help you check it. Do this before you change it.
 
 **Not sure whether your documents use JavaScript?** Contact [support@chili-publish.com](mailto:support@chili-publish.com). We can tell you whether your documents use JavaScript, and we can check them for you on request.
 

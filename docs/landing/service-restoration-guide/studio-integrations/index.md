@@ -9,7 +9,7 @@ hide:
 
 [Start page](../index.md) · **GraFx Studio integrations** · [GraFx Studio connectors](../studio-connectors/index.md) · [GraFx Publisher](../publisher/index.md)
 
-First, complete the **Prepare now** steps on the [start page](../index.md#prepare-now). Then do the **Prepare now** steps on this page. Do both as soon as possible. You can do the other steps when we confirm that your environment is available.
+First, complete the **Prepare now** steps on the [start page](../index.md#prepare-now). Then do the **Prepare now** steps on this page. Do both as soon as possible. You can do the other steps when your environment is available.
 
 For the current status, see the [service disruption page](/landing/service-disruption-2026/).
 
@@ -80,7 +80,7 @@ If your environment is set to **Latest**, your integration must load the latest 
 
 ## When your environment is available
 
-Wait until we confirm that your environment is available, then work through these steps in order.
+Wait until your environment is available, then work through these steps in order.
 
 ### Update your environment to GraFx Studio 1.46 or later
 
@@ -127,7 +127,7 @@ Repeat these steps for each of your environments, including sandbox environments
 
 For screenshots, see [Managing integrations](/GraFx-Developers/environment-api/02-managing-integrations/).
 
-**Found something you don't recognize?** Take a screenshot, then contact [support@chili-publish.com](mailto:support@chili-publish.com). We will help you check it. Do this before you change the integration.
+**If you find something you don't recognize,** take a screenshot, then contact [support@chili-publish.com](mailto:support@chili-publish.com). We will help you check it. Do this before you change the integration.
 
 ### Update your embedded editors
 
