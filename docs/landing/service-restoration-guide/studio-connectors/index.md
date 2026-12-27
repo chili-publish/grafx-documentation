@@ -130,7 +130,7 @@ If your environment uses a GraFx Studio version below 1.46, [update it](../studi
 
 To find your connectors, open the settings of your environment and select the **Connectors** tab. See [Connector Hub](/GraFx-Studio/guides/connector-hub/). For each connector, follow these steps. If a connector has no credentials, such as a CSV connector that uses a public URL, you only need to do steps 1 and 6.
 
-1. On the **Configuration** tab, compare the runtime options, such as the base URL, and the allowed domains with the correct values from the owner of the external system. We scanned the connector settings, but also review them yourself.
+1. On the **Configuration** tab, compare the runtime options, such as the base URL, with the correct values from the owner of the external system. Then update the allowed domains with the list you prepared, including any redirect addresses. The rules have changed: see [Check the allowed domains of your connectors](#check-the-allowed-domains-of-your-connectors). We scanned the connector settings, but also review them yourself.
 2. If you haven't done so yet, create new credentials in the external system. In some systems, the old credentials stop working immediately.
 3. On the **Authentication** tab, enter the new credentials for **both server and browser authentication**. GraFx uses server authentication to generate output, and browser authentication in the editor. If both share one setup, you only need to enter the credentials once.
 4. Compare the token and authorization endpoints with the correct values from the owner.
