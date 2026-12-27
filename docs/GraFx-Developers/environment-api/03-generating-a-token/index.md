@@ -72,7 +72,7 @@ Here are some examples for making this request:
         'grant_type': 'client_credentials',
         'audience': 'https://chiligrafx.com',
         'client_id': client_id,
-        'client_secret': client_id
+        'client_secret': client_secret
     })
     })
     .then(response => response.json()
@@ -142,7 +142,7 @@ Here are some examples for making this request:
     body.put("grant_type", "client_credentials");
     body.put("audience", "https://chiligrafx.com");
     body.put("client_id", client_id);
-    body.put("client_secret", client_id);
+    body.put("client_secret", client_secret);
 
     BodyBuilder requestBuilder;
 
