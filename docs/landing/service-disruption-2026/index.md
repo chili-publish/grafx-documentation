@@ -14,58 +14,57 @@ hide:
 
 # Service disruption: GraFx Platform
 
-!!! warning "Status: Recovery in progress"
+!!! warning "Status: Phased restoration in progress"
 
-    **Last updated: 27 December 2026 at 17:30 CET**
+    **Last updated: 27 December 2026 at 21:15 CET**
 
-On 22 December 2026, we identified unauthorized access to multiple parts of the GraFx Platform. As a precaution, we have taken services offline while we investigate. **Services remain offline. We are in the final step of the security validation, and will then start bringing customer environments back online in phases.**  
+**We are progressively bringing customer environments back online.** Not all environments or functionality will be available at the same time, and some features may be limited at first. We will share restoration progress on this page first.
 
-We understand the significant impact this has on your operations. We will continue to provide updates as the situation develops.  
+!!! tip "Service restoration guide"
 
-**What this means for you:** Until services are restored for you, you will be unable to access the following:  
+    Follow the steps in the guide before you resume normal operations.
 
-- GraFx Platform
-- GraFx Studio
-- GraFx Media 
-- GraFx Experience
-- GraFx Publisher
-- Kadanza DAM instances
-- Support Portal
-  
+    **[Open the service restoration guide](/landing/service-restoration-guide/)**
+
+## Recommended actions
+
+- **Now:** If you use the same credentials on other systems, change them there.
+- **Now:** Watch for suspicious login attempts and phishing messages, including messages that claim to come from CHILI publish.
+- **Now:** Involve your security and privacy teams in reviewing these actions.
+- **When your environment is available:** Existing API keys and integrations may not work unchanged. Replace API keys, reset credentials, and reconnect integrations. We will provide environment-specific instructions where needed.
+
+**Need help?** Email [support@chili-publish.com](mailto:support@chili-publish.com). This creates a support ticket. The login to the [Support Portal](https://mysupport.chili-publish.com/) is not accessible.
+
 ## Recovery plan
 
 We are working with external cybersecurity specialists and coordinating with the relevant authorities. Recovery follows four stages:
 
-1. **Initial containment (completed):** Services have been taken offline and logs have been isolated.
+1. **Initial containment (completed):** Services were taken offline and logs were isolated.
 2. **Remediation and secrets rotation (completed):** We have revoked the unauthorized access we identified, applied security fixes, strengthened access controls, and rotated platform API keys and credentials across our environments.
-3. **Independent security validation (final validation underway):** External experts and our internal teams are completing the validation of our environments and the security measures before services are restored.
-4. **Phased restoration:** Services will come back online in stages, with additional monitoring in place.
+3. **Independent security validation (completed):** External experts and our internal teams have completed the security validation required before services are restored.
+4. **Phased restoration (underway):** Services are coming back online in stages. Additional security monitoring is in place and will remain after the restoration period.
 
-Restoration is phased, so not all environments or functionality will be available at the same time. We will keep you informed as services return.
-
-Some capabilities may be unavailable or limited during the initial restoration. We will share confirmed limitations as each service becomes available.
-
-## Recommended actions
-
-!!! tip "Prepare now: service restoration guide"
-
-    See what you can do now, and what to do when your environment is available.
-
-    **[Open the service restoration guide](/landing/service-restoration-guide/)**
-
-### Action recommended now 
-If you use the same credentials on other systems, change them there now.  
-### Action recommended once services are restored 
-Do not assume that existing API keys or integrations will continue to work unchanged. You will need to replace API keys, reset credentials and reconnect integrations. We will provide environment-specific instructions where needed.  
+We will share confirmed limitations as each service becomes available. Work continues to restore full functionality and resolve the remaining limitations.
 
 **What happens next:** More detailed written security information, informed by independent security validation, will be available through our customer teams for customers who need it. We will update this page as restoration progresses. If the investigation identifies new information relevant to your organization, we will contact you directly.
 
-**Need help?** Email [support@chili-publish.com](mailto:support@chili-publish.com). This creates a support ticket. The login to the [Support Portal](https://mysupport.chili-publish.com/) is not accessible.
+## What happened
+
+On 22 December 2026, we identified unauthorized access to multiple parts of the GraFx Platform. As a precaution, we took services offline while we investigated. The following were affected:
+
+- GraFx Platform
+- GraFx Studio
+- GraFx Media
+- GraFx Experience
+- GraFx Publisher
+- Kadanza DAM instances
+- Support Portal
 
 ## Timeline
 
 All times are in CET, latest first. This page refreshes automatically.
 
+- **27 December, 21:15:** The independent security validation is complete, and we are progressively bringing customer environments back online. Not all environments or functionality will be available at the same time, and some features may be limited at first. We will share restoration progress on this page first, and provide environment-specific instructions where needed. Follow the [service restoration guide](/landing/service-restoration-guide/) before you resume normal operations. We have added to the recommended actions above.
 - **27 December, 17:30:** We are in the final step of the independent security validation. Once it is successfully completed, we will start bringing customer environments back online in phases. Not all environments or functionality will be available at the same time, and some features may be limited at first. We will keep you informed as services return and provide environment-specific instructions where needed. The recommended actions have not changed.
 - **26 December, 22:30:** Services remain offline, and no environments have been restored so far. Our teams are working hard to complete the remaining security work, and independent security testing continues. We will only bring services back online when it is safe to do so. The recommended actions have not changed.
 - **26 December, 16:15:** We have emailed customers an update on our recovery. Services remain offline. We aim to restore as much as we safely can towards the end of the weekend, and some environments may only become available after the weekend. The written security update will follow once we have the results of the independent security testing. The recommended actions have not changed.
