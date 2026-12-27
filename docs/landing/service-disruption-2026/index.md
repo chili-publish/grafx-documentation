@@ -14,11 +14,11 @@ hide:
 
 # Service disruption: GraFx Platform
 
-!!! warning "Status: Phased restoration in progress"
+!!! warning "Status: Recovery in progress"
 
     **Last updated: 27 December 2026 at 17:30 CET**
 
-On 22 December 2026, we identified unauthorized access to multiple parts of the GraFx Platform. As a precaution, we have taken services offline while we investigate. **We are now progressively bringing customer environments back online.**  
+On 22 December 2026, we identified unauthorized access to multiple parts of the GraFx Platform. As a precaution, we have taken services offline while we investigate. **Services remain offline. We are in the final step of the security validation, and will then start bringing customer environments back online in phases.**  
 
 We understand the significant impact this has on your operations. We will continue to provide updates as the situation develops.  
 
@@ -38,10 +38,10 @@ We are working with external cybersecurity specialists and coordinating with the
 
 1. **Initial containment (completed):** Services have been taken offline and logs have been isolated.
 2. **Remediation and secrets rotation (underway):** We have revoked the unauthorized access we identified. We are applying security fixes, strengthening access controls, and rotating platform API keys and credentials across our environments.
-3. **Independent security validation (underway):** External experts and our internal teams are validating the integrity of our environments and the security measures before services are restored.
-4. **Phased restoration (underway):** Services are coming back online in stages, with additional monitoring in place.
+3. **Independent security validation (final validation underway):** External experts and our internal teams are completing the validation of our environments and the security measures before services are restored.
+4. **Phased restoration:** Services will come back online in stages, with additional monitoring in place.
 
-Restoration is phased, so not all environments or functionality will be available at the same time. We will contact customers directly as soon as their environment is available.
+Restoration is phased, so not all environments or functionality will be available at the same time. We will keep you informed as services return.
 
 Some capabilities may be unavailable or limited during the initial restoration. We will share confirmed limitations as each service becomes available.
 
@@ -50,7 +50,7 @@ Some capabilities may be unavailable or limited during the initial restoration. 
 ### Action recommended now 
 If you use the same credentials on other systems, change them there now.  
 ### Action recommended once services are restored 
-Do not assume that existing API keys or integrations will continue to work unchanged. You will need to replace API keys, reset credentials and reconnect integrations. We will contact you with instructions for your environment.  
+Do not assume that existing API keys or integrations will continue to work unchanged. You will need to replace API keys, reset credentials and reconnect integrations. We will provide environment-specific instructions where needed. To prepare, see the [service restoration guide](/landing/service-restoration-guide/).  
 
 **What happens next:** More detailed written security information, informed by independent security validation, will be available through our customer teams for customers who need it. We will update this page as restoration progresses. If the investigation identifies new information relevant to your organization, we will contact you directly.
 
@@ -60,7 +60,7 @@ Do not assume that existing API keys or integrations will continue to work uncha
 
 All times are in CET, latest first. This page refreshes automatically.
 
-- **27 December, 17:30:** We are progressively bringing customer environments back online. Restoration is phased, so not all environments or functionality will be available at the same time, and some features may be limited at first. We will contact you directly as soon as your environment is available. Please follow the instructions we send you before you resume normal operations. The recommended actions have not changed.
+- **27 December, 17:30:** We are in the final step of the independent security validation. Once it is successfully completed, we will start bringing customer environments back online in phases. Not all environments or functionality will be available at the same time, and some features may be limited at first. We will keep you informed as services return and provide environment-specific instructions where needed. The recommended actions have not changed.
 - **26 December, 22:30:** Services remain offline, and no environments have been restored so far. Our teams are working hard to complete the remaining security work, and independent security testing continues. We will only bring services back online when it is safe to do so. The recommended actions have not changed.
 - **26 December, 16:15:** We have emailed customers an update on our recovery. Services remain offline. We aim to restore as much as we safely can towards the end of the weekend, and some environments may only become available after the weekend. The written security update will follow once we have the results of the independent security testing. The recommended actions have not changed.
 - **26 December, 12:00:** Services remain offline. Our teams continue to work on the recovery plan above, and independent security validation is underway. We will begin phased restoration once validation is successfully completed. The recommended actions have not changed.
