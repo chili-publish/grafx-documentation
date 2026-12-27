@@ -21,6 +21,7 @@ This page covers the connections from GraFx Studio to your external systems, suc
     - [Change your connector credentials in your external systems](#change-your-connector-credentials-in-your-external-systems)
     - If you use Acquia DAM, CSV, Google Sheets, Kadanza DAM, Lytho, Sitecore Content Hub, or a custom connector: [Revoke refresh tokens](#revoke-refresh-tokens-if-your-users-sign-in-themselves)
     - [Find your connector credentials](#find-your-connector-credentials)
+    - [Check the allowed domains of your connectors](#check-the-allowed-domains-of-your-connectors)
     - If you restrict access by IP address: [Update your firewall or allowlist](#update-your-firewall-or-allowlist)
 - [When your environment is available](#when-your-environment-is-available)
     - [Replace your connector credentials](#replace-your-connector-credentials)
@@ -70,6 +71,34 @@ List the external systems your connectors use, such as a DAM or PIM. For each on
 - Which of your GraFx environments use them?
 - What are the correct base URL, allowed domains, and token and authorization endpoints? The endpoints are the addresses that the connector uses to sign in.
 
+### Check the allowed domains of your connectors
+
+!!! warning "The rules for allowed domains have changed"
+
+    A connector that worked before can stop until you update its allowed domains.
+
+Each connector has a list of **allowed domains**: the addresses that it can use. These rules now apply to connectors with a login, to uploads, and to every data connector that supplies the data of an output:
+
+| Entry | What it allows |
+|---|---|
+| `dam.example.com` | Only this address |
+| `example.com` | Only this address. It does **not** include `dam.example.com` |
+| `*.example.com` | All subdomains, such as `dam.example.com`. It does **not** include `example.com` |
+| An empty entry, or a form such as `*example.com` or `api.*.com` | Nothing |
+
+**Redirects:** some systems send a request on to another address, for example to the storage or CDN (content delivery network) that holds the images. GraFx follows such a redirect only when the new address is also in the allowed domains.
+
+1. Ask the owner of each external system: "Which addresses does the connector call, and does your system redirect to other addresses, such as a storage or CDN address?"
+2. Write down every address. Use the exact address, or `*.example.com` if there are several subdomains.
+3. When your environment is available, update the allowed domains:
+    - **For a connector that you can edit in the environment settings:** open the connector, go to the **Configuration** tab, and update **Allowed domain** under **Proxy settings**. Add one entry for each address, and click **Save**.
+    - **For a custom connector that you published with the Connector CLI:** publish it again with the same `--connectorId` and the complete list in `--proxyOption.allowedDomains`.
+4. If the connector has credentials, [replace them](#replace-your-connector-credentials) first. Open a template that uses the connector and check that the images or data load. Then generate output from it. Do both, because a connector, such as a data connector without a login, can work in the editor and still fail in output.
+
+GraFx follows up to 5 redirects, and only for requests that read data. It does not follow a redirect from `https` to `http`. If your system does this, enter the final `https` address in the connector. If there is no `https` address, ask the owner of the external system to provide one.
+
+A connector can only use the GraFx environment that it belongs to. If you use a connector to get files from another one of your environments, contact [support@chili-publish.com](mailto:support@chili-publish.com).
+
 ### Update your firewall or allowlist
 
 Skip this section if you don't restrict access to your systems by IP address.
@@ -103,9 +132,9 @@ If your environment uses a GraFx Studio version below 1.46, [update it](../studi
 
 To find your connectors, open the settings of your environment and select the **Connectors** tab. See [Connector Hub](/GraFx-Studio/guides/connector-hub/). For each connector, follow these steps. If a connector has no credentials, such as a CSV connector that uses a public URL, you only need to do steps 1 and 6.
 
-1. On the **Configuration** tab, compare the runtime options, such as the base URL, and the allowed domains with the correct values from the owner of the external system. We scanned the connector settings, but also review them yourself.
+1. On the **Configuration** tab, compare the runtime options, such as the base URL, with the correct values from the owner of the external system. Then update the allowed domains with the list you prepared, including any redirect addresses, and click **Save**. If you published the connector with the Connector CLI, you can't edit it there: publish it again instead. The rules have changed: see [Check the allowed domains of your connectors](#check-the-allowed-domains-of-your-connectors). We scanned the connector settings, but also review them yourself.
 2. If you haven't done so yet, create new credentials in the external system. In some systems, the old credentials stop working immediately.
-3. On the **Authentication** tab, enter the new credentials for **both server and browser authentication**. GraFx uses server authentication to generate output, and browser authentication in the editor. If both share one setup, you only need to enter the credentials once.
+3. On the **Authentication** tab, enter the new credentials for **both server and browser authentication**. GraFx uses server authentication to generate output, and browser authentication in the editor. If both share one setup, you only need to enter the credentials once. If you published the connector with the Connector CLI, you can't edit it there: use the `set-auth` command instead. See **Custom connectors** below these steps.
 4. Compare the token and authorization endpoints with the correct values from the owner.
 5. If the connector has a **Test authentication** button, use it to check the new credentials. Then save.
 6. Open a template that uses the connector, and generate output from it. This tests both types of authentication.
@@ -143,7 +172,7 @@ To find your connectors, open the settings of your environment and select the **
 
 ??? note "Custom connectors"
 
-    You can replace the credentials with the `set-auth` command of the Connector CLI. Run it once for `browser` and once for `server`. See [Authorization for connectors](/GraFx-Developers/connectors/authorization-for-connectors/).
+    If you published the connector with the Connector CLI, replace the credentials with the `set-auth` command. Run it once for `browser` and once for `server`. See [Authorization for connectors](/GraFx-Developers/connectors/authorization-for-connectors/).
 
     The authorization data file contains your credentials in plain text. Don't commit it to a repository, and delete it when you are done.
 
@@ -154,6 +183,7 @@ Test before you restart automated jobs or invite users back.
 ### Connectors in the editor
 
 - Each connector shows assets or data from its external system. If it doesn't, check that your [firewall or allowlist](#update-your-firewall-or-allowlist) accepts our new IP addresses.
+- If you see the error "The requested domain is not allowed for this connector" or "The external server redirected to a domain that is not allowed for this connector", [check the allowed domains](#check-the-allowed-domains-of-your-connectors).
 - Connectors work in every environment that uses them.
 
 ### Connectors in output

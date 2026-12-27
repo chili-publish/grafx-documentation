@@ -21,6 +21,7 @@ This page covers the systems that connect to GraFx Studio, such as your portals,
     - [Find your integrations](#find-your-integrations)
     - [Find your embedded editors](#find-your-embedded-editors)
     - [Prepare your integration for GraFx Studio 1.46 or later](#prepare-your-integration-for-grafx-studio-146-or-later)
+    - If your integration sends `engineVersion`: [Check the engine version in your output requests](#check-the-engine-version-in-your-output-requests)
 - [When your environment is available](#when-your-environment-is-available)
     - Everyone who uses GraFx Studio: [Update your environment to GraFx Studio 1.46 or later](#update-your-environment-to-grafx-studio-146-or-later)
     - If your own systems connect to GraFx Studio: [Replace integration credentials](#replace-integration-credentials)
@@ -77,6 +78,17 @@ Find the version that each of your integrations loads. If it is below 1.46, prep
     ```
 
 If your environment is set to **Latest**, your integration must load the latest version too. See [Guidance for integrators](/GraFx-Developers/grafx-studio/integration-overview/05-versioning/#guidance-for-integrators).
+
+### Check the engine version in your output requests
+
+Skip this section if your integration doesn't send `engineVersion` when it generates output through the Environment API.
+
+Older engine versions are no longer supported. A request that names one gets the error 400 "Engine version '...' is not supported", and no output is generated.
+
+1. Search your code for `engineVersion`.
+2. We recommend that you remove it. GraFx then uses the engine version that belongs to your environment.
+3. If you need a fixed version, use the engine version that matches your SDK version (1.46 or later). You can only look it up when your environment is available: see [Reading Available Versions](/GraFx-Developers/grafx-studio/integration-overview/05-versioning/#reading-available-versions). Send only the number. Text such as `latest` is refused.
+4. When your environment is available, compare some documents. A newer engine can render a document slightly differently.
 
 ## When your environment is available
 
@@ -145,6 +157,7 @@ Test before you restart automated jobs or invite users back.
 - Templates open correctly.
 - Your systems can request an access token and call the API.
 - You can generate output in each format you use.
+- If an output that you started before the service disruption still shows that it is in progress, start it again.
 
 ### Portals and embedded editors
 
