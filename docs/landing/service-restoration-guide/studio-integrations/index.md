@@ -100,7 +100,7 @@ Your own portal or embedded editor will not work until you also [replace the int
 
 ### Replace integration credentials
 
-!!! danger "Create a new client secret: the old ones will not work"
+!!! warning "Create a new client secret: the old ones will not work"
 
     You must create a new client secret for each integration, then enter it in **every system that uses the integration**. Until you do, those systems can't connect to GraFx.
 

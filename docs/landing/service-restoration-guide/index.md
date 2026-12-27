@@ -7,15 +7,15 @@ hide:
 
 # Service restoration guide: GraFx Platform
 
-!!! info "Services are still offline"
+!!! info "Services are offline"
 
     **Last updated: 27 December 2026**
 
     For the current status, see the [service disruption page](/landing/service-disruption-2026/). We will contact you directly as soon as your environment is available.
 
-We know this disruption has a significant impact on your work. These pages help you prepare, so that you can reconnect as quickly as possible once your environment is available.
+These pages help you prepare to reconnect when your environment is available.
 
-**Start with [Prepare now](#prepare-now) as soon as possible**, especially [changing your credentials](#change-all-your-known-credentials-and-secrets). You can do the remaining steps when your environment is available.
+**Start with [Prepare now](#prepare-now).** [Change your credentials](#change-your-credentials-and-secrets) first. You can do the remaining steps when your environment is available.
 
 If the instructions we send you for your environment differ from these pages, follow the instructions we send you.
 
@@ -41,7 +41,7 @@ More than one row can apply to you. If you coordinate the work, send each page t
 
 All data has been restored. We have run scans and verified it.
 
-You still need to replace your credentials, as described on the page for each product. We also strongly recommend that you review your URLs and settings. Each page shows you which ones.
+You still need to replace your credentials, as described on the page for each product. Also review your URLs and settings. Each page shows you which ones.
 
 If you use GraFx Publisher documents with JavaScript actions, also [review those actions](publisher/index.md#review-javascript-actions-in-your-documents).
 
@@ -49,7 +49,7 @@ If you use GraFx Publisher documents with JavaScript actions, also [review those
 
 You can complete these steps while services are offline.
 
-### Change all your known credentials and secrets
+### Change your credentials and secrets
 
 **Do this first.** Change every credential and secret that you have stored in GraFx or shared with us.
 
@@ -114,7 +114,7 @@ If you use single sign-on with OIDC, test that your users can sign in. If they c
 1. Review the users in your environment, and check that their [roles](/CHILI-GraFx/users/roles/) are correct.
 2. [Deactivate](/CHILI-GraFx/users/deactivate/) any user who no longer needs access.
 
-**Found something you don't recognize?** Take a screenshot, then contact [support@chili-publish.com](mailto:support@chili-publish.com). We will help you check it.
+**If you find something you don't recognize,** take a screenshot, then contact [support@chili-publish.com](mailto:support@chili-publish.com). We will help you check it.
 
 ### Continue with your products
 

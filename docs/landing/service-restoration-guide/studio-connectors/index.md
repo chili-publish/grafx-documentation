@@ -51,7 +51,7 @@ This page covers the connections from GraFx Studio to your external systems, suc
 - Sitecore Content Hub
 - A custom connector
 
-Not everyone who uses these connectors needs to revoke refresh tokens. It depends on how your connector was set up, so please double-check.
+Not everyone who uses these connectors needs to revoke refresh tokens. It depends on how your connector was set up.
 
 Some connectors ask each user to sign in to your external system, such as your DAM, from GraFx Studio. In the connector settings, this is called **OAuth 2.0 Authorization Code**.
 
@@ -91,9 +91,9 @@ If your environment uses a GraFx Studio version below 1.46, [update it](../studi
 
 ### Replace your connector credentials
 
-!!! danger "You must replace the credentials of every connector"
+!!! warning "You must replace the credentials of every connector"
 
-    Treat all credentials stored in your connectors as exposed. This includes client secrets, passwords, private keys, and API keys.
+    This includes client secrets, passwords, private keys, and API keys.
 
     **Create new credentials in the external system, enter them in GraFx, and revoke the old ones.** If you change them only in GraFx, the old credentials still give access to your external system.
 

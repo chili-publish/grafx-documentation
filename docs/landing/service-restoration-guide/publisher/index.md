@@ -121,7 +121,7 @@ The users in the GraFx Publisher BackOffice are typically used for integrations 
 
 #### Reset the password of a user you need
 
-!!! danger "Update the same password in your integration"
+!!! warning "Update the same password in your integration"
 
     Changing the password in the BackOffice does not change it in your integration. After you reset a user's password, you must enter the same new password in every integration that uses that user. **Until you do, the integration can't connect to GraFx Publisher.**
 
@@ -165,7 +165,7 @@ Repeat these steps for every user that your integrations use.
 
 The settings in the **External Systems** column connect GraFx Publisher to other systems. They contain URLs and, in some setups, credentials. Review all four: **DataSources**, **Dynamic Assets Providers**, **Xinet Servers**, and **Switch Servers**.
 
-!!! danger "Change your credentials in both places"
+!!! warning "Change your credentials in both places"
 
     If a setting contains credentials, you must change them **in the external system and in GraFx Publisher**. This includes any key, code, token, or password that is **part of a URL**.
 
