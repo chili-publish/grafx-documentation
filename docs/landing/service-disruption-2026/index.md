@@ -60,7 +60,7 @@ Do not assume that existing API keys or integrations will continue to work uncha
 
 **What happens next:** More detailed written security information, informed by independent security validation, will be available through our customer teams for customers who need it. We will update this page as restoration progresses. If the investigation identifies new information relevant to your organization, we will contact you directly.
 
-**Need help?** Contact [support@chili-publish.com](mailto:support@chili-publish.com)
+**Need help?** Email [support@chili-publish.com](mailto:support@chili-publish.com). This creates a support ticket. The login to the [Support Portal](https://mysupport.chili-publish.com/) is not accessible.
 
 ## Timeline
 
