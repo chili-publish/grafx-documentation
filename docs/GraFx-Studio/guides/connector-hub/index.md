@@ -89,7 +89,7 @@ An empty entry, or another form such as `*example.com` or `api.*.com`, allows no
 Some systems send a request on to another address, for example to a storage or CDN address. GraFx follows the redirect when the new address is also in the allowed domains.
 
 - GraFx follows up to 5 redirects in a row, and only for requests that read data.
-- A redirect from `https` to `http` is not followed. Enter the final `https` address in the connector.
+- A redirect from `https` to `http` is not followed. Enter the final `https` address in the connector. If there is no `https` address, ask the owner of the external system to provide one.
 - GraFx doesn't send the login of the connector to a different address. If the new address needs the login, enter that address in the connector.
 
 ### Other GraFx Environments
