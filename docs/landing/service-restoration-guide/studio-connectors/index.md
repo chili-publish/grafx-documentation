@@ -164,7 +164,7 @@ Then restart your automated jobs in small batches, starting with the most import
 
 ## Need help?
 
-If you have questions, or are not sure whether a step applies to you, email [support@chili-publish.com](mailto:support@chili-publish.com). This creates a support ticket. The login to the [Support Portal](https://mysupport.chili-publish.com/) is not accessible.
+If you have questions, or are not sure whether a step applies to you, contact us through the [Support Portal](https://mysupport.chili-publish.com/). You can also email [support@chili-publish.com](mailto:support@chili-publish.com).
 
 Include your environment name, the step you are on, and any error message. Never send passwords, client secrets, or API keys by email.
 

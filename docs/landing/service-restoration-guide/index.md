@@ -7,15 +7,15 @@ hide:
 
 # Service restoration guide: GraFx Platform
 
-!!! warning "Status: Phased restoration in progress"
+!!! success "Status: Services restored, some functionality limited"
 
     **Last updated: 27 December 2026**
 
-    We are progressively bringing customer environments back online. Not all environments or functionality will be available at the same time, and some features may be limited at first. For the current status, see the [service disruption page](/landing/service-disruption-2026/).
+    All systems have been restored and are back online. Some functionality is still limited. See the [known limitations](#known-limitations). For the current status, see the [service disruption page](/landing/service-disruption-2026/).
 
 These pages describe how to prepare and reconnect. They also answer frequently asked questions and list the [known limitations](#known-limitations). We will provide environment-specific instructions where needed.
 
-**Start with [Prepare now](#prepare-now).** [Change your credentials](#change-your-credentials-and-secrets) first. You can do the remaining steps when your environment is available.
+**Start with [Prepare now](#prepare-now).** [Change your credentials](#change-your-credentials-and-secrets) first. Then continue with [When your environment is available](#when-your-environment-is-available).
 
 If you receive environment-specific instructions that differ from these pages, follow those instructions.
 
@@ -43,7 +43,6 @@ More than one row can apply to you. If you coordinate the work, send each page t
 - **GraFx Publisher:** [You can't build download URLs yourself](publisher/index.md#check-how-your-integrations-get-download-urls). Get them from the task response.
 - **GraFx Publisher:** [3D and folding features](publisher/index.md#3d-and-folding-features) are not functioning properly.
 - **GraFx Studio:** [Versions below 1.46 are not supported](studio-integrations/index.md#prepare-your-integration-for-grafx-studio-146-or-later).
-- **Support Portal:** The login is not accessible. Email [support@chili-publish.com](mailto:support@chili-publish.com).
 
 ## Your data
 
@@ -55,7 +54,7 @@ If you use GraFx Publisher documents with JavaScript actions, also [review those
 
 ## Prepare now
 
-You can complete these steps before your environment is available.
+Complete these steps first.
 
 ### Change your credentials and secrets
 
@@ -108,11 +107,11 @@ Pause scheduled jobs, queues, and automatic retries that call GraFx. This preven
 - **Check that you can deploy.** If your organization doesn't allow changes during the holidays, ask for an exception now.
 - **Involve your security and privacy teams** in reviewing these actions.
 - **Decide what comes first.** Put your most important workflows at the top of the list.
-- **Tell your users.** Let them know that some features may be limited at first, and to watch for suspicious login attempts and phishing messages, including messages that claim to come from CHILI publish. GraFx Platform users don't need to reset their password.
+- **Tell your users.** Let them know that some functionality is still limited, and to watch for suspicious login attempts and phishing messages, including messages that claim to come from CHILI publish. GraFx Platform users don't need to reset their password.
 
 ## When your environment is available
 
-Wait until your environment is available.
+Complete the [Prepare now](#prepare-now) steps first. Then work through these steps.
 
 ### Test your single sign-on
 
@@ -133,7 +132,7 @@ If you use single sign-on with OIDC, test that your users can sign in. If they c
 
 ## Need help?
 
-If you have questions, or are not sure whether a step applies to you, email [support@chili-publish.com](mailto:support@chili-publish.com). This creates a support ticket. The login to the [Support Portal](https://mysupport.chili-publish.com/) is not accessible.
+If you have questions, or are not sure whether a step applies to you, contact us through the [Support Portal](https://mysupport.chili-publish.com/). You can also email [support@chili-publish.com](mailto:support@chili-publish.com).
 
 Include your environment name, the step you are on, and any error message. Never send passwords, client secrets, or API keys by email.
 

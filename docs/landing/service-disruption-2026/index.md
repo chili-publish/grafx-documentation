@@ -14,11 +14,11 @@ hide:
 
 # Service disruption: GraFx Platform
 
-!!! warning "Status: Phased restoration in progress"
+!!! success "Status: Services restored, some functionality limited"
 
-    **Last updated: 27 December 2026 at 21:15 CET**
+    **Last updated: 27 December 2026 at 23:30 CET**
 
-**We are progressively bringing customer environments back online.** Not all environments or functionality will be available at the same time, and some features may be limited at first. We will share restoration progress on this page first.
+**All systems have been restored and are back online.** Some functionality is still limited. See the [known limitations](/landing/service-restoration-guide/#known-limitations). Additional security monitoring is in place.
 
 !!! tip "Service restoration guide: steps, known limitations, and FAQ"
 
@@ -31,22 +31,22 @@ hide:
 - **Now:** If you use the same credentials on other systems, change them there.
 - **Now:** Watch for suspicious login attempts and phishing messages, including messages that claim to come from CHILI publish.
 - **Now:** Involve your security and privacy teams in reviewing these actions.
-- **When your environment is available:** Existing API keys and integrations may not work unchanged. Replace API keys, reset credentials, and reconnect integrations. We will provide environment-specific instructions where needed.
+- **Before you resume normal operations:** Existing API keys and integrations may not work unchanged. Replace API keys, reset credentials, and reconnect integrations. We will provide environment-specific instructions where needed.
 
-**Need help?** Email [support@chili-publish.com](mailto:support@chili-publish.com). This creates a support ticket. The login to the [Support Portal](https://mysupport.chili-publish.com/) is not accessible.
+**Need help?** Contact us through the [Support Portal](https://mysupport.chili-publish.com/). You can also email [support@chili-publish.com](mailto:support@chili-publish.com).
 
 ## Recovery plan
 
-We are working with external cybersecurity specialists and coordinating with the relevant authorities. Recovery follows four stages:
+We are working with external cybersecurity specialists and coordinating with the relevant authorities. The recovery plan has four stages:
 
-1. **Initial containment (completed):** Services were taken offline and logs were isolated.
-2. **Remediation and secrets rotation (completed):** We have revoked the unauthorized access we identified, applied security fixes, strengthened access controls, and rotated platform API keys and credentials across our environments.
-3. **Independent security validation (completed):** External experts and our internal teams have completed the security validation required before services are restored.
-4. **Phased restoration (underway):** Services are coming back online in stages. Additional security monitoring is in place and will remain after the restoration period.
+1. ✅ **Initial containment:** Services were taken offline and logs were isolated.
+2. ✅ **Remediation and secrets rotation:** We have revoked the unauthorized access we identified, applied security fixes, strengthened access controls, and rotated platform API keys and credentials across our environments.
+3. ✅ **Independent security validation:** External experts and our internal teams have completed the security validation required before services are restored.
+4. ✅ **Phased restoration:** All systems are back online. Additional security monitoring is in place and will remain after the restoration period.
 
-We will share confirmed limitations as each service becomes available. Work continues to restore full functionality and resolve the remaining limitations.
+Some functionality is still limited. Work continues to restore full functionality and resolve the [known limitations](/landing/service-restoration-guide/#known-limitations).
 
-**What happens next:** More detailed written security information, informed by independent security validation, will be available through our customer teams for customers who need it. We will update this page as restoration progresses. If the investigation identifies new information relevant to your organization, we will contact you directly.
+**What happens next:** More detailed written security information, informed by independent security validation, will be available through our customer teams for customers who need it. We will update this page when limitations are resolved or new information is available. If the investigation identifies new information relevant to your organization, we will contact you directly.
 
 ## What happened
 
@@ -64,6 +64,7 @@ On 22 December 2026, we identified unauthorized access to multiple parts of the 
 
 All times are in CET, latest first. This page refreshes automatically.
 
+- **27 December, 23:30:** Security updates have been applied, and all systems, including the Support Portal, have been restored and are back online. Some functionality is still limited. See the [known limitations](/landing/service-restoration-guide/#known-limitations). Our teams continue to restore full functionality, with additional security monitoring in place. Follow the [service restoration guide](/landing/service-restoration-guide/) before you resume normal operations.
 - **27 December, 21:15:** The independent security validation is complete, and we are progressively bringing customer environments back online. Not all environments or functionality will be available at the same time, and some features may be limited at first. We will share restoration progress on this page first, and provide environment-specific instructions where needed. Follow the [service restoration guide](/landing/service-restoration-guide/) before you resume normal operations. We have added to the recommended actions above.
 - **27 December, 17:30:** We are in the final step of the independent security validation. Once it is successfully completed, we will start bringing customer environments back online in phases. Not all environments or functionality will be available at the same time, and some features may be limited at first. We will keep you informed as services return and provide environment-specific instructions where needed. The recommended actions have not changed.
 - **26 December, 22:30:** Services remain offline, and no environments have been restored so far. Our teams are working hard to complete the remaining security work, and independent security testing continues. We will only bring services back online when it is safe to do so. The recommended actions have not changed.
