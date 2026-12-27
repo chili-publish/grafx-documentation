@@ -32,6 +32,8 @@ More than one row can apply to you. If you coordinate the work, send each page t
 | **You use GraFx Studio**, with or without integrations | Check that your environment uses version 1.46 or later. See [how to update your environment](studio-integrations/index.md#update-your-environment-to-grafx-studio-146-or-later). |
 | **You use GraFx Publisher** | Reset your BackOffice passwords, because the old ones will not work. Then review your external systems, External Assets, and External Snippets. The SOAP API is not available. See [GraFx Publisher](publisher/index.md). |
 | **Your users sign in with single sign-on** through OpenID Connect (OIDC) | [Replace your OIDC client secret](#replace-your-oidc-client-secret) now. Other GraFx Platform users don't need to reset their password. |
+| **Your firewall or allowlist only accepts our IP addresses** | Our IP addresses have changed. Contact [support@chili-publish.com](mailto:support@chili-publish.com) to get the new ones for [GraFx Studio](studio-connectors/index.md#update-your-firewall-or-allowlist) or [GraFx Publisher](publisher/index.md#update-your-firewall-or-allowlist). |
+| **You use our plugins for Adobe® InDesign®, Adobe® Illustrator®, or Adobe® Photoshop®** | You don't need to do anything. The plugins will continue to work. |
 | **You use GraFx Media or GraFx Experience** | You don't need to review anything in these products. |
 | **You use Kadanza DAM** | You don't need to do anything in Kadanza DAM itself. If you use the Kadanza DAM connector in GraFx Studio, [replace its credentials](studio-connectors/index.md#replace-your-connector-credentials). |
 
@@ -125,5 +127,7 @@ If you use single sign-on with OIDC, test that your users can sign in. If they c
 If you have any follow-up questions, need assistance, or are not sure whether a step applies to you, please contact support at [support@chili-publish.com](mailto:support@chili-publish.com).
 
 Include your environment name, the step you are on, and any error message. Never send passwords, client secrets, or API keys by email.
+
+<small>Adobe, InDesign, Illustrator, and Photoshop are either registered trademarks or trademarks of Adobe in the United States and/or other countries.</small>
 
 <script src="filter.js"></script>

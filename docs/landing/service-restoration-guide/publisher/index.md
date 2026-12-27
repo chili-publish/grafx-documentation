@@ -18,12 +18,15 @@ For the current status, see the [service disruption page](/landing/service-disru
 - [Prepare now](#prepare-now)
     - Everyone: [Change the credentials of your external systems](#change-the-credentials-of-your-external-systems)
     - If you use the SOAP API: [Move from SOAP to REST](#move-from-soap-to-rest)
+    - If you use Enfocus Switch: [Check your GraFx Publisher app for Enfocus Switch](#check-your-grafx-publisher-app-for-enfocus-switch)
     - Everyone: [Find the users your integrations use](#find-the-users-your-integrations-use)
     - Everyone: [Find the correct URLs of your external systems](#find-the-correct-urls-of-your-external-systems)
     - If you embed the editor: [Find your embedded editors](#find-your-embedded-editors)
+    - If you use 3D or folding: [3D and folding features](#3d-and-folding-features)
     - If you restrict access by IP address: [Update your firewall or allowlist](#update-your-firewall-or-allowlist)
 - [When your environment is available](#when-your-environment-is-available)
     - Everyone: [Reset or delete BackOffice users](#reset-or-delete-backoffice-users)
+    - Everyone: [Check the rights of your integration users](#check-the-rights-of-your-integration-users)
     - Everyone: [Review your external systems](#review-your-external-systems), including old settings you no longer use
     - If you use External Assets or External Snippets: [Review their URLs](#review-external-assets-and-external-snippets)
     - If your integrations send data in the URL: [Review your query strings](#review-your-query-strings)
@@ -56,6 +59,14 @@ You can only [reset the passwords of your BackOffice users](#reset-or-delete-bac
 
 **If you use SOAP:** see [SOAP to REST](https://chilipublishdocs.atlassian.net/wiki/spaces/CPDOC/pages/1649934354/SOAP+to+REST). Start planning now, because your developers need to rewrite the functions that make the requests.
 
+### Check your GraFx Publisher app for Enfocus Switch
+
+Skip this section if you don't use Enfocus Switch.
+
+Make sure that your Switch flows use the latest version of the [GraFx Publisher app in the Enfocus Appstore](https://www0.enfocus.com/en/appstore/product/grafx-publisher). It uses the REST API, so it still works without SOAP.
+
+When your environment is available, you also need to [update the credentials in the app](#review-the-grafx-publisher-app-in-enfocus-switch).
+
 ### Find the users your integrations use
 
 Ask your integration teams which GraFx Publisher BackOffice users your integrations sign in with. Check your web-to-print or e-commerce systems, and any custom scripts.
@@ -69,6 +80,10 @@ If you use DataSources, Dynamic Assets Providers, Xinet Servers, Switch Servers,
 ### Find your embedded editors
 
 List the portals and applications that embed the GraFx Publisher editor, and who can deploy changes to them.
+
+### 3D and folding features
+
+3D and folding features in GraFx Publisher are not functioning properly at this moment. If you don't use them, this doesn't affect you.
 
 ### Update your firewall or allowlist
 
@@ -127,6 +142,24 @@ The users in the GraFx Publisher BackOffice are typically used for integrations 
 1. Confirm with your integration teams that nothing uses this user.
 2. Select the user in the list.
 3. Click **Delete**.
+
+### Check the rights of your integration users
+
+**Enforce rights on API** is a setting of a BackOffice user. When it was off, the API did not check the rights of that user. An integration could work even if its user never had the correct rights.
+
+**Turning this setting off no longer has any effect.** The API now always checks the rights of the user. If a user doesn't have the correct rights, its integration will not work properly.
+
+To give a user the correct rights, add it to a user group:
+
+1. Go to **Settings**, then select **User Groups** in the **Users** column.
+2. Select a group, or click **Add New** to create one.
+3. Under **Privileges**, select what your integration needs to do. If you are not sure, you can create a group with all privileges selected.
+4. Click **Save Changes**.
+5. Go to **Settings**, then select **Users** in the **Users** column, and select the user of your integration.
+6. Under **Privileges**, select the group in the **Groups** list, then click **Save Changes**.
+7. Test the integration.
+
+Repeat these steps for every user that your integrations use.
 
 ### Review your external systems
 
@@ -301,6 +334,7 @@ Test before you restart automated jobs or invite users back.
 ### Output
 
 - Each integration can connect to the API with its new password.
+- Each integration can do everything it needs to do. If it can connect but some requests fail, [check the rights of its user](#check-the-rights-of-your-integration-users).
 - You can generate output in each format you use.
 
 ### Portals and embedded editors

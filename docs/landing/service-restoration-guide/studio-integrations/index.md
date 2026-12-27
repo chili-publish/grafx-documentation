@@ -89,8 +89,10 @@ Wait until we confirm that your environment is available, then work through thes
     - Templates and projects that you save in a newer version can't be opened in an older one.
     - From version 1.46, superscript and subscript text can look slightly different. See [how to check your templates](/release-notes/2026/07/15/upcoming-change-superscript-and-subscript-rendering-in-grafx-studio/).
 
-1. In your environment settings, find the **GraFx Studio version**. You must be an Environment Admin to change it. See [Manage environment version](/CHILI-GraFx/guides/manage-environment-version/).
-2. If it is below 1.46, change it to 1.46 or later yourself. Don't expect it to be updated automatically. If it is set to **Latest**, you don't need to change it.
+If your environment is set to a specific version, it does not move to a newer version by itself. An Environment Admin must change it.
+
+1. In your environment settings, find **GraFx Studio version**. See [Manage environment version](/CHILI-GraFx/guides/manage-environment-version/).
+2. If it is set to 1.45 or older, choose 1.46 or newer. If it is set to **Latest**, you don't need to change it.
 3. Deploy the [change to your integration](#prepare-your-integration-for-grafx-studio-146-or-later), so that both use the same major and minor version.
 4. Clear any cached copies of your pages.
 
@@ -129,8 +131,8 @@ For screenshots, see [Managing integrations](/GraFx-Developers/environment-api/0
 
 ### Update your embedded editors
 
-1. Update the client secret in the back-end service that requests access tokens for the editor.
-2. Check that the client secret isn't in any front-end code. If it is, move it to your back end, then create another new client secret.
+1. Check that the client secret isn't in any front-end code. If it is, move it to your back end, then create another new client secret.
+2. Enter the newest client secret in the back-end service that requests access tokens for the editor.
 3. Check that the token you pass to the editor only has the permissions the editor needs.
 4. Deploy your changes, then open, edit, and save a test project.
 

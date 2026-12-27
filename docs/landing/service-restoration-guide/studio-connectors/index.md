@@ -101,7 +101,7 @@ If your environment uses a GraFx Studio version below 1.46, [update it](../studi
 
     Each environment has its own connector settings. When you change credentials in an external system, **go through each of your environments, including sandbox environments, and update the credentials of every connector that uses them**. Until you do, those connectors won't work.
 
-To find your connectors, open the settings of your environment and select the **Connectors** tab. See [Connector Hub](/GraFx-Studio/guides/connector-hub/). For each connector:
+To find your connectors, open the settings of your environment and select the **Connectors** tab. See [Connector Hub](/GraFx-Studio/guides/connector-hub/). For each connector, follow these steps. If a connector has no credentials, such as a CSV connector that uses a public URL, you only need to do steps 1 and 6.
 
 1. On the **Configuration** tab, compare the runtime options, such as the base URL, and the allowed domains with the correct values from the owner of the external system. We scanned the connector settings, but we strongly recommend that you review them yourself.
 2. If you haven't done so yet, create new credentials in the external system. In some systems, the old credentials stop working immediately.
