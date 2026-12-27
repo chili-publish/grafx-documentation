@@ -19,6 +19,7 @@ For the current status, see the [service disruption page](/landing/service-disru
     - Everyone: [Change the credentials of your external systems](#change-the-credentials-of-your-external-systems)
     - If you use the SOAP API: [Move from SOAP to REST](#move-from-soap-to-rest)
     - If you use Enfocus Switch: [Check your GraFx Publisher app for Enfocus Switch](#check-your-grafx-publisher-app-for-enfocus-switch)
+    - If your integrations download output: [Check how your integrations get download URLs](#check-how-your-integrations-get-download-urls)
     - Everyone: [Find the users your integrations use](#find-the-users-your-integrations-use)
     - Everyone: [Find the correct URLs of your external systems](#find-the-correct-urls-of-your-external-systems)
     - If you embed the editor: [Find your embedded editors](#find-your-embedded-editors)
@@ -67,6 +68,42 @@ Make sure that your Switch flows use the latest version of the [GraFx Publisher 
 
 When your environment is available, you also need to [update the credentials in the app](#review-the-grafx-publisher-app-in-enfocus-switch).
 
+### Check how your integrations get download URLs
+
+Skip this section if your integrations don't download output, such as PDFs, from GraFx Publisher.
+
+!!! warning "You can no longer build the download URL yourself"
+
+    Always get the download URL from the response of the completed task. Integrations that build a `download_tempFile.aspx` URL themselves will not work when services return.
+
+**What changed:** the `relativeURL` in the task response now contains an expiry time (`expires`) and a signature (`signature`). GraFx Publisher creates these values for each file, so your integration can't create them.
+
+The task response contains a `result` attribute, which is XML inside XML. These shortened examples show that XML after you parse it. All values are examples.
+
+=== "New response"
+
+    ```xml
+    <result openInBrowser="true"
+      url="https://example.blob.core.windows.net/cpo-downloads/EXAMPLE-FILE-ID?sv=2025-11-05&amp;se=2027-01-15T12%3A00%3A00Z&amp;sr=b&amp;sp=r&amp;sig=EXAMPLE-SIGNATURE"
+      relativeURL="your-environment/download_tempFile.aspx?path=%5cEXAMPLE_pdfgen%5cMyDocument.pdf&amp;expires=1800014400&amp;signature=EXAMPLE-SIGNATURE" />
+    ```
+
+=== "Old response"
+
+    ```xml
+    <result openInBrowser="true"
+      url="https://example.blob.core.windows.net/cpo-downloads/EXAMPLE-FILE-ID?sv=2024-05-04&amp;se=2024-10-29T12%3A00%3A00Z&amp;sr=b&amp;sp=r&amp;sig=EXAMPLE-SIGNATURE"
+      relativeURL="Admin/download_tempFile.aspx?path=%5cEXAMPLE_pdfgen%5cMyDocument.pdf" />
+    ```
+
+Ask your integration teams to do the following:
+
+1. Search your code for `download_tempFile.aspx`. If your code builds this URL, for example from a file path, you must change it.
+2. Wait until the task is finished, and check that `succeeded` is `True`.
+3. Parse the `result` attribute as XML, then read the `url` attribute. This is the complete download URL.
+4. Use the URL exactly as you receive it. Don't change or remove any part of it. If you read the value without an XML parser, replace each `&amp;` with `&`.
+5. Download the file before the URL expires. Don't store the URL to use it later.
+
 ### Find the users your integrations use
 
 Ask your integration teams which GraFx Publisher BackOffice users your integrations sign in with. Check your web-to-print or e-commerce systems, and any custom scripts.
@@ -104,7 +141,7 @@ Wait until your environment is available, then work through these steps in order
 
 ### Reset or delete BackOffice users
 
-The users in the GraFx Publisher BackOffice are typically used for integrations or testing. You may have created several over the years. **The old passwords will not work, so you must reset the password of each user that your integrations use.** We suggest that you delete the others.
+The users in the GraFx Publisher BackOffice are typically used for integrations or testing. You may have created several over the years. **The old passwords will not work, so you must reset the password of each user that your integrations use.** Deleting the users you don't need is optional.
 
 **Before you start:** check with your integration teams which users they need. An integration stops working if you delete its user.
 
@@ -137,7 +174,9 @@ The users in the GraFx Publisher BackOffice are typically used for integrations 
 
 ![The Users page with a user selected, showing the password fields on the right and the Save Changes and Delete buttons below the list](backoffice-users.png){.screenshot-full}
 
-#### Delete a user you don't need
+#### Optional: delete users you don't need
+
+You don't have to do this to get your integrations working again. It is good to clean up unused users, either now or at a later date.
 
 1. Confirm with your integration teams that nothing uses this user.
 2. Select the user in the list.
@@ -336,6 +375,7 @@ Test before you restart automated jobs or invite users back.
 - Each integration can connect to the API with its new password.
 - Each integration can do everything it needs to do. If it can connect but some requests fail, [check the rights of its user](#check-the-rights-of-your-integration-users).
 - You can generate output in each format you use.
+- Your integrations can download the output. If they can't, [check how they get the download URL](#check-how-your-integrations-get-download-urls).
 
 ### Portals and embedded editors
 
