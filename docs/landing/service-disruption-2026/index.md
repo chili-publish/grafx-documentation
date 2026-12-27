@@ -47,10 +47,16 @@ Some capabilities may be unavailable or limited during the initial restoration. 
 
 ## Recommended actions
 
+!!! tip "Prepare now: service restoration guide"
+
+    See what you can do now, and what to do when your environment is available.
+
+    **[Open the service restoration guide](/landing/service-restoration-guide/)**
+
 ### Action recommended now 
 If you use the same credentials on other systems, change them there now.  
 ### Action recommended once services are restored 
-Do not assume that existing API keys or integrations will continue to work unchanged. You will need to replace API keys, reset credentials and reconnect integrations. We will provide environment-specific instructions where needed. To prepare, see the [service restoration guide](/landing/service-restoration-guide/).  
+Do not assume that existing API keys or integrations will continue to work unchanged. You will need to replace API keys, reset credentials and reconnect integrations. We will provide environment-specific instructions where needed.  
 
 **What happens next:** More detailed written security information, informed by independent security validation, will be available through our customer teams for customers who need it. We will update this page as restoration progresses. If the investigation identifies new information relevant to your organization, we will contact you directly.
 
