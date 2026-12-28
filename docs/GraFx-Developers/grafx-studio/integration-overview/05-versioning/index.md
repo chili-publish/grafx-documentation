@@ -274,6 +274,7 @@ Important notes about this response:
 - The `latest` entry always exists and contains the most recent `major.minor.patch` version.
 - Each entry includes both the full SDK version (with patch number) and the corresponding engine version.
 - The engine version can be useful for advanced output workflows that need to target specific rendering behavior.
+- The lowest supported engine version for output requests is `2.29.6`. Some newer engine versions are refused too, so use an engine version from this response that belongs to GraFx Studio 1.46 or newer.
 
 ### Updating the Environment Version
 
@@ -463,6 +464,12 @@ If you delay updating to the latest minor version too long, you may end up in a 
 We support each minor version for up to **one year** after its release. This provides a reasonable window to plan and execute upgrades while ensuring you don't fall too far behind.
 
 After one year, older versions may be removed and unsupported, and we cannot guarantee continued functionality or support.
+
+!!! warning "Exception: versions below 1.46"
+
+    GraFx Studio versions below 1.46 are no longer supported, even if they were released less than a year ago. In an environment that is pinned to such a version, new previews, imports, and outputs that don't name an engine version get the error 400. An Environment Admin must select 1.46 or newer.
+
+    Requests to the [project modification endpoints](/GraFx-Developers/grafx-studio/supplementary-materials/modify-projects-with-api/) also get the error 400. They need an environment on GraFx Studio 1.49 or newer.
 
 ### Template and Document Compatibility
 

@@ -60,6 +60,10 @@ For example
 *.bynder.com
 ```
 
+!!! note "Does your system redirect to another address?"
+
+    If images don't load, ask your system administrator whether the system redirects to a storage or CDN address. Add that address to the allowed domains too. See [Allowed domains](/GraFx-Studio/guides/connector-hub/#allowed-domains).
+
 ### Authentication
 
 ![Bynder Authentication tab set to OAuth 2.0 Client Credentials, with Client ID, secret and token endpoint filled in](sc04.png){.screenshot-full}

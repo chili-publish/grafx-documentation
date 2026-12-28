@@ -29,6 +29,9 @@ To set or change the GraFx Studio version of an environment:
 
     ![GraFx Studio version dialog with a Version dropdown set to Latest (1.42.x) and Cancel and Update buttons](env-version-edit.png){.screenshot-full}
 
+!!! note "Choose 1.46 or newer"
+    Versions below 1.46 are no longer supported. While one is selected, you can't save other environment settings either. Select a newer version first.
+
 After you change the version, the environment settings reflect your choice.
 
 !!! note "Existing templates and projects don't auto-upgrade"

@@ -20,7 +20,7 @@ When a user first accesses a connector and the code makes a `runtime.fetch` call
 
 While the Connector Framework supports the most common authorization schemes, it's important to note that completely customizable authorization is not possible. If your specific authorization requirements don't align with the five provided types, you may need to develop a workaround solution.
 
-For example, services like GraFx Media and CHILI GraFx do not meet the requirements of any of the supported authorization types. In such cases, you would need to implement an intermediary service that adapts the authorization workflow to work within the Connector Framework.
+For example, GraFx Media and CHILI GraFx do not meet the requirements of any of the five provided types. To call the Environment API of the connector's own environment, you can use the [authentication type Chili](#authentication-type-chili). In other cases, you would need to implement an intermediary service that adapts the authorization workflow to work within the Connector Framework.
 
 ## Define Supported Authorization Types
 
@@ -239,6 +239,26 @@ Each authorization type requires a specific JSON schema. The `grant_type` for OA
 #### OAuth 2.0 JWT Bearer Token
 
 Depends on the connector definition
+
+## Authentication Type Chili
+
+The authentication type **Chili** lets a custom connector call the Environment API of its own environment. It isn't one of the five types of the Connector CLI, and you can't select it in the connector settings. You can only set it through the Environment API:
+
+```http
+PUT /api/experimental/environment/{environment}/connectors/{connectorId}/auth/chili
+```
+
+**What the connector can call**
+
+- Only the Environment API of its own environment, at the platform address: `https://{environment}.chili-publish.online/grafx/api/...`, or `https://{environment}.chili-publish-sandbox.online/grafx/api/...` for a sandbox environment.
+- Not another environment, another GraFx product, an external system, or your own domain name for the environment.
+- The path can't contain an encoded slash, backslash, or percent sign. Send such values in the query.
+
+Other calls get the error 400 "The requested domain is not allowed for this connector." For an external system, use one of the five types above.
+
+**Set the allowed domains first**
+
+Every allowed domain of the connector must be the platform address of its environment, such as `{environment}.chili-publish.online`, or the wildcard `*.chili-publish.online`. For a sandbox environment, use `{environment}.chili-publish-sandbox.online` or `*.chili-publish-sandbox.online`. Otherwise, the settings aren't saved, and you get the error 400 "A connector with the authentication type 'Chili' can only have the domain of its own environment as allowed domain."
 
 ## Example: Setting Multiple Authorization Types
 

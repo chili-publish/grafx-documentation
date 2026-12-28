@@ -13,6 +13,16 @@
 
     ---
 
+    **Dec 28, 2026**: CHILI GraFx Environment API: Connector domains, redirects, and engine versions
+
+    ![CHILI GraFx icon for the Environment API connector domains, redirects and engine versions release note](/assets/icon-CHILI-GraFx.svg){.rn_icon}
+
+    Connectors use clear rules for allowed domains and redirects, and output requests need a supported engine version. Check your connectors and integrations.
+
+    [:octicons-arrow-right-24: Full Release Note](/release-notes/2026/12/28/chili-grafx-environment-api-connector-domains-redirects-and-engine-versions/)
+
+    ---
+
     **Dec 22, 2026**: GraFx Studio 1.50: Layers
 
     ![GraFx Studio icon for the GraFx Studio 1.50 Layers release note](/assets/icon-GraFx-Studio.svg){.rn_icon}
@@ -60,16 +70,6 @@
     New templates and saves in GraFx Studio reach GraFx Experience on their own, admins can store information about users with fields, and My account opens in a dialog.
 
     [:octicons-arrow-right-24: Full Release Note](/release-notes/2026/12/18/grafx-experience-126-templates-that-follow-grafx-studio-fields-on-users-and-my-account-in-a-dialog/)
-
-    ---
-
-    **Dec 18, 2026**: GraFx Experience 1.25: download from the editor, required fields and templates ready to configure
-
-    ![GraFx Experience icon for the GraFx Experience 1.25 release note](/assets/icon-GraFx-Experience.svg){.rn_icon}
-
-    Users download a project or a single layout straight from the editor, admins can make fields required on templates, and every template of the CHILI GraFx environment is listed, ready to configure.
-
-    [:octicons-arrow-right-24: Full Release Note](/release-notes/2026/12/18/grafx-experience-125-download-from-the-editor-required-fields-and-templates-ready-to-configure/)
 
     ---
 

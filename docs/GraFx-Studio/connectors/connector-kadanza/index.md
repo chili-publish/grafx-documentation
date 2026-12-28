@@ -58,6 +58,10 @@ For example:
 *.kadanza.io
 ```
 
+!!! note "Does your system redirect to another address?"
+
+    If images don't load, ask your system administrator whether the system redirects to a storage or CDN address. Add that address to the allowed domains too. See [Allowed domains](/GraFx-Studio/guides/connector-hub/#allowed-domains).
+
 ### Authentication
 
 Select your type of authentication. The Kadanza connector supports:
