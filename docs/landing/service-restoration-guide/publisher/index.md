@@ -27,9 +27,12 @@ For the current status, see the [service disruption page](/landing/service-disru
     - If you restrict access by IP address: [Update your firewall or allowlist](#update-your-firewall-or-allowlist)
 - [When your environment is available](#when-your-environment-is-available)
     - Everyone: [Reset or delete BackOffice users](#reset-or-delete-backoffice-users)
+    - If your integrations use API keys for the Anonymous user: [Create an API key with a BackOffice user](#create-an-api-key-with-a-backoffice-user)
     - Everyone: [Check the rights of your integration users](#check-the-rights-of-your-integration-users)
     - Everyone: [Review your external systems](#review-your-external-systems), including old settings you no longer use
     - If you use External Assets or External Snippets: [Review their URLs](#review-external-assets-and-external-snippets)
+    - If you use Image Conversion Profiles: [Review their URLs](#review-your-image-conversion-profiles)
+    - If you use Image Transformations: [Check for custom commands](#check-your-image-transformations-for-custom-commands)
     - If your integrations send data in the URL: [Review your query strings](#review-your-query-strings)
     - If your documents use JavaScript actions: [Review those actions](#review-javascript-actions-in-your-documents)
 - [Check that everything works](#check-that-everything-works)
@@ -42,7 +45,7 @@ For the current status, see the [service disruption page](/landing/service-disru
 
 **Do this first.** You don't need to wait for your environment.
 
-This applies to any system that GraFx Publisher connects to with a password, key, code, or token, including one that is **part of a URL**. Think of your DataSources, Dynamic Assets Providers, Xinet, Switch, External Assets, and External Snippets.
+This applies to any system that GraFx Publisher connects to with a password, key, code, or token, including one that is **part of a URL**. Think of your DataSources, Dynamic Assets Providers, Xinet, Switch, External Assets, External Snippets, and the URLs in your Image Conversion Profiles.
 
 1. Ask the owner of each external system to create new credentials.
 2. Store them securely. You will [enter them in GraFx Publisher](#review-your-external-systems) when your environment is available.
@@ -112,7 +115,7 @@ For each user, write down the user name, the systems that use it, and who can up
 
 ### Find the correct URLs of your external systems
 
-If you use DataSources, Dynamic Assets Providers, Xinet Servers, Switch Servers, External Assets, or External Snippets in GraFx Publisher, ask the owners of those external systems for the correct URLs. You need them to check your settings later. Also find out who can create new credentials in each system.
+If you use DataSources, Dynamic Assets Providers, Xinet Servers, Switch Servers, External Assets, External Snippets, or Image Conversion Profiles with a **Processing URL** or **Error URL** in GraFx Publisher, ask the owners of those external systems for the correct URLs. You need them to check your settings later. Also find out who can create new credentials in each system.
 
 ### Find your embedded editors
 
@@ -154,7 +157,7 @@ The users in the GraFx Publisher BackOffice are typically used for integrations 
 
 !!! note "The Anonymous user"
 
-    Leave the **Anonymous** user in place. It has no password to reset. We have removed all API keys for this user, so any integration that used one of those keys will no longer work.
+    Leave the **Anonymous** user in place. It has no password to reset. We have removed all API keys for this user, so any integration that used one of those keys will no longer work. API keys for this user do not work at this time. [Create an API key with a BackOffice user](#create-an-api-key-with-a-backoffice-user) instead.
 
 #### Reset the password of a user you need
 
@@ -181,6 +184,54 @@ You don't have to do this to get your integrations working again. It is good to 
 1. Confirm with your integration teams that nothing uses this user.
 2. Select the user in the list.
 3. Click **Delete**.
+
+### Create an API key with a BackOffice user
+
+Skip this section if your integrations don't use API keys for the **Anonymous** user.
+
+!!! warning "Anonymous API keys do not work at this time"
+
+    If an integration uses an API key for the **Anonymous** user, change it to use an API key that you create with a BackOffice user.
+
+1. Choose a BackOffice user for the integration, and [reset its password](#reset-the-password-of-a-user-you-need) if you haven't done so yet.
+2. Request an API key with the user name and password of that user. Replace the values between `<` and `>` with your own:
+
+    ```http
+    POST https://<your-publisher-host>/rest-api/v1.2/system/apikey?environmentNameOrURL=<your-environment>
+    Content-Type: application/json
+    Accept: application/json
+
+    {
+      "userName": "<user-name>",
+      "password": "<password>"
+    }
+    ```
+
+3. Read two values from the response: `key` is the API key, and `validTill` is the time when it expires, for example `2027-01-15T03:20:45`.
+4. Send the `key` value in the `API-KEY` header of your other REST API requests.
+5. [Check the rights of the user](#check-the-rights-of-your-integration-users), then test the integration.
+
+**If your integration requests the editor URL with this key,** set `forAnonymousUser` to `false`. The key belongs to a BackOffice user, not to the **Anonymous** user.
+
+```http
+GET https://<your-publisher-host>/rest-api/v1.2/resources/documents/<document-id>/urls/editor?forAnonymousUser=false
+API-KEY: <key>
+```
+
+**API keys expire, typically after 10 hours.** After that, the key no longer works and you need to request a new one.
+
+- **Check how long the key is still valid.** `validTill` is based on the time of the server, not your local time. Compare it with the current server time, which you can get with this request:
+
+    ```http
+    GET https://<your-publisher-host>/rest-api/v1.2/system/server/date
+    ```
+
+- **Reuse the key.** Store it securely on your server and use it until it is about to expire. We don't recommend that you request a new key for every API request, or each time a user opens the editor.
+- **Replace it in time.** Make sure that your integration requests a new key automatically before the old one expires.
+
+Request the key from your server. Never put the user name or password in code that runs in the browser.
+
+**Questions?** Create a support ticket in the [Support Portal](https://mysupport.chili-publish.com/). Don't include your password or API key.
 
 ### Check the rights of your integration users
 
@@ -332,6 +383,42 @@ An image variable can have its own External Assets URLs. Check every document th
 
 ![An image variable with External Assets as its source, and the Popup Properties window showing its URL fields](external-assets-variable.png){.screenshot-full}
 
+### Review your Image Conversion Profiles
+
+Skip this section if your Image Conversion Profiles don't use a **Processing URL** or an **Error URL**.
+
+An Image Conversion Profile can contain two URLs of your own: a **Processing URL** and an **Error URL**. Check both in **every profile**.
+
+1. In the BackOffice, go to **Settings**, then select **Image Conversion Profiles** in the **Export Settings** column.
+2. Select a profile in the list and find **Processing URL** and **Error URL**. If both are empty, go to the next profile.
+3. Compare each URL with the correct URL from the owner of the external system, and correct it if it is wrong.
+4. If a URL contains a key, code, token, or password, update the URL with the new one. If you haven't created it yet, **do that in the external system first**.
+5. Click **Save Changes**, then test the profile.
+6. When it works, revoke the old key, code, token, or password in the external system, if you haven't done so yet.
+7. Repeat these steps for every profile in the list.
+
+**If you find a URL you don't recognize,** take a screenshot, then contact [support@chili-publish.com](mailto:support@chili-publish.com). We will help you check it. Do this before you correct it.
+
+![The Processing URL and Error URL fields of an Image Conversion Profile](image-conversion-profile-urls.png){.screenshot-full}
+
+### Check your Image Transformations for custom commands
+
+Skip this section if you don't use Image Transformations.
+
+!!! warning "Custom commands are no longer available"
+
+    You can no longer use the `custom_command` effect in Image Transformations. GraFx Publisher ignores any custom commands that you already have, so your images can look different. There is no replacement for this effect.
+
+1. In the BackOffice, go to **Settings**, then select **Image Transformations** in the **Document Settings** column.
+2. Select each transformation in the list and look for `custom_command` under **Effects**. Existing custom commands may no longer be shown there, so also ask the people who set up your transformations whether they used any.
+3. Check the images and documents that use these transformations. If you are not sure which transformations used a custom command, check the images and documents for all of them.
+
+If you have questions, contact [support@chili-publish.com](mailto:support@chili-publish.com).
+
+This is what a custom command looked like before the change:
+
+![An Image Transformation with the custom_command effect selected, showing the commandText field that is no longer available](image-transformations-custom-command.png){.screenshot-full}
+
 ### Review your query strings
 
 Skip this section if your integrations don't send data to GraFx Publisher in the URL.
@@ -368,11 +455,12 @@ Test before you restart automated jobs or invite users back.
 - Documents open with the correct fonts and images.
 - Documents that use a DataSource or Dynamic Assets Provider show the correct data and images.
 - External Assets and External Snippets load in the editor, in each workspace you use. If they don't, check that your [firewall or allowlist](#update-your-firewall-or-allowlist) accepts our new IP addresses.
+- Images that use an Image Conversion Profile or an Image Transformation look correct. If they don't, check the [URLs in the profile](#review-your-image-conversion-profiles) and whether the transformation used a [custom command](#check-your-image-transformations-for-custom-commands).
 - Workflows that use a Switch Server or the GraFx Publisher app in Enfocus Switch run correctly.
 
 ### Output
 
-- Each integration can connect to the API with its new password.
+- Each integration can connect to the API with its new password. If it uses an API key for the **Anonymous** user, [create one with a BackOffice user](#create-an-api-key-with-a-backoffice-user) instead.
 - Each integration can do everything it needs to do. If it can connect but some requests fail, [check the rights of its user](#check-the-rights-of-your-integration-users).
 - You can generate output in each format you use.
 - Your integrations can download the output. If they can't, [check how they get the download URL](#check-how-your-integrations-get-download-urls).

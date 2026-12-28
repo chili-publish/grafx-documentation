@@ -30,7 +30,7 @@ More than one row can apply to you. If you coordinate the work, send each page t
 | **Your own portal, website, or system connects to GraFx Studio** | Create new client secrets. The old ones will not work. See [GraFx Studio integrations](studio-integrations/index.md). |
 | **GraFx Studio gets images or data from another system**, such as a DAM (digital asset management) or PIM (product information management) system | Create new credentials in that system now, then enter them in GraFx when your environment is available. The old credentials still give access to your system until you revoke them there. See [GraFx Studio connectors](studio-connectors/index.md). |
 | **You use GraFx Studio**, with or without integrations | Check that your environment uses version 1.46 or later. See [how to update your environment](studio-integrations/index.md#update-your-environment-to-grafx-studio-146-or-later). |
-| **You use GraFx Publisher** | Reset your BackOffice passwords, because the old ones will not work. Then review your external systems, External Assets, and External Snippets. The SOAP API is not available. See [GraFx Publisher](publisher/index.md). |
+| **You use GraFx Publisher** | Reset your BackOffice passwords, because the old ones will not work. Then review your external systems, External Assets, External Snippets, and the URLs in your Image Conversion Profiles. The SOAP API is not available. See [GraFx Publisher](publisher/index.md). |
 | **Your users sign in with single sign-on** through OpenID Connect (OIDC) | [Replace your OIDC client secret](#replace-your-oidc-client-secret) now. Other GraFx Platform users don't need to reset their password. |
 | **Your firewall or allowlist only accepts our IP addresses** | Our IP addresses have changed. Contact [support@chili-publish.com](mailto:support@chili-publish.com) to get the new ones for [GraFx Studio](studio-connectors/index.md#update-your-firewall-or-allowlist) or [GraFx Publisher](publisher/index.md#update-your-firewall-or-allowlist). |
 | **You use our plugins for Adobe® InDesign®, Adobe® Illustrator®, or Adobe® Photoshop®** | You don't need to do anything. The plugins will continue to work. |
@@ -40,8 +40,10 @@ More than one row can apply to you. If you coordinate the work, send each page t
 ## Known limitations
 
 - **GraFx Publisher:** [The SOAP API is not available](publisher/index.md#move-from-soap-to-rest). Use the REST API.
+- **GraFx Publisher:** [API keys for the Anonymous user](publisher/index.md#create-an-api-key-with-a-backoffice-user) do not work at this time. Create an API key with a BackOffice user instead.
 - **GraFx Publisher:** [You can't build download URLs yourself](publisher/index.md#check-how-your-integrations-get-download-urls). Get them from the task response.
 - **GraFx Publisher:** [3D and folding features](publisher/index.md#3d-and-folding-features) are not functioning properly.
+- **GraFx Publisher:** [Custom commands in Image Transformations](publisher/index.md#check-your-image-transformations-for-custom-commands) are no longer available, and there is no replacement. Existing ones are ignored.
 - **GraFx Studio:** [Versions below 1.46 are not supported](studio-integrations/index.md#prepare-your-integration-for-grafx-studio-146-or-later).
 
 ## Your data
