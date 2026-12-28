@@ -258,7 +258,7 @@ Other calls get the error 400 "The requested domain is not allowed for this conn
 
 **Set the allowed domains first**
 
-Every allowed domain of the connector must be the platform address of its environment, such as `{environment}.chili-publish.online`, or the wildcard `*.chili-publish.online`. For a sandbox environment, use `chili-publish-sandbox.online`. Otherwise, the settings aren't saved, and you get the error 400 "A connector with the authentication type 'Chili' can only have the domain of its own environment as allowed domain."
+Every allowed domain of the connector must be the platform address of its environment, such as `{environment}.chili-publish.online`, or the wildcard `*.chili-publish.online`. For a sandbox environment, use `{environment}.chili-publish-sandbox.online` or `*.chili-publish-sandbox.online`. Otherwise, the settings aren't saved, and you get the error 400 "A connector with the authentication type 'Chili' can only have the domain of its own environment as allowed domain."
 
 ## Example: Setting Multiple Authorization Types
 

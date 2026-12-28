@@ -13,13 +13,13 @@
 
     ---
 
-    **Dec 27, 2026**: CHILI GraFx Environment API: Connector domains, redirects, and engine versions
+    **Dec 28, 2026**: CHILI GraFx Environment API: Connector domains, redirects, and engine versions
 
     ![CHILI GraFx icon for the Environment API connector domains, redirects and engine versions release note](/assets/icon-CHILI-GraFx.svg){.rn_icon}
 
     Connectors use clear rules for allowed domains and redirects, and output requests need a supported engine version. Check your connectors and integrations.
 
-    [:octicons-arrow-right-24: Full Release Note](/release-notes/2026/12/27/chili-grafx-environment-api-connector-domains-redirects-and-engine-versions/)
+    [:octicons-arrow-right-24: Full Release Note](/release-notes/2026/12/28/chili-grafx-environment-api-connector-domains-redirects-and-engine-versions/)
 
     ---
 
