@@ -468,6 +468,8 @@ After one year, older versions may be removed and unsupported, and we cannot gua
 
     GraFx Studio versions below 1.46 are no longer supported, even if they were released less than a year ago. In an environment on such a version, new previews, imports, and outputs that don't name an engine version get the error 400. An Environment Admin must select 1.46 or newer.
 
+    Requests to the [project modification endpoints](/GraFx-Developers/grafx-studio/supplementary-materials/modify-projects-with-api/) also get the error 400. They need an environment on GraFx Studio 1.49 or newer.
+
 ### Template and Document Compatibility
 
 Templates and Projects created in a newer version cannot be opened in older versions. This is a fundamental architectural constraint, not a policy choice. Plan your version strategy with this limitation in mind.

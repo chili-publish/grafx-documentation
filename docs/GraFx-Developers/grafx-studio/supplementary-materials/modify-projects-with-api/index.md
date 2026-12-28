@@ -17,7 +17,7 @@ Before proceeding, make sure you are familiar with:
 - Polling a task until it finishes, as you do for previews and output
 - Reading a document's variables and layouts with the [Template Information Service](/GraFx-Developers/grafx-studio/template-information-service/)
 
-The endpoints work with documents from GraFx Studio **1.49** and later. A document made with an older version is upgraded to the GraFx Studio version of your environment during the task.
+Your environment must use GraFx Studio **1.49** or newer. Otherwise, the request gets the error 400. See [Manage environment version](/CHILI-GraFx/guides/manage-environment-version/). A document made with an older version is upgraded to the GraFx Studio version of your environment during the task.
 
 ## Stored project or supplied document
 
