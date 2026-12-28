@@ -85,9 +85,9 @@ When your application is ready to produce final output:
 
 !!! note "Engine version"
 
-    We recommend that you leave out `engineVersion`. GraFx then uses the engine version that belongs to your environment. Your environment must use GraFx Studio 1.46 or newer, otherwise the request gets the error 400. See [Manage environment version](/CHILI-GraFx/guides/manage-environment-version/).
+    We recommend that you leave out `engineVersion`. GraFx then uses the engine version that belongs to your environment. If your environment is pinned to a specific GraFx Studio version, that version must be 1.46 or newer. Otherwise, the request gets the error 400. See [Manage environment version](/CHILI-GraFx/guides/manage-environment-version/).
 
-    If you need a fixed version, use the engine version that matches your SDK version (1.46 or newer). See [Reading Available Versions](/GraFx-Developers/grafx-studio/integration-overview/05-versioning/#reading-available-versions). Send only the number. Text such as `latest` is refused. An unsupported version gets the error 400 "Engine version '...' is not supported".
+    If you need a fixed version, use the engine version that matches your SDK version (1.46 or newer). See [Reading Available Versions](/GraFx-Developers/grafx-studio/integration-overview/05-versioning/#reading-available-versions) for how to look it up, and for the lowest supported engine version. Send only the number. Text such as `latest` is refused. An unsupported version gets the error 400 "Engine version '...' is not supported".
 
 ---
 
@@ -155,6 +155,6 @@ When your application is ready to produce final output:
 
 !!! note "Engine version"
 
-    We recommend that you leave out `engineVersion`. GraFx then uses the engine version that belongs to your environment. Your environment must use GraFx Studio 1.46 or newer, otherwise the request gets the error 400. See [Manage environment version](/CHILI-GraFx/guides/manage-environment-version/).
+    We recommend that you leave out `engineVersion`. GraFx then uses the engine version that belongs to your environment. If your environment is pinned to a specific GraFx Studio version, that version must be 1.46 or newer. Otherwise, the request gets the error 400. See [Manage environment version](/CHILI-GraFx/guides/manage-environment-version/).
 
-    If you need a fixed version, use the engine version that matches your SDK version (1.46 or newer). See [Reading Available Versions](/GraFx-Developers/grafx-studio/integration-overview/05-versioning/#reading-available-versions). Send only the number. Text such as `latest` is refused. An unsupported version gets the error 400 "Engine version '...' is not supported".
+    If you need a fixed version, use the engine version that matches your SDK version (1.46 or newer). See [Reading Available Versions](/GraFx-Developers/grafx-studio/integration-overview/05-versioning/#reading-available-versions) for how to look it up, and for the lowest supported engine version. Send only the number. Text such as `latest` is refused. An unsupported version gets the error 400 "Engine version '...' is not supported".
