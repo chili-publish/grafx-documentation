@@ -74,7 +74,12 @@ This works for every media connector, including the built-in GraFx Media connect
 
 ## Allowed Domains
 
-The allowed domains of a connector are the addresses that it can use. They apply to connectors with a login, to uploads, and to every data connector that supplies the data of an output. You find them on the **Configuration** tab of the connector, under **Proxy settings**. Add one entry for each address, without `https://`.
+The allowed domains of a connector are the addresses that it can use. They apply to connectors with a login, to uploads, and to every data connector that supplies the data of an output. Add one entry for each address, without `https://`.
+
+How you change them depends on the connector:
+
+- **For a connector that you can edit in the environment settings:** open the connector, go to the **Configuration** tab, and update **Allowed domain** under **Proxy settings**. Then click **Save**.
+- **For a custom connector that you published with the Connector CLI:** you can't edit it there. [Publish it again](/GraFx-Developers/connectors/media-connector/build-a-simple-media-connector/) with the same `--connectorId` and the complete list in `--proxyOption.allowedDomains`.
 
 | Entry | What it allows |
 |---|---|

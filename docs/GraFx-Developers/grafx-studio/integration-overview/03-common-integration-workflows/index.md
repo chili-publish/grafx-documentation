@@ -85,7 +85,9 @@ When your application is ready to produce final output:
 
 !!! note "Engine version"
 
-    We recommend that you leave out `engineVersion`. GraFx then uses the engine version that belongs to your environment. If you name a version, send only the number, and use `2.29.6`, `2.30.2`, `2.31.2`, `2.32.1`, `2.33.1`, or a newer one. Other values get the error 400 "Engine version '...' is not supported".
+    We recommend that you leave out `engineVersion`. GraFx then uses the engine version that belongs to your environment. Your environment must use GraFx Studio 1.46 or newer, otherwise the request gets the error 400. See [Manage environment version](/CHILI-GraFx/guides/manage-environment-version/).
+
+    If you need a fixed version, use the engine version that matches your SDK version (1.46 or newer). See [Reading Available Versions](/GraFx-Developers/grafx-studio/integration-overview/05-versioning/#reading-available-versions). Send only the number. Text such as `latest` is refused. An unsupported version gets the error 400 "Engine version '...' is not supported".
 
 ---
 
@@ -153,4 +155,6 @@ When your application is ready to produce final output:
 
 !!! note "Engine version"
 
-    We recommend that you leave out `engineVersion`. GraFx then uses the engine version that belongs to your environment. If you name a version, send only the number, and use `2.29.6`, `2.30.2`, `2.31.2`, `2.32.1`, `2.33.1`, or a newer one. Other values get the error 400 "Engine version '...' is not supported".
+    We recommend that you leave out `engineVersion`. GraFx then uses the engine version that belongs to your environment. Your environment must use GraFx Studio 1.46 or newer, otherwise the request gets the error 400. See [Manage environment version](/CHILI-GraFx/guides/manage-environment-version/).
+
+    If you need a fixed version, use the engine version that matches your SDK version (1.46 or newer). See [Reading Available Versions](/GraFx-Developers/grafx-studio/integration-overview/05-versioning/#reading-available-versions). Send only the number. Text such as `latest` is refused. An unsupported version gets the error 400 "Engine version '...' is not supported".
