@@ -132,9 +132,9 @@ Components are intentionally more limited than templates. This is by design: a c
 > A component renders within the space the template provides — the template controls the frame size, not the component. To adapt a component's appearance to different frame proportions, use multiple layouts and Resize Mode. Actions that attempt to change the page size inside a component will not execute.
 
 !!! info "Output and animation"
-    Templates that use components support print, static digital, and animated digital (GIF, MP4) output. When rendering animated output, the component frame can be animated in the template timeline — but the content inside the component does not animate.
+    Templates that use components support print, static digital, animated digital (GIF, MP4) and HTML output. HTML output is [Experimental](/GraFx-Studio/guides/output/html/).
 
-    HTML output is not supported for templates that include components.
+    When rendering animated output, the component frame can be animated in the template timeline — but the content inside the component does not animate.
 
 ## Permissions
 

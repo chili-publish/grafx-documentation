@@ -3,11 +3,9 @@
 This guide walks you through creating a component in GraFx Studio. A component is built in its own workspace, which is similar to the Template Designer Workspace but with a focused set of features for reusable design elements.
 
 !!! info "Output capabilities when using components"
-    Templates that use components support **print**, **static digital**, and **animated digital** (GIF, MP4) output.
+    Templates that use components support **print**, **static digital**, **animated digital** (GIF, MP4) and **HTML** output. HTML output is [Experimental](/GraFx-Studio/guides/output/html/).
 
     When rendering animated output, the component frame can be animated in the template timeline. The content inside the component does not animate.
-
-    **HTML output is not supported** for templates that include components.
 
 See [Components](/GraFx-Studio/concepts/components/) for an introduction to what components are and when to use them. New to components? Start with the [tutorial](/GraFx-Studio/guides/components-tutorial/) for a full end-to-end walkthrough.
 
