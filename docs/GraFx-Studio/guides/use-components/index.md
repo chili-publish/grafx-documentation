@@ -143,7 +143,10 @@ If the template does not yet have matching variables, set **Map to** to **New va
 
 The summary at the bottom of the modal shows how many mappings will be created and how many new variables will be added. Click **Apply** to confirm.
 
-A new variable takes over the [description](/GraFx-Studio/guides/template-variables/define/#description) of the component variable. A component **rich text** variable gets a new **Multi-line text** variable — see [Rich text variables in components](/GraFx-Studio/guides/template-variables/rich-text/#rich-text-variables-in-components).
+A new variable takes over the [description](/GraFx-Studio/guides/template-variables/define/#description) of the component variable. Two types get a new variable of a different type:
+
+- **Rich text** gets a **Multi-line text** variable. See [Rich text variables in components](/GraFx-Studio/guides/template-variables/rich-text/#rich-text-variables-in-components).
+- **Image** gets a **Single-line text** variable that holds the asset ID. To let end users browse for an image, create an **Image** variable first and [map to it](#map-to-an-existing-variable).
 
 ![Mapping modal showing two component variables mapped to new variables](newvarmapping.png){.screenshot-full}
 
@@ -153,9 +156,9 @@ If the template already has variables — for example because another instance o
 
 This is also how you connect two component instances to the **same** template variable, if you want them to always show the same value.
 
-Component **image** variables map to a **Single-line text** or **Single-select list** template variable that holds the asset ID. See [Passing an image into a component](/GraFx-Studio/guides/build-component/#passing-an-image-into-a-component).
+The dropdown lists the template variables with a compatible type. The types don't have to be the same: a **Single-line text** component variable, for example, can also be mapped to a list, number or date variable. See [Type compatibility](/GraFx-Studio/concepts/component-mapping/#type-compatibility) for all combinations.
 
-Component **rich text** variables map to a **Single-line text** or **Multi-line text** template variable.
+Component **image** variables map to an **Image** variable that uses the same connector, or to a **Single-line text** or **Single-select list** variable that holds the asset ID. See [Passing an image into a component](/GraFx-Studio/guides/build-component/#passing-an-image-into-a-component).
 
 ![Map to dropdown expanded showing New variable and Variable options](existingvarmapping.png){.screenshot-full}
 

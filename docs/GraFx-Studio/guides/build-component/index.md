@@ -104,13 +104,13 @@ Supported variable types in components:
 
 - Single-line text
 - Multi-line text
+- [Rich text](/GraFx-Studio/guides/template-variables/rich-text/#rich-text-variables-in-components)
 - Number
 - Image
 - Boolean (toggle)
 - Date
 
-!!! note "Image variables require a different setup"
-    A component image variable can't be mapped to a template image variable. Map it to a text or list variable holding the asset ID instead. See [Passing an image into a component](#passing-an-image-into-a-component).
+See [Type compatibility](/GraFx-Studio/concepts/component-mapping/#type-compatibility) for the template variables each type can be mapped to. For images, see [Passing an image into a component](#passing-an-image-into-a-component).
 
 ![The component's Price variable set to Number, with Number formatting open beside the price tag on canvas](component-variables.png){.screenshot-full}
 
@@ -146,17 +146,28 @@ Once your component is built, place it in a template:
 
 ## Passing an image into a component
 
-A component's image variable can't be mapped to a template image variable. Instead, map it to a template variable that holds the image's **asset ID**. The component then loads that image itself.
+Map the component's image variable to a template variable. The template passes only the image itself, as its **asset ID**, and the component loads that image through its own connector.
 
 !!! note "Use the same connector"
-    The component loads the image through its own connector, so the asset ID must come from that connector — for example, a GraFx Media ID when the component uses GraFx Media.
+    The asset ID must come from the connector the component uses — for example, a GraFx Media ID when the component uses GraFx Media. Connector settings are not passed along: set them on the component variable and on the template variable.
 
 In the component, you only need an **Image** variable — for example, `Product Image` — driving the image frame.
 
 In the template, choose how the end user picks the image:
 
+- **By browsing the connector for any image** → use an [image variable](#browse-for-any-image)
 - **From a fixed set of images, by name** → use a [list variable](#choose-from-a-list)
-- **By browsing the connector for any image** → use an [image variable and a text variable](#browse-for-any-image)
+
+### Browse for any image
+
+1. Create an **Image** variable — for example, `ProductImage1` — using the same connector as the component.
+2. Open **Manage mapping** for the component and set **Map to** to **Variable** for `Product Image`.
+3. Select `ProductImage1` and click **Apply**.
+
+When the end user picks an image, the component shows the same image.
+
+!!! note "Create the image variable first"
+    With **Map to** set to **New variable**, GraFx Studio creates a **Single-line text** variable for the asset ID, not an image variable.
 
 ### Choose from a list
 
@@ -166,25 +177,10 @@ In the template, choose how the end user picks the image:
 
 When the end user picks **Blue sneaker**, the component shows that image.
 
-### Browse for any image
-
-The template's image variable can't be mapped directly, so an Action copies its asset ID into a text variable first.
-
-1. Create an **Image** variable — for example, `ProductImage1` — using the same connector as the component. This is what the end user browses.
-2. Create a **Single-line text** variable — for example, `ProductImageID1`.
-3. Add an Action with trigger **Variable value changed → ProductImage1**:
-
-    ```javascript
-    setVariableValue("ProductImageID1", getTriggeredVariableValue());
-    ```
-
-4. Open **Manage mapping** for the component and map `Product Image` to `ProductImageID1`.
-
-When the end user picks an image, the Action copies its ID and the component shows the same image.
-
 ### Good to know
 
-- **Several instances:** repeat the template setup for each one (`ProductImageList2`, `ProductImageID2`, …).
+- **Several instances:** repeat the template setup for each one (`ProductImage2`, `ProductImageList2`, …).
+- **From a text variable:** you can also map `Product Image` to a **Single-line text** variable that holds the asset ID.
 - **From a data source:** you can also map `Product Image` to a text column of a Data source variable. See [Map to a data source column](/GraFx-Studio/guides/use-components/#map-to-a-data-source-column).
 - **Wrong or missing ID:** the component shows the "Image not found" placeholder.
-- **Older components** that use an extra text variable and Action inside the component keep working. You can remove those and map `Product Image` directly.
+- **Older components and templates** that pass the asset ID through an extra text variable and Action keep working. You can remove those and map `Product Image` directly.
