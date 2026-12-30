@@ -160,7 +160,7 @@ The dropdown lists the template variables with a compatible type. The types don'
 
 Component **image** variables map to an **Image** variable that uses the same connector, or to a **Single-line text** or **Single-select list** variable that holds the asset ID. See [Passing an image into a component](/GraFx-Studio/guides/build-component/#passing-an-image-into-a-component).
 
-![Map to dropdown expanded showing New variable and Variable options](existingvarmapping.png){.screenshot-full}
+![Mapping modal with a text element set to Variable, and the dropdown listing list, text, number and date variables, each with its type icon](existingvarmapping.png){.screenshot-full}
 
 ### Map to a data source column
 

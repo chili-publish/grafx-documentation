@@ -114,7 +114,7 @@ See [Type compatibility](/GraFx-Studio/concepts/component-mapping/#type-compatib
 
 ![The component's Price variable set to Number, with Number formatting open beside the price tag on canvas](component-variables.png){.screenshot-full}
 
-![The Variable type list in a component: Single-line text, Multi-line text, Image, Boolean, Number and Date](component-variable-types.png){.screenshot}
+![The Variable type list in a component: Single-line text, Multi-line text, Image, Boolean, Number, Date and Rich text](component-variable-types.png){.screenshot}
 
 Variables defined in a component are the values that template designers can connect to template variables through [variable mapping](/GraFx-Studio/guides/use-components/#variable-mapping). Keep your variable names clear and descriptive — they appear by name in the mapping modal.
 
@@ -163,6 +163,8 @@ In the template, choose how the end user picks the image:
 1. Create an **Image** variable — for example, `ProductImage1` — using the same connector as the component.
 2. Open **Manage mapping** for the component and set **Map to** to **Variable** for `Product Image`.
 3. Select `ProductImage1` and click **Apply**.
+
+![Mapping modal with the Product Image element set to Variable, and an image variable highlighted in the dropdown](image-variable-mapping.png){.screenshot-full}
 
 When the end user picks an image, the component shows the same image.
 
