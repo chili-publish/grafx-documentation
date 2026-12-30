@@ -188,7 +188,7 @@ A component can contain rich text variables, and its rule sets are applied insid
 When you [map the component](/GraFx-Studio/guides/use-components/#variable-mapping), a component rich text variable can be mapped to:
 
 - A **new variable** — GraFx Studio creates a **Multi-line text** template variable
-- An existing **Single-line text** or **Multi-line text** template variable
+- An existing **Single-line text**, **Multi-line text**, **Single-select list**, **Number** or **Date** template variable
 - A text column of a [data source variable](/GraFx-Studio/guides/template-variables/data-source/)
 
 Mapping to a template rich text variable isn't available.

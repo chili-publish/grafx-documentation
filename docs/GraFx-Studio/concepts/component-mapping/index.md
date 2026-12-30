@@ -179,17 +179,20 @@ GraFx Studio groups the template variables by component instance in the variable
 
 ## Type compatibility
 
-A component variable can be mapped to a template variable of these types. Data source variables can be mapped to every type.
+A component variable can be mapped to a template variable, or to a column of a [data source variable](/GraFx-Studio/guides/template-variables/data-source/), of these types:
 
-| Component variable | Template variable types |
-|---|---|
-| Short text | Short text, List, Number, Date |
-| Long text | Long text, Short text, List, Number, Date |
-| Rich text | Long text, Short text, List, Number, Date |
-| Image | Image, Short text, List |
-| Boolean | Boolean |
-| Number | Number |
-| Date | Date |
+| Component variable | Template variable | Data source column |
+|---|---|---|
+| Single-line text | Single-line text, Single-select list, Number, Date | Single-line text |
+| Multi-line text | Multi-line text, Single-line text, Single-select list, Number, Date | Multi-line text, Single-line text |
+| Rich text | Multi-line text, Single-line text, Single-select list, Number, Date | Multi-line text, Single-line text |
+| Image | Image, Single-line text, Single-select list | Single-line text |
+| Boolean | Boolean | Boolean |
+| Number | Number | Number |
+| Date | Date | Date |
+
+- A **list** passes the value of the selected item, not its display name.
+- An **image** passes only its asset ID, so both variables must use the same connector. See [Passing an image into a component](/GraFx-Studio/guides/build-component/#passing-an-image-into-a-component).
 
 ## Constraint compatibility
 
